@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-01T08:57:18.882Z",
-  "sourceHash": "fnv1a32:806d5a4f",
+  "generatedAt": "2026-12-03T03:58:39.742Z",
+  "sourceHash": "fnv1a32:61a86beb",
   "effects": [
     {
       "id": "armor-epic",
@@ -10,7 +10,7 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:784c7757",
+      "sourceHash": "fnv1a32:a00ee9c2",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -106,7 +106,7 @@
       "path": "effects/armor-legendary.json",
       "sourceEffectFile": "armor-legendary.json",
       "sourceEffectId": "armor-legendary",
-      "sourceHash": "fnv1a32:7a1dc578",
+      "sourceHash": "fnv1a32:b1a21a0d",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -228,7 +228,7 @@
       "path": "effects/helmet-epic.json",
       "sourceEffectFile": "helmet-epic.json",
       "sourceEffectId": "helmet-epic",
-      "sourceHash": "fnv1a32:b13bae15",
+      "sourceHash": "fnv1a32:1314c4fe",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -324,7 +324,7 @@
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:250ad83a",
+      "sourceHash": "fnv1a32:3836c896",
       "support": {
         "status": "supported",
         "overall": "supported",
