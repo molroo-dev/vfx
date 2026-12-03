@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-03T13:45:25.471Z",
-  "sourceHash": "fnv1a32:eedcf6e7",
+  "generatedAt": "2026-12-03T14:05:01.018Z",
+  "sourceHash": "fnv1a32:c4732bde",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -80,7 +80,7 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:053956d9",
+      "sourceHash": "fnv1a32:e6b7385b",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -438,7 +438,7 @@
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:9f656c88",
+      "sourceHash": "fnv1a32:e5fc9463",
       "support": {
         "status": "supported",
         "overall": "supported",
