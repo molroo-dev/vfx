@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "arrow-rare.json",
   "sourceEffectId": "arrow-rare",
-  "sourceHash": "fnv1a32:34aab02c",
+  "sourceHash": "fnv1a32:356a8a2a",
   "emitters": [
     {
       "id": "wake",
@@ -810,31 +810,31 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.065,
-        "sizeEnd": 0.065,
+        "sizeStart": 0.075,
+        "sizeEnd": 0.075,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.065,
-          "min": 0.065,
-          "max": 0.065,
+          "value": 0.075,
+          "min": 0.075,
+          "max": 0.075,
           "curve": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.075
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.075
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.075
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.075
             }
           ]
         },
@@ -1953,27 +1953,27 @@
           },
           "width": {
             "mode": "constant",
-            "value": 0.065,
-            "min": 0.065,
-            "max": 0.065,
+            "value": 0.075,
+            "min": 0.075,
+            "max": 0.075,
             "curve": [
               {
                 "x": 0,
-                "y": 0.065
+                "y": 0.075
               },
               {
                 "x": 1,
-                "y": 0.065
+                "y": 0.075
               }
             ],
             "curveB": [
               {
                 "x": 0,
-                "y": 0.065
+                "y": 0.075
               },
               {
                 "x": 1,
-                "y": 0.065
+                "y": 0.075
               }
             ]
           },

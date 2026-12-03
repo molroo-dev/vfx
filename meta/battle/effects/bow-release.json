@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "bow-release.json",
   "sourceEffectId": "bow-release",
-  "sourceHash": "fnv1a32:a44a58a3",
+  "sourceHash": "fnv1a32:3ae92f48",
   "emitters": [
     {
       "id": "flecks",
@@ -810,31 +810,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.055,
-        "sizeEnd": 0.0027500000000000003,
+        "sizeStart": 0.078,
+        "sizeEnd": 0.0039000000000000003,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.055,
-          "min": 0.0027500000000000003,
-          "max": 0.055,
+          "value": 0.078,
+          "min": 0.0039000000000000003,
+          "max": 0.078,
           "curve": [
             {
               "x": 0,
-              "y": 0.055
+              "y": 0.078
             },
             {
               "x": 1,
-              "y": 0.0027500000000000003
+              "y": 0.0039000000000000003
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.0027500000000000003
+              "y": 0.0039000000000000003
             },
             {
               "x": 1,
-              "y": 0.055
+              "y": 0.078
             }
           ]
         },
