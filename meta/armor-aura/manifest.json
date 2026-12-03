@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-03T13:25:09.743Z",
-  "sourceHash": "fnv1a32:14f15088",
+  "generatedAt": "2026-12-03T13:34:10.408Z",
+  "sourceHash": "fnv1a32:5cbd66b8",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -80,7 +80,7 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:3e6d3b3a",
+      "sourceHash": "fnv1a32:053956d9",
       "support": {
         "status": "supported",
         "overall": "supported",
