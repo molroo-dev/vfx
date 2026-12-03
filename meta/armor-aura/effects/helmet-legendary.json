@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-03T14:05:01.018Z",
+  "generatedAt": "2026-12-03T14:41:58.829Z",
   "id": "helmet-legendary",
   "name": "helmet-legendary",
   "timeline": {
@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "helmet-legendary.json",
   "sourceEffectId": "helmet-legendary",
-  "sourceHash": "fnv1a32:e5fc9463",
+  "sourceHash": "fnv1a32:952bcc1f",
   "emitters": [
     {
       "id": "sun-glow-0",
       "name": "sun-glow-0",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 10,
+      "maxParticles": 12,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 6,
+        "rate": 8,
         "rateValue": {
           "mode": "constant",
-          "value": 6,
-          "min": 6,
-          "max": 6,
+          "value": 8,
+          "min": 8,
+          "max": 8,
           "curve": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ]
         },
@@ -2187,7 +2187,7 @@
       "name": "sun-glow-2",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 10,
+      "maxParticles": 12,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -2219,30 +2219,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 6,
+        "rate": 8,
         "rateValue": {
           "mode": "constant",
-          "value": 6,
-          "min": 6,
-          "max": 6,
+          "value": 8,
+          "min": 8,
+          "max": 8,
           "curve": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ]
         },

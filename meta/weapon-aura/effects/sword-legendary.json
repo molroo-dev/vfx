@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-03T14:18:21.744Z",
+  "generatedAt": "2026-12-03T14:42:02.550Z",
   "id": "sword-legendary",
   "name": "sword-legendary",
   "timeline": {
@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "sword-legendary.json",
   "sourceEffectId": "sword-legendary",
-  "sourceHash": "fnv1a32:7b8d9b07",
+  "sourceHash": "fnv1a32:65438163",
   "emitters": [
     {
       "id": "flame-0",
       "name": "flame-0",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 22,
+      "maxParticles": 25,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 46,
+        "rate": 54,
         "rateValue": {
           "mode": "constant",
-          "value": 46,
-          "min": 46,
-          "max": 46,
+          "value": 54,
+          "min": 54,
+          "max": 54,
           "curve": [
             {
               "x": 0,
-              "y": 46
+              "y": 54
             },
             {
               "x": 1,
-              "y": 46
+              "y": 54
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 46
+              "y": 54
             },
             {
               "x": 1,
-              "y": 46
+              "y": 54
             }
           ]
         },
@@ -2187,7 +2187,7 @@
       "name": "embers-0",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 8,
+      "maxParticles": 9,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -2219,30 +2219,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 10,
+        "rate": 12,
         "rateValue": {
           "mode": "constant",
-          "value": 10,
-          "min": 10,
-          "max": 10,
+          "value": 12,
+          "min": 12,
+          "max": 12,
           "curve": [
             {
               "x": 0,
-              "y": 10
+              "y": 12
             },
             {
               "x": 1,
-              "y": 10
+              "y": 12
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 10
+              "y": 12
             },
             {
               "x": 1,
-              "y": 10
+              "y": 12
             }
           ]
         },

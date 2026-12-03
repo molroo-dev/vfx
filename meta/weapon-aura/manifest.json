@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-03T14:18:21.744Z",
-  "sourceHash": "fnv1a32:0d3d01a4",
+  "generatedAt": "2026-12-03T14:42:02.550Z",
+  "sourceHash": "fnv1a32:be5a599a",
   "effects": [
     {
       "id": "bow-enhanced",
@@ -106,7 +106,7 @@
       "path": "effects/bow-epic.json",
       "sourceEffectFile": "bow-epic.json",
       "sourceEffectId": "bow-epic",
-      "sourceHash": "fnv1a32:078b4abc",
+      "sourceHash": "fnv1a32:6691fbca",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -254,7 +254,7 @@
       "path": "effects/bow-legendary.json",
       "sourceEffectFile": "bow-legendary.json",
       "sourceEffectId": "bow-legendary",
-      "sourceHash": "fnv1a32:516e7e9e",
+      "sourceHash": "fnv1a32:9d2a2ed6",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -472,7 +472,7 @@
       "path": "effects/spear-epic.json",
       "sourceEffectFile": "spear-epic.json",
       "sourceEffectId": "spear-epic",
-      "sourceHash": "fnv1a32:58c9d1ae",
+      "sourceHash": "fnv1a32:99f333bd",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -568,7 +568,7 @@
       "path": "effects/spear-legendary.json",
       "sourceEffectFile": "spear-legendary.json",
       "sourceEffectId": "spear-legendary",
-      "sourceHash": "fnv1a32:9a941304",
+      "sourceHash": "fnv1a32:720a617a",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -734,7 +734,7 @@
       "path": "effects/sword-epic.json",
       "sourceEffectFile": "sword-epic.json",
       "sourceEffectId": "sword-epic",
-      "sourceHash": "fnv1a32:c874c171",
+      "sourceHash": "fnv1a32:3d853246",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -830,7 +830,7 @@
       "path": "effects/sword-legendary.json",
       "sourceEffectFile": "sword-legendary.json",
       "sourceEffectId": "sword-legendary",
-      "sourceHash": "fnv1a32:7b8d9b07",
+      "sourceHash": "fnv1a32:65438163",
       "support": {
         "status": "supported",
         "overall": "supported",
