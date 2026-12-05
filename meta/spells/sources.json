@@ -1,0 +1,69 @@
+{
+  "linear": {
+    "repo": "https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS",
+    "commit": "97f1de19617e9a2e3af3c8021c8c21c8f58b40f3",
+    "files": 30,
+    "abilities": {
+      "ice": "IceAbility",
+      "thunder": "ThunderAbility",
+      "meteor": "MeteorAbility",
+      "beam": "BeamAbility",
+      "snare": "SnareAbility",
+      "glacier": "GlacierAbility"
+    }
+  },
+  "ext": {
+    "repo": "https://github.com/achrefelouafi/LinearAbilityExtThreeJS",
+    "commit": "bf58757ab9b6057515470aa074cdb4026bc54ed7",
+    "files": 35,
+    "abilities": {
+      "pyre": "PyreAbility",
+      "kraken": "KrakenAbility",
+      "electrical": "ElectricalSphereAbility",
+      "earth": "EarthAbility",
+      "portal": "PortalAbility",
+      "aether": "AetherRingAbility",
+      "firePortal": "FirePortalAbility"
+    }
+  },
+  "extended": {
+    "repo": "https://github.com/achrefelouafi/LinearAbiltyCastingExtendedThreeJS",
+    "commit": "8c377c886ac2c68b26bc65c8f3507905818b974a",
+    "files": 64,
+    "abilities": {
+      "ward": "WardAbility",
+      "acid": "AcidAbility",
+      "growth": "ArborBloomAbility",
+      "venom": "VenomSurgeAbility",
+      "quake": "MonolithRiftAbility",
+      "ink": "SumiTideAbility",
+      "astral": "AstralVoidAbility",
+      "cascade": "BalefulCascadeAbility",
+      "rend": "CelestialRendAbility"
+    }
+  },
+  "handcast": {
+    "repo": "https://github.com/achrefelouafi/HandCastAbilityThreeJS",
+    "commit": "3431252f7ad88059681d4b9b6484cb7483f7d0d6",
+    "files": 50,
+    "abilities": {
+      "flux": "ShimmeringFluxAbility",
+      "voidslash": "VoidSlashAbility",
+      "glacial": "GlacialShardStormAbility",
+      "shard": "CorruptedShardAbility",
+      "frost": "GlacialPrisonAbility",
+      "toxic": "ToxicShieldAbility"
+    }
+  },
+  "casting": {
+    "repo": "https://github.com/achrefelouafi/AbilityCastingThreeJS",
+    "commit": "e856fac570a219df2f41ef204396a7cb97edff20",
+    "files": 28,
+    "abilities": {
+      "chains": "ChainsAbility",
+      "lance": "LanceAbility",
+      "amethyst": "AmethystAbility",
+      "reliquary": "ReliquaryAbility"
+    }
+  }
+}
