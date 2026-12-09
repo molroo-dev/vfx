@@ -2,7 +2,7 @@
   "kind": "vfx-manifest",
   "version": 1,
   "generatedAt": "2026-12-09T12:55:50.040Z",
-  "sourceHash": "fnv1a32:9ddc3125",
+  "sourceHash": "fnv1a32:71337286",
   "effects": [
     {
       "id": "bow-enhanced",
@@ -10,7 +10,7 @@
       "path": "effects/bow-enhanced.json",
       "sourceEffectFile": "bow-enhanced.json",
       "sourceEffectId": "bow-enhanced",
-      "sourceHash": "fnv1a32:85008eb1",
+      "sourceHash": "fnv1a32:608c2e5b",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -121,7 +121,7 @@
       "path": "effects/bow-epic.json",
       "sourceEffectFile": "bow-epic.json",
       "sourceEffectId": "bow-epic",
-      "sourceHash": "fnv1a32:b7df2568",
+      "sourceHash": "fnv1a32:d5306e4a",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -284,7 +284,7 @@
       "path": "effects/bow-legendary.json",
       "sourceEffectFile": "bow-legendary.json",
       "sourceEffectId": "bow-legendary",
-      "sourceHash": "fnv1a32:2b16eec6",
+      "sourceHash": "fnv1a32:b1ffa710",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -447,7 +447,7 @@
       "path": "effects/spear-enhanced.json",
       "sourceEffectFile": "spear-enhanced.json",
       "sourceEffectId": "spear-enhanced",
-      "sourceHash": "fnv1a32:bfc10af6",
+      "sourceHash": "fnv1a32:fb400a95",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -525,7 +525,7 @@
       "path": "effects/spear-epic.json",
       "sourceEffectFile": "spear-epic.json",
       "sourceEffectId": "spear-epic",
-      "sourceHash": "fnv1a32:6c3f1ffd",
+      "sourceHash": "fnv1a32:efac0b10",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -629,7 +629,7 @@
       "path": "effects/spear-legendary.json",
       "sourceEffectFile": "spear-legendary.json",
       "sourceEffectId": "spear-legendary",
-      "sourceHash": "fnv1a32:c161c86b",
+      "sourceHash": "fnv1a32:b41b6d18",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -733,7 +733,7 @@
       "path": "effects/sword-enhanced.json",
       "sourceEffectFile": "sword-enhanced.json",
       "sourceEffectId": "sword-enhanced",
-      "sourceHash": "fnv1a32:3377c315",
+      "sourceHash": "fnv1a32:43c57ed3",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -811,7 +811,7 @@
       "path": "effects/sword-epic.json",
       "sourceEffectFile": "sword-epic.json",
       "sourceEffectId": "sword-epic",
-      "sourceHash": "fnv1a32:533dfe21",
+      "sourceHash": "fnv1a32:10c0fcc9",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -915,7 +915,7 @@
       "path": "effects/sword-legendary.json",
       "sourceEffectFile": "sword-legendary.json",
       "sourceEffectId": "sword-legendary",
-      "sourceHash": "fnv1a32:50ab6d1f",
+      "sourceHash": "fnv1a32:3b4a232f",
       "support": {
         "status": "supported",
         "overall": "supported",
