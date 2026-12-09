@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "bow-legendary.json",
   "sourceEffectId": "bow-legendary",
-  "sourceHash": "fnv1a32:bd56839a",
+  "sourceHash": "fnv1a32:7c798736",
   "emitters": [
     {
       "id": "flame-0",
       "name": "flame-0",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 12,
+      "maxParticles": 11,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 23.5,
+        "rate": 22,
         "rateValue": {
           "mode": "constant",
-          "value": 23.5,
-          "min": 23.5,
-          "max": 23.5,
+          "value": 22,
+          "min": 22,
+          "max": 22,
           "curve": [
             {
               "x": 0,
-              "y": 23.5
+              "y": 22
             },
             {
               "x": 1,
-              "y": 23.5
+              "y": 22
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 23.5
+              "y": 22
             },
             {
               "x": 1,
-              "y": 23.5
+              "y": 22
             }
           ]
         },
@@ -140,9 +140,9 @@
           ]
         },
         "box": [
-          0.053200000000000004,
+          0.044800000000000006,
           0.12,
-          0.06
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -203,17 +203,17 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.3,
+          "value": 0.295,
           "min": 0.21,
-          "max": 0.39,
+          "max": 0.38,
           "curve": [
             {
               "x": 0,
-              "y": 0.3
+              "y": 0.295
             },
             {
               "x": 1,
-              "y": 0.3
+              "y": 0.295
             }
           ],
           "curveB": [
@@ -223,7 +223,7 @@
             },
             {
               "x": 1,
-              "y": 0.39
+              "y": 0.38
             }
           ]
         },
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.081,
-        "sizeEnd": 0.015390000000000001,
+        "sizeStart": 0.072,
+        "sizeEnd": 0.01368,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.015390000000000001,
-          "max": 0.081,
+          "value": 0.072,
+          "min": 0.01368,
+          "max": 0.072,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.072
             },
             {
               "x": 1,
-              "y": 0.015390000000000001
+              "y": 0.01368
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.015390000000000001
+              "y": 0.01368
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.072
             }
           ]
         },
         "separateAxes": true,
-        "sizeStartY": 0.1377,
-        "sizeEndY": 0.044550000000000006,
+        "sizeStartY": 0.12239999999999998,
+        "sizeEndY": 0.0396,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.1377,
-          "min": 0.044550000000000006,
-          "max": 0.1377,
+          "value": 0.12239999999999998,
+          "min": 0.0396,
+          "max": 0.12239999999999998,
           "curve": [
             {
               "x": 0,
-              "y": 0.1377
+              "y": 0.12239999999999998
             },
             {
               "x": 1,
-              "y": 0.044550000000000006
+              "y": 0.0396
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.044550000000000006
+              "y": 0.0396
             },
             {
               "x": 1,
-              "y": 0.1377
+              "y": 0.12239999999999998
             }
           ]
         },
@@ -962,13 +962,13 @@
       "color": {
         "start": [
           1,
-          0.95,
-          0.62,
+          0.97,
+          0.75,
           0
         ],
         "end": [
-          0.88,
-          0.24,
+          0.9,
+          0.23,
           0.045,
           0
         ],
@@ -979,23 +979,23 @@
               "position": 0,
               "color": [
                 1,
-                0.95,
-                0.62
+                0.97,
+                0.75
               ]
             },
             {
               "position": 0.35,
               "color": [
                 1,
-                0.64,
-                0.13
+                0.68,
+                0.14
               ]
             },
             {
               "position": 1,
               "color": [
-                0.88,
-                0.24,
+                0.9,
+                0.23,
                 0.045
               ]
             }
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.51
+              "alpha": 0.44
             },
             {
               "position": 0.44,
-              "alpha": 0.3876
+              "alpha": 0.33440000000000003
             },
             {
               "position": 1,
@@ -2187,7 +2187,7 @@
       "name": "embers-0",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 6,
+      "maxParticles": 12,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -2219,30 +2219,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 6,
+        "rate": 5.5,
         "rateValue": {
           "mode": "constant",
-          "value": 6,
-          "min": 6,
-          "max": 6,
+          "value": 5.5,
+          "min": 5.5,
+          "max": 5.5,
           "curve": [
             {
               "x": 0,
-              "y": 6
+              "y": 5.5
             },
             {
               "x": 1,
-              "y": 6
+              "y": 5.5
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 6
+              "y": 5.5
             },
             {
               "x": 1,
-              "y": 6
+              "y": 5.5
             }
           ]
         },
@@ -2273,7 +2273,22 @@
             }
           ]
         },
-        "bursts": [],
+        "bursts": [
+          {
+            "time": 0.15,
+            "count": 3,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          },
+          {
+            "time": 2.15,
+            "count": 3,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          }
+        ],
         "shape": "box",
         "radius": 0,
         "radiusValue": {
@@ -2303,9 +2318,9 @@
           ]
         },
         "box": [
-          0.07,
-          0.08399999999999999,
-          0.08
+          0.06300000000000001,
+          0.08639999999999999,
+          0.07
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -2366,17 +2381,17 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.455,
+          "value": 0.46,
           "min": 0.36,
-          "max": 0.55,
+          "max": 0.56,
           "curve": [
             {
               "x": 0,
-              "y": 0.455
+              "y": 0.46
             },
             {
               "x": 1,
-              "y": 0.455
+              "y": 0.46
             }
           ],
           "curveB": [
@@ -2386,7 +2401,7 @@
             },
             {
               "x": 1,
-              "y": 0.55
+              "y": 0.56
             }
           ]
         },
@@ -2965,31 +2980,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.065,
-        "sizeEnd": 0.01235,
+        "sizeStart": 0.062,
+        "sizeEnd": 0.01178,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.065,
-          "min": 0.01235,
-          "max": 0.065,
+          "value": 0.062,
+          "min": 0.01178,
+          "max": 0.062,
           "curve": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.062
             },
             {
               "x": 1,
-              "y": 0.01235
+              "y": 0.01178
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.01235
+              "y": 0.01178
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.062
             }
           ]
         },
@@ -3036,31 +3051,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.065,
-        "sizeEnd": 0.0143,
+        "sizeStart": 0.062,
+        "sizeEnd": 0.01364,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.065,
-          "min": 0.0143,
-          "max": 0.065,
+          "value": 0.062,
+          "min": 0.01364,
+          "max": 0.062,
           "curve": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.062
             },
             {
               "x": 1,
-              "y": 0.0143
+              "y": 0.01364
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.0143
+              "y": 0.01364
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.062
             }
           ]
         },
@@ -3129,13 +3144,13 @@
       "color": {
         "start": [
           1,
-          0.95,
-          0.62,
+          0.97,
+          0.75,
           0
         ],
         "end": [
-          0.88,
-          0.24,
+          0.9,
+          0.23,
           0.045,
           0
         ],
@@ -3146,23 +3161,23 @@
               "position": 0,
               "color": [
                 1,
-                0.95,
-                0.62
+                0.97,
+                0.75
               ]
             },
             {
               "position": 0.35,
               "color": [
                 1,
-                0.64,
-                0.13
+                0.68,
+                0.14
               ]
             },
             {
               "position": 1,
               "color": [
-                0.88,
-                0.24,
+                0.9,
+                0.23,
                 0.045
               ]
             }
@@ -4354,7 +4369,7 @@
       "name": "flame-1",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 12,
+      "maxParticles": 11,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -4386,30 +4401,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 23.5,
+        "rate": 22,
         "rateValue": {
           "mode": "constant",
-          "value": 23.5,
-          "min": 23.5,
-          "max": 23.5,
+          "value": 22,
+          "min": 22,
+          "max": 22,
           "curve": [
             {
               "x": 0,
-              "y": 23.5
+              "y": 22
             },
             {
               "x": 1,
-              "y": 23.5
+              "y": 22
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 23.5
+              "y": 22
             },
             {
               "x": 1,
-              "y": 23.5
+              "y": 22
             }
           ]
         },
@@ -4470,9 +4485,9 @@
           ]
         },
         "box": [
-          0.053200000000000004,
+          0.044800000000000006,
           0.12,
-          0.06
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -4533,17 +4548,17 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.3,
+          "value": 0.295,
           "min": 0.21,
-          "max": 0.39,
+          "max": 0.38,
           "curve": [
             {
               "x": 0,
-              "y": 0.3
+              "y": 0.295
             },
             {
               "x": 1,
-              "y": 0.3
+              "y": 0.295
             }
           ],
           "curveB": [
@@ -4553,7 +4568,7 @@
             },
             {
               "x": 1,
-              "y": 0.39
+              "y": 0.38
             }
           ]
         },
@@ -5132,60 +5147,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.081,
-        "sizeEnd": 0.015390000000000001,
+        "sizeStart": 0.072,
+        "sizeEnd": 0.01368,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.015390000000000001,
-          "max": 0.081,
+          "value": 0.072,
+          "min": 0.01368,
+          "max": 0.072,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.072
             },
             {
               "x": 1,
-              "y": 0.015390000000000001
+              "y": 0.01368
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.015390000000000001
+              "y": 0.01368
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.072
             }
           ]
         },
         "separateAxes": true,
-        "sizeStartY": 0.1377,
-        "sizeEndY": 0.044550000000000006,
+        "sizeStartY": 0.12239999999999998,
+        "sizeEndY": 0.0396,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.1377,
-          "min": 0.044550000000000006,
-          "max": 0.1377,
+          "value": 0.12239999999999998,
+          "min": 0.0396,
+          "max": 0.12239999999999998,
           "curve": [
             {
               "x": 0,
-              "y": 0.1377
+              "y": 0.12239999999999998
             },
             {
               "x": 1,
-              "y": 0.044550000000000006
+              "y": 0.0396
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.044550000000000006
+              "y": 0.0396
             },
             {
               "x": 1,
-              "y": 0.1377
+              "y": 0.12239999999999998
             }
           ]
         },
@@ -5292,13 +5307,13 @@
       "color": {
         "start": [
           1,
-          0.95,
-          0.62,
+          0.97,
+          0.75,
           0
         ],
         "end": [
-          0.88,
-          0.24,
+          0.9,
+          0.23,
           0.045,
           0
         ],
@@ -5309,23 +5324,23 @@
               "position": 0,
               "color": [
                 1,
-                0.95,
-                0.62
+                0.97,
+                0.75
               ]
             },
             {
               "position": 0.35,
               "color": [
                 1,
-                0.64,
-                0.13
+                0.68,
+                0.14
               ]
             },
             {
               "position": 1,
               "color": [
-                0.88,
-                0.24,
+                0.9,
+                0.23,
                 0.045
               ]
             }
@@ -5337,11 +5352,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.51
+              "alpha": 0.44
             },
             {
               "position": 0.44,
-              "alpha": 0.3876
+              "alpha": 0.33440000000000003
             },
             {
               "position": 1,
@@ -6517,7 +6532,7 @@
       "name": "embers-1",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 6,
+      "maxParticles": 12,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -6549,30 +6564,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 6,
+        "rate": 5.5,
         "rateValue": {
           "mode": "constant",
-          "value": 6,
-          "min": 6,
-          "max": 6,
+          "value": 5.5,
+          "min": 5.5,
+          "max": 5.5,
           "curve": [
             {
               "x": 0,
-              "y": 6
+              "y": 5.5
             },
             {
               "x": 1,
-              "y": 6
+              "y": 5.5
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 6
+              "y": 5.5
             },
             {
               "x": 1,
-              "y": 6
+              "y": 5.5
             }
           ]
         },
@@ -6603,7 +6618,22 @@
             }
           ]
         },
-        "bursts": [],
+        "bursts": [
+          {
+            "time": 0.15,
+            "count": 3,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          },
+          {
+            "time": 2.15,
+            "count": 3,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          }
+        ],
         "shape": "box",
         "radius": 0,
         "radiusValue": {
@@ -6633,9 +6663,9 @@
           ]
         },
         "box": [
-          0.07,
-          0.08399999999999999,
-          0.08
+          0.06300000000000001,
+          0.08639999999999999,
+          0.07
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -6696,17 +6726,17 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.455,
+          "value": 0.46,
           "min": 0.36,
-          "max": 0.55,
+          "max": 0.56,
           "curve": [
             {
               "x": 0,
-              "y": 0.455
+              "y": 0.46
             },
             {
               "x": 1,
-              "y": 0.455
+              "y": 0.46
             }
           ],
           "curveB": [
@@ -6716,7 +6746,7 @@
             },
             {
               "x": 1,
-              "y": 0.55
+              "y": 0.56
             }
           ]
         },
@@ -7295,31 +7325,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.065,
-        "sizeEnd": 0.01235,
+        "sizeStart": 0.062,
+        "sizeEnd": 0.01178,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.065,
-          "min": 0.01235,
-          "max": 0.065,
+          "value": 0.062,
+          "min": 0.01178,
+          "max": 0.062,
           "curve": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.062
             },
             {
               "x": 1,
-              "y": 0.01235
+              "y": 0.01178
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.01235
+              "y": 0.01178
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.062
             }
           ]
         },
@@ -7366,31 +7396,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.065,
-        "sizeEnd": 0.0143,
+        "sizeStart": 0.062,
+        "sizeEnd": 0.01364,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.065,
-          "min": 0.0143,
-          "max": 0.065,
+          "value": 0.062,
+          "min": 0.01364,
+          "max": 0.062,
           "curve": [
             {
               "x": 0,
-              "y": 0.065
+              "y": 0.062
             },
             {
               "x": 1,
-              "y": 0.0143
+              "y": 0.01364
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.0143
+              "y": 0.01364
             },
             {
               "x": 1,
-              "y": 0.065
+              "y": 0.062
             }
           ]
         },
@@ -7459,13 +7489,13 @@
       "color": {
         "start": [
           1,
-          0.95,
-          0.62,
+          0.97,
+          0.75,
           0
         ],
         "end": [
-          0.88,
-          0.24,
+          0.9,
+          0.23,
           0.045,
           0
         ],
@@ -7476,23 +7506,23 @@
               "position": 0,
               "color": [
                 1,
-                0.95,
-                0.62
+                0.97,
+                0.75
               ]
             },
             {
               "position": 0.35,
               "color": [
                 1,
-                0.64,
-                0.13
+                0.68,
+                0.14
               ]
             },
             {
               "position": 1,
               "color": [
-                0.88,
-                0.24,
+                0.9,
+                0.23,
                 0.045
               ]
             }

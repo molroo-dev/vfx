@@ -2,7 +2,7 @@
   "kind": "vfx-manifest",
   "version": 1,
   "generatedAt": "2026-12-09T12:55:50.040Z",
-  "sourceHash": "fnv1a32:21a886e6",
+  "sourceHash": "fnv1a32:3046286f",
   "effects": [
     {
       "id": "bow-enhanced",
@@ -121,7 +121,7 @@
       "path": "effects/bow-epic.json",
       "sourceEffectFile": "bow-epic.json",
       "sourceEffectId": "bow-epic",
-      "sourceHash": "fnv1a32:f3323b6c",
+      "sourceHash": "fnv1a32:557c2ee6",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -284,7 +284,7 @@
       "path": "effects/bow-legendary.json",
       "sourceEffectFile": "bow-legendary.json",
       "sourceEffectId": "bow-legendary",
-      "sourceHash": "fnv1a32:bd56839a",
+      "sourceHash": "fnv1a32:7c798736",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -525,7 +525,7 @@
       "path": "effects/spear-epic.json",
       "sourceEffectFile": "spear-epic.json",
       "sourceEffectId": "spear-epic",
-      "sourceHash": "fnv1a32:89266ba0",
+      "sourceHash": "fnv1a32:a7d98716",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -629,7 +629,7 @@
       "path": "effects/spear-legendary.json",
       "sourceEffectFile": "spear-legendary.json",
       "sourceEffectId": "spear-legendary",
-      "sourceHash": "fnv1a32:82e0bb47",
+      "sourceHash": "fnv1a32:e6a6c303",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -811,7 +811,7 @@
       "path": "effects/sword-epic.json",
       "sourceEffectFile": "sword-epic.json",
       "sourceEffectId": "sword-epic",
-      "sourceHash": "fnv1a32:f9e7e62f",
+      "sourceHash": "fnv1a32:9cc15065",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -915,7 +915,7 @@
       "path": "effects/sword-legendary.json",
       "sourceEffectFile": "sword-legendary.json",
       "sourceEffectId": "sword-legendary",
-      "sourceHash": "fnv1a32:102425b4",
+      "sourceHash": "fnv1a32:1dbe2548",
       "support": {
         "status": "supported",
         "overall": "supported",
