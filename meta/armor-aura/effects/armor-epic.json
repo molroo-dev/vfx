@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-03T17:37:11.156Z",
+  "generatedAt": "2026-12-09T12:55:50.040Z",
   "id": "armor-epic",
   "name": "armor-epic",
   "timeline": {
@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-epic.json",
   "sourceEffectId": "armor-epic",
-  "sourceHash": "fnv1a32:f88e930c",
+  "sourceHash": "fnv1a32:55fe1c64",
   "emitters": [
     {
       "id": "arcane-spiral-1",
       "name": "arcane-spiral-1",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 56,
+      "maxParticles": 43,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 58,
+        "rate": 44,
         "rateValue": {
           "mode": "constant",
-          "value": 58,
-          "min": 58,
-          "max": 58,
+          "value": 44,
+          "min": 44,
+          "max": 44,
           "curve": [
             {
               "x": 0,
-              "y": 58
+              "y": 44
             },
             {
               "x": 1,
-              "y": 58
+              "y": 44
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 58
+              "y": 44
             },
             {
               "x": 1,
-              "y": 58
+              "y": 44
             }
           ]
         },
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.081,
-        "sizeEnd": 0.043,
+        "sizeStart": 0.067,
+        "sizeEnd": 0.034,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.043,
-          "max": 0.081,
+          "value": 0.067,
+          "min": 0.034,
+          "max": 0.067,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.067
             },
             {
               "x": 1,
-              "y": 0.043
+              "y": 0.034
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.043
+              "y": 0.034
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.067
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.081,
-        "sizeEndY": 0.043,
+        "sizeStartY": 0.067,
+        "sizeEndY": 0.034,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.043,
-          "max": 0.081,
+          "value": 0.067,
+          "min": 0.034,
+          "max": 0.067,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.067
             },
             {
               "x": 1,
-              "y": 0.043
+              "y": 0.034
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.043
+              "y": 0.034
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.067
             }
           ]
         },
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.48
+              "alpha": 0.42
             },
             {
               "position": 0.52,
-              "alpha": 0.384
+              "alpha": 0.336
             },
             {
               "position": 1,
@@ -2186,7 +2186,7 @@
       "id": "spiral-glints-1",
       "name": "spiral-glints-1",
       "enabled": true,
-      "mode": "billboard",
+      "mode": "mesh",
       "maxParticles": 12,
       "duration": 4,
       "loop": true,
@@ -2963,10 +2963,10 @@
         "depthWrite": false,
         "depthInk": true,
         "orderInLayer": 0,
-        "sortMode": "none",
-        "alignment": "faceCamera",
-        "alignAxis": "screen",
-        "facing": "cameraPlane",
+        "sortMode": "distanceFarFirst",
+        "alignment": "velocity",
+        "alignAxis": "velocity",
+        "facing": "off",
         "alignmentVector": [
           0,
           1,
@@ -3044,34 +3044,38 @@
         ]
       },
       "mesh": {
-        "renderMode": "pixiShard",
+        "renderMode": "meshAsset",
         "template": "triangleShard",
-        "asset": null,
-        "sizeStart": 0.28,
-        "sizeEnd": 0.28,
+        "asset": {
+          "type": "mesh",
+          "id": "faceted-spark",
+          "path": "meshes/faceted-spark.json"
+        },
+        "sizeStart": 0.057,
+        "sizeEnd": 0.016,
         "sizeValue": {
-          "mode": "constant",
-          "value": 0.28,
-          "min": 0.28,
-          "max": 0.28,
+          "mode": "curve",
+          "value": 0.057,
+          "min": 0.016,
+          "max": 0.057,
           "curve": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.057
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.016
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.016
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.057
             }
           ]
         },
@@ -4365,7 +4369,7 @@
       "name": "arcane-spiral-2",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 56,
+      "maxParticles": 43,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -4397,30 +4401,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 58,
+        "rate": 44,
         "rateValue": {
           "mode": "constant",
-          "value": 58,
-          "min": 58,
-          "max": 58,
+          "value": 44,
+          "min": 44,
+          "max": 44,
           "curve": [
             {
               "x": 0,
-              "y": 58
+              "y": 44
             },
             {
               "x": 1,
-              "y": 58
+              "y": 44
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 58
+              "y": 44
             },
             {
               "x": 1,
-              "y": 58
+              "y": 44
             }
           ]
         },
@@ -5143,60 +5147,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.081,
-        "sizeEnd": 0.043,
+        "sizeStart": 0.067,
+        "sizeEnd": 0.034,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.043,
-          "max": 0.081,
+          "value": 0.067,
+          "min": 0.034,
+          "max": 0.067,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.067
             },
             {
               "x": 1,
-              "y": 0.043
+              "y": 0.034
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.043
+              "y": 0.034
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.067
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.081,
-        "sizeEndY": 0.043,
+        "sizeStartY": 0.067,
+        "sizeEndY": 0.034,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.081,
-          "min": 0.043,
-          "max": 0.081,
+          "value": 0.067,
+          "min": 0.034,
+          "max": 0.067,
           "curve": [
             {
               "x": 0,
-              "y": 0.081
+              "y": 0.067
             },
             {
               "x": 1,
-              "y": 0.043
+              "y": 0.034
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.043
+              "y": 0.034
             },
             {
               "x": 1,
-              "y": 0.081
+              "y": 0.067
             }
           ]
         },
@@ -5348,11 +5352,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.48
+              "alpha": 0.42
             },
             {
               "position": 0.52,
-              "alpha": 0.384
+              "alpha": 0.336
             },
             {
               "position": 1,
@@ -6527,7 +6531,7 @@
       "id": "spiral-glints-2",
       "name": "spiral-glints-2",
       "enabled": true,
-      "mode": "billboard",
+      "mode": "mesh",
       "maxParticles": 12,
       "duration": 4,
       "loop": true,
@@ -7304,10 +7308,10 @@
         "depthWrite": false,
         "depthInk": true,
         "orderInLayer": 0,
-        "sortMode": "none",
-        "alignment": "faceCamera",
-        "alignAxis": "screen",
-        "facing": "cameraPlane",
+        "sortMode": "distanceFarFirst",
+        "alignment": "velocity",
+        "alignAxis": "velocity",
+        "facing": "off",
         "alignmentVector": [
           0,
           1,
@@ -7385,34 +7389,38 @@
         ]
       },
       "mesh": {
-        "renderMode": "pixiShard",
+        "renderMode": "meshAsset",
         "template": "triangleShard",
-        "asset": null,
-        "sizeStart": 0.28,
-        "sizeEnd": 0.28,
+        "asset": {
+          "type": "mesh",
+          "id": "faceted-spark",
+          "path": "meshes/faceted-spark.json"
+        },
+        "sizeStart": 0.057,
+        "sizeEnd": 0.016,
         "sizeValue": {
-          "mode": "constant",
-          "value": 0.28,
-          "min": 0.28,
-          "max": 0.28,
+          "mode": "curve",
+          "value": 0.057,
+          "min": 0.016,
+          "max": 0.057,
           "curve": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.057
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.016
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.016
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.057
             }
           ]
         },
@@ -8702,19 +8710,40 @@
       }
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "type": "mesh",
+      "id": "faceted-spark",
+      "path": "meshes/faceted-spark.json"
+    }
+  ],
   "support": {
     "status": "supported",
     "overall": "supported",
     "targetProfile": "three-world-3d",
     "preferredBackend": "three3d",
-    "portableSubset": true,
+    "portableSubset": false,
     "backends": {
       "pixi2d": {
         "backend": "pixi2d",
-        "status": "supported",
+        "status": "blocked",
         "warnings": [],
-        "blockers": [],
+        "blockers": [
+          {
+            "code": "mode.meshAsset",
+            "path": "emitters.1.mesh.asset",
+            "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+            "emitterId": "spiral-glints-1",
+            "emitterIndex": 1
+          },
+          {
+            "code": "mode.meshAsset",
+            "path": "emitters.3.mesh.asset",
+            "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+            "emitterId": "spiral-glints-2",
+            "emitterIndex": 3
+          }
+        ],
         "notes": [
           {
             "code": "unsupported-module",

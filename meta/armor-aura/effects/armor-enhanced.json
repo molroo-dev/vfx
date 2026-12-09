@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-03T17:37:11.156Z",
+  "generatedAt": "2026-12-09T12:55:50.040Z",
   "id": "armor-enhanced",
   "name": "armor-enhanced",
   "timeline": {
@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-enhanced.json",
   "sourceEffectId": "armor-enhanced",
-  "sourceHash": "fnv1a32:468aa42d",
+  "sourceHash": "fnv1a32:92180a8a",
   "emitters": [
     {
       "id": "temper-glints",
       "name": "temper-glints",
       "enabled": true,
-      "mode": "billboard",
-      "maxParticles": 19,
+      "mode": "mesh",
+      "maxParticles": 14,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -34,7 +34,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 20,
+        "rate": 17,
         "rateValue": {
           "mode": "constant",
-          "value": 20,
-          "min": 20,
-          "max": 20,
+          "value": 17,
+          "min": 17,
+          "max": 17,
           "curve": [
             {
               "x": 0,
-              "y": 20
+              "y": 17
             },
             {
               "x": 1,
-              "y": 20
+              "y": 17
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 20
+              "y": 17
             },
             {
               "x": 1,
-              "y": 20
+              "y": 17
             }
           ]
         },
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.48,
+        "radius": 0.42,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.48,
-          "min": 0.48,
-          "max": 0.48,
+          "value": 0.42,
+          "min": 0.42,
+          "max": 0.42,
           "curve": [
             {
               "x": 0,
-              "y": 0.48
+              "y": 0.42
             },
             {
               "x": 1,
-              "y": 0.48
+              "y": 0.42
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.48
+              "y": 0.42
             },
             {
               "x": 1,
-              "y": 0.48
+              "y": 0.42
             }
           ]
         },
@@ -145,33 +145,33 @@
           0
         ],
         "angle": 25,
-        "radiusThickness": 0.1,
+        "radiusThickness": 0.05,
         "arc": 360,
         "arcMode": "loop",
         "arcSpread": 0,
         "arcSpeedValue": {
           "mode": "constant",
-          "value": 360,
-          "min": 360,
-          "max": 360,
+          "value": 135,
+          "min": 135,
+          "max": 135,
           "curve": [
             {
               "x": 0,
-              "y": 360
+              "y": 135
             },
             {
               "x": 1,
-              "y": 360
+              "y": 135
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 360
+              "y": 135
             },
             {
               "x": 1,
-              "y": 360
+              "y": 135
             }
           ]
         },
@@ -181,7 +181,7 @@
         "meshEmitFrom": "surface",
         "position": [
           0,
-          -0.16,
+          -0.39,
           0
         ],
         "rotation": [
@@ -203,27 +203,27 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.715,
-          "min": 0.58,
-          "max": 0.85,
+          "value": 0.55,
+          "min": 0.42,
+          "max": 0.68,
           "curve": [
             {
               "x": 0,
-              "y": 0.715
+              "y": 0.55
             },
             {
               "x": 1,
-              "y": 0.715
+              "y": 0.55
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.58
+              "y": 0.42
             },
             {
               "x": 1,
-              "y": 0.85
+              "y": 0.68
             }
           ]
         },
@@ -465,27 +465,27 @@
         "startSizeSeparateAxes": false,
         "rotation": {
           "mode": "constant",
-          "value": 0.7853981633974483,
-          "min": 0.7853981633974483,
-          "max": 0.7853981633974483,
+          "value": 0,
+          "min": 0,
+          "max": 0,
           "curve": [
             {
               "x": 0,
-              "y": 0.7853981633974483
+              "y": 0
             },
             {
               "x": 1,
-              "y": 0.7853981633974483
+              "y": 0
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.7853981633974483
+              "y": 0
             },
             {
               "x": 1,
-              "y": 0.7853981633974483
+              "y": 0
             }
           ]
         },
@@ -678,40 +678,40 @@
           }
         },
         "velocity": {
-          "mode": "shapeDirection",
+          "mode": "vector",
           "min": [
             0,
-            0,
+            0.23,
             0
           ],
           "max": [
             0,
-            0,
+            0.48,
             0
           ],
           "speed": {
-            "mode": "random",
-            "value": 0.295,
-            "min": 0.22,
-            "max": 0.37,
+            "mode": "constant",
+            "value": 0,
+            "min": 0,
+            "max": 0,
             "curve": [
               {
                 "x": 0,
-                "y": 0.295
+                "y": 0
               },
               {
                 "x": 1,
-                "y": 0.295
+                "y": 0
               }
             ],
             "curveB": [
               {
                 "x": 0,
-                "y": 0.22
+                "y": 0
               },
               {
                 "x": 1,
-                "y": 0.37
+                "y": 0
               }
             ]
           }
@@ -785,10 +785,10 @@
         "depthWrite": false,
         "depthInk": true,
         "orderInLayer": 0,
-        "sortMode": "none",
-        "alignment": "faceCamera",
-        "alignAxis": "screen",
-        "facing": "cameraPlane",
+        "sortMode": "distanceFarFirst",
+        "alignment": "velocity",
+        "alignAxis": "velocity",
+        "facing": "off",
         "alignmentVector": [
           0,
           1,
@@ -802,98 +802,102 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.059,
-        "sizeEnd": 0.014159999999999999,
+        "sizeStart": 0.058,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.059,
-          "min": 0.014159999999999999,
-          "max": 0.059,
+          "value": 0.058,
+          "min": 0.018,
+          "max": 0.058,
           "curve": [
             {
               "x": 0,
-              "y": 0.059
+              "y": 0.058
             },
             {
               "x": 1,
-              "y": 0.014159999999999999
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014159999999999999
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.059
+              "y": 0.058
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.28,
-        "sizeEndY": 0.28,
+        "sizeStartY": 0.058,
+        "sizeEndY": 0.018,
         "sizeValueY": {
-          "mode": "constant",
-          "value": 0.28,
-          "min": 0.28,
-          "max": 0.28,
+          "mode": "curve",
+          "value": 0.058,
+          "min": 0.018,
+          "max": 0.058,
           "curve": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.058
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.058
             }
           ]
         },
-        "softness": 0.3,
+        "softness": 0.23,
         "pivot": [
           0,
           0
         ]
       },
       "mesh": {
-        "renderMode": "pixiShard",
+        "renderMode": "meshAsset",
         "template": "triangleShard",
-        "asset": null,
-        "sizeStart": 0.28,
-        "sizeEnd": 0.28,
+        "asset": {
+          "type": "mesh",
+          "id": "faceted-spark",
+          "path": "meshes/faceted-spark.json"
+        },
+        "sizeStart": 0.058,
+        "sizeEnd": 0.018,
         "sizeValue": {
-          "mode": "constant",
-          "value": 0.28,
-          "min": 0.28,
-          "max": 0.28,
+          "mode": "curve",
+          "value": 0.058,
+          "min": 0.018,
+          "max": 0.058,
           "curve": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.058
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.28
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.28
+              "y": 0.058
             }
           ]
         },
@@ -984,7 +988,7 @@
               ]
             },
             {
-              "position": 0.38,
+              "position": 0.35,
               "color": [
                 0.25,
                 0.92,
@@ -1006,12 +1010,12 @@
               "alpha": 0
             },
             {
-              "position": 0.12,
-              "alpha": 0.9
+              "position": 0.14,
+              "alpha": 0.84
             },
             {
               "position": 0.52,
-              "alpha": 0.648
+              "alpha": 0.672
             },
             {
               "position": 1,
@@ -1132,27 +1136,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 1.4,
+              "min": 1.4,
+              "max": 1.4,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 1.4
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 1.4
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 1.4
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 1.4
                 }
               ]
             },
@@ -2183,19 +2187,33 @@
       }
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "type": "mesh",
+      "id": "faceted-spark",
+      "path": "meshes/faceted-spark.json"
+    }
+  ],
   "support": {
     "status": "supported",
     "overall": "supported",
     "targetProfile": "three-world-3d",
     "preferredBackend": "three3d",
-    "portableSubset": true,
+    "portableSubset": false,
     "backends": {
       "pixi2d": {
         "backend": "pixi2d",
-        "status": "supported",
+        "status": "blocked",
         "warnings": [],
-        "blockers": [],
+        "blockers": [
+          {
+            "code": "mode.meshAsset",
+            "path": "emitters.0.mesh.asset",
+            "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+            "emitterId": "temper-glints",
+            "emitterIndex": 0
+          }
+        ],
         "notes": [
           {
             "code": "unsupported-module",

@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-03T17:37:11.156Z",
-  "sourceHash": "fnv1a32:20f9fa44",
+  "generatedAt": "2026-12-09T12:55:50.040Z",
+  "sourceHash": "fnv1a32:27f6b50a",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -10,19 +10,27 @@
       "path": "effects/armor-enhanced.json",
       "sourceEffectFile": "armor-enhanced.json",
       "sourceEffectId": "armor-enhanced",
-      "sourceHash": "fnv1a32:468aa42d",
+      "sourceHash": "fnv1a32:92180a8a",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.0.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "temper-glints",
+                "emitterIndex": 0
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -80,19 +88,34 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:f88e930c",
+      "sourceHash": "fnv1a32:55fe1c64",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.1.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "spiral-glints-1",
+                "emitterIndex": 1
+              },
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.3.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "spiral-glints-2",
+                "emitterIndex": 3
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -228,19 +251,27 @@
       "path": "effects/armor-legendary.json",
       "sourceEffectFile": "armor-legendary.json",
       "sourceEffectId": "armor-legendary",
-      "sourceHash": "fnv1a32:f5bf577f",
+      "sourceHash": "fnv1a32:97dc5a19",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.1.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "forge-embers",
+                "emitterIndex": 1
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -324,19 +355,27 @@
       "path": "effects/helmet-enhanced.json",
       "sourceEffectFile": "helmet-enhanced.json",
       "sourceEffectId": "helmet-enhanced",
-      "sourceHash": "fnv1a32:a6e9cd0b",
+      "sourceHash": "fnv1a32:756720c9",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.2.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "crown-sparks",
+                "emitterIndex": 2
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -446,19 +485,27 @@
       "path": "effects/helmet-epic.json",
       "sourceEffectFile": "helmet-epic.json",
       "sourceEffectId": "helmet-epic",
-      "sourceHash": "fnv1a32:fd5f3449",
+      "sourceHash": "fnv1a32:c68dcc3b",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.2.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "crown-sparks",
+                "emitterIndex": 2
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -568,19 +615,27 @@
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:ae06a4a4",
+      "sourceHash": "fnv1a32:1be5d0a0",
       "support": {
         "status": "supported",
         "overall": "supported",
         "targetProfile": "three-world-3d",
         "preferredBackend": "three3d",
-        "portableSubset": true,
+        "portableSubset": false,
         "backends": {
           "pixi2d": {
             "backend": "pixi2d",
-            "status": "supported",
+            "status": "blocked",
             "warnings": [],
-            "blockers": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.2.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "crown-sparks",
+                "emitterIndex": 2
+              }
+            ],
             "notes": [
               {
                 "code": "unsupported-module",
@@ -685,7 +740,13 @@
       }
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "id": "faceted-spark",
+      "type": "mesh",
+      "path": "meshes/faceted-spark.json"
+    }
+  ],
   "validation": {
     "valid": true,
     "errors": [],
