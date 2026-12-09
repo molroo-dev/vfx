@@ -2,7 +2,7 @@
   "kind": "vfx-manifest",
   "version": 1,
   "generatedAt": "2026-12-09T12:55:50.040Z",
-  "sourceHash": "fnv1a32:cd8368bc",
+  "sourceHash": "fnv1a32:270e288b",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -251,7 +251,7 @@
       "path": "effects/armor-legendary.json",
       "sourceEffectFile": "armor-legendary.json",
       "sourceEffectId": "armor-legendary",
-      "sourceHash": "fnv1a32:3819fd64",
+      "sourceHash": "fnv1a32:350d65a9",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -381,7 +381,85 @@
       "path": "effects/helmet-enhanced.json",
       "sourceEffectFile": "helmet-enhanced.json",
       "sourceEffectId": "helmet-enhanced",
-      "sourceHash": "fnv1a32:16fe034c",
+      "sourceHash": "fnv1a32:aff6cd41",
+      "support": {
+        "status": "supported",
+        "overall": "supported",
+        "targetProfile": "three-world-3d",
+        "preferredBackend": "three3d",
+        "portableSubset": false,
+        "backends": {
+          "pixi2d": {
+            "backend": "pixi2d",
+            "status": "blocked",
+            "warnings": [],
+            "blockers": [
+              {
+                "code": "mode.meshAsset",
+                "path": "emitters.0.mesh.asset",
+                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
+                "emitterId": "temper-sparks",
+                "emitterIndex": 0
+              }
+            ],
+            "notes": [
+              {
+                "code": "unsupported-module",
+                "path": "emitters.0.render.depthTest",
+                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.0.render.depthInk",
+                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              }
+            ]
+          },
+          "three3d": {
+            "backend": "three3d",
+            "status": "supported",
+            "warnings": [],
+            "blockers": []
+          }
+        },
+        "unsupportedModules": [],
+        "partialModules": [],
+        "warnings": [],
+        "notes": [
+          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+        ]
+      },
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "infos": [
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.0.render.depthTest",
+            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.0.render.depthInk",
+            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          }
+        ],
+        "blockers": []
+      }
+    },
+    {
+      "id": "helmet-epic",
+      "name": "helmet-epic",
+      "path": "effects/helmet-epic.json",
+      "sourceEffectFile": "helmet-epic.json",
+      "sourceEffectId": "helmet-epic",
+      "sourceHash": "fnv1a32:cc993967",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -398,7 +476,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "temper-sparks",
+                "emitterId": "crown-sparks",
                 "emitterIndex": 1
               }
             ],
@@ -480,142 +558,12 @@
       }
     },
     {
-      "id": "helmet-epic",
-      "name": "helmet-epic",
-      "path": "effects/helmet-epic.json",
-      "sourceEffectFile": "helmet-epic.json",
-      "sourceEffectId": "helmet-epic",
-      "sourceHash": "fnv1a32:5e2b9850",
-      "support": {
-        "status": "supported",
-        "overall": "supported",
-        "targetProfile": "three-world-3d",
-        "preferredBackend": "three3d",
-        "portableSubset": false,
-        "backends": {
-          "pixi2d": {
-            "backend": "pixi2d",
-            "status": "blocked",
-            "warnings": [],
-            "blockers": [
-              {
-                "code": "mode.meshAsset",
-                "path": "emitters.2.mesh.asset",
-                "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "crown-sparks",
-                "emitterIndex": 2
-              }
-            ],
-            "notes": [
-              {
-                "code": "unsupported-module",
-                "path": "emitters.0.render.depthTest",
-                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.0.render.depthInk",
-                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.1.render.depthTest",
-                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.1.render.depthInk",
-                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.2.render.depthTest",
-                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.2.render.depthInk",
-                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              }
-            ]
-          },
-          "three3d": {
-            "backend": "three3d",
-            "status": "supported",
-            "warnings": [],
-            "blockers": []
-          }
-        },
-        "unsupportedModules": [],
-        "partialModules": [],
-        "warnings": [],
-        "notes": [
-          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-        ]
-      },
-      "validation": {
-        "valid": true,
-        "errors": [],
-        "warnings": [],
-        "infos": [
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.0.render.depthTest",
-            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.0.render.depthInk",
-            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.1.render.depthTest",
-            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.1.render.depthInk",
-            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.2.render.depthTest",
-            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.2.render.depthInk",
-            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          }
-        ],
-        "blockers": []
-      }
-    },
-    {
       "id": "helmet-legendary",
       "name": "helmet-legendary",
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:70a352d6",
+      "sourceHash": "fnv1a32:23e1e95e",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -630,10 +578,10 @@
             "blockers": [
               {
                 "code": "mode.meshAsset",
-                "path": "emitters.2.mesh.asset",
+                "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
                 "emitterId": "crown-sparks",
-                "emitterIndex": 2
+                "emitterIndex": 1
               }
             ],
             "notes": [
@@ -656,16 +604,6 @@
                 "code": "unsupported-module",
                 "path": "emitters.1.render.depthInk",
                 "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.2.render.depthTest",
-                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
-              },
-              {
-                "code": "unsupported-module",
-                "path": "emitters.2.render.depthInk",
-                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
               }
             ]
           },
@@ -680,8 +618,6 @@
         "partialModules": [],
         "warnings": [],
         "notes": [
-          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
@@ -718,20 +654,6 @@
             "severity": "info",
             "code": "unsupported-module",
             "path": "emitters.1.render.depthInk",
-            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.2.render.depthTest",
-            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-            "backend": "pixi2d"
-          },
-          {
-            "severity": "info",
-            "code": "unsupported-module",
-            "path": "emitters.2.render.depthInk",
             "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
             "backend": "pixi2d"
           }
@@ -881,6 +803,20 @@
       {
         "severity": "info",
         "code": "unsupported-module",
+        "path": "emitters.0.render.depthTest",
+        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.0.render.depthInk",
+        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
         "path": "emitters.1.render.depthTest",
         "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
         "backend": "pixi2d"
@@ -917,62 +853,6 @@
         "severity": "info",
         "code": "unsupported-module",
         "path": "emitters.1.render.depthInk",
-        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.2.render.depthTest",
-        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.2.render.depthInk",
-        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.0.render.depthTest",
-        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.0.render.depthInk",
-        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.1.render.depthTest",
-        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.1.render.depthInk",
-        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.2.render.depthTest",
-        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
-        "backend": "pixi2d"
-      },
-      {
-        "severity": "info",
-        "code": "unsupported-module",
-        "path": "emitters.2.render.depthInk",
         "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
         "backend": "pixi2d"
       }

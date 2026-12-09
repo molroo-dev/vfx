@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-legendary.json",
   "sourceEffectId": "armor-legendary",
-  "sourceHash": "fnv1a32:3819fd64",
+  "sourceHash": "fnv1a32:350d65a9",
   "emitters": [
     {
       "id": "forge-shockwave",
@@ -5158,60 +5158,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.088,
-        "sizeEnd": 0.02,
+        "sizeStart": 0.064,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.088,
-          "min": 0.02,
-          "max": 0.088,
+          "value": 0.064,
+          "min": 0.018,
+          "max": 0.064,
           "curve": [
             {
               "x": 0,
-              "y": 0.088
+              "y": 0.064
             },
             {
               "x": 1,
-              "y": 0.02
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.02
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.088
+              "y": 0.064
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.088,
-        "sizeEndY": 0.02,
+        "sizeStartY": 0.064,
+        "sizeEndY": 0.018,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.088,
-          "min": 0.02,
-          "max": 0.088,
+          "value": 0.064,
+          "min": 0.018,
+          "max": 0.064,
           "curve": [
             {
               "x": 0,
-              "y": 0.088
+              "y": 0.064
             },
             {
               "x": 1,
-              "y": 0.02
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.02
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.088
+              "y": 0.064
             }
           ]
         },
@@ -5229,31 +5229,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.088,
-        "sizeEnd": 0.02,
+        "sizeStart": 0.064,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.088,
-          "min": 0.02,
-          "max": 0.088,
+          "value": 0.064,
+          "min": 0.018,
+          "max": 0.064,
           "curve": [
             {
               "x": 0,
-              "y": 0.088
+              "y": 0.064
             },
             {
               "x": 1,
-              "y": 0.02
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.02
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.088
+              "y": 0.064
             }
           ]
         },
@@ -5367,11 +5367,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.96
+              "alpha": 0.94
             },
             {
               "position": 0.52,
-              "alpha": 0.768
+              "alpha": 0.752
             },
             {
               "position": 1,
