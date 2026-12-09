@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-epic.json",
   "sourceEffectId": "armor-epic",
-  "sourceHash": "fnv1a32:565cff2a",
+  "sourceHash": "fnv1a32:552f071c",
   "emitters": [
     {
       "id": "arcane-spiral-1",
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.47,
+        "radius": 0.56,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.47,
-          "min": 0.47,
-          "max": 0.47,
+          "value": 0.56,
+          "min": 0.56,
+          "max": 0.56,
           "curve": [
             {
               "x": 0,
-              "y": 0.47
+              "y": 0.56
             },
             {
               "x": 1,
-              "y": 0.47
+              "y": 0.56
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.47
+              "y": 0.56
             },
             {
               "x": 1,
-              "y": 0.47
+              "y": 0.56
             }
           ]
         },
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.067,
-        "sizeEnd": 0.034,
+        "sizeStart": 0.074,
+        "sizeEnd": 0.036,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.067,
-          "min": 0.034,
-          "max": 0.067,
+          "value": 0.074,
+          "min": 0.036,
+          "max": 0.074,
           "curve": [
             {
               "x": 0,
-              "y": 0.067
+              "y": 0.074
             },
             {
               "x": 1,
-              "y": 0.034
+              "y": 0.036
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.034
+              "y": 0.036
             },
             {
               "x": 1,
-              "y": 0.067
+              "y": 0.074
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.067,
-        "sizeEndY": 0.034,
+        "sizeStartY": 0.074,
+        "sizeEndY": 0.036,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.067,
-          "min": 0.034,
-          "max": 0.067,
+          "value": 0.074,
+          "min": 0.036,
+          "max": 0.074,
           "curve": [
             {
               "x": 0,
-              "y": 0.067
+              "y": 0.074
             },
             {
               "x": 1,
-              "y": 0.034
+              "y": 0.036
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.034
+              "y": 0.036
             },
             {
               "x": 1,
-              "y": 0.067
+              "y": 0.074
             }
           ]
         },
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.42
+              "alpha": 0.58
             },
             {
               "position": 0.52,
-              "alpha": 0.336
+              "alpha": 0.46399999999999997
             },
             {
               "position": 1,
@@ -2290,30 +2290,30 @@
           }
         ],
         "shape": "circle",
-        "radius": 0.47,
+        "radius": 0.56,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.47,
-          "min": 0.47,
-          "max": 0.47,
+          "value": 0.56,
+          "min": 0.56,
+          "max": 0.56,
           "curve": [
             {
               "x": 0,
-              "y": 0.47
+              "y": 0.56
             },
             {
               "x": 1,
-              "y": 0.47
+              "y": 0.56
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.47
+              "y": 0.56
             },
             {
               "x": 1,
-              "y": 0.47
+              "y": 0.56
             }
           ]
         },
@@ -2980,60 +2980,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.057,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.07,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.057,
-        "sizeEndY": 0.016,
+        "sizeStartY": 0.07,
+        "sizeEndY": 0.018,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
@@ -3051,31 +3051,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.057,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.07,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
@@ -3189,11 +3189,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.9
+              "alpha": 0.94
             },
             {
               "position": 0.52,
-              "alpha": 0.7200000000000001
+              "alpha": 0.752
             },
             {
               "position": 1,
@@ -4457,30 +4457,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.53,
+        "radius": 0.62,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.53,
-          "min": 0.53,
-          "max": 0.53,
+          "value": 0.62,
+          "min": 0.62,
+          "max": 0.62,
           "curve": [
             {
               "x": 0,
-              "y": 0.53
+              "y": 0.62
             },
             {
               "x": 1,
-              "y": 0.53
+              "y": 0.62
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.53
+              "y": 0.62
             },
             {
               "x": 1,
-              "y": 0.53
+              "y": 0.62
             }
           ]
         },
@@ -5147,60 +5147,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.067,
-        "sizeEnd": 0.034,
+        "sizeStart": 0.074,
+        "sizeEnd": 0.036,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.067,
-          "min": 0.034,
-          "max": 0.067,
+          "value": 0.074,
+          "min": 0.036,
+          "max": 0.074,
           "curve": [
             {
               "x": 0,
-              "y": 0.067
+              "y": 0.074
             },
             {
               "x": 1,
-              "y": 0.034
+              "y": 0.036
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.034
+              "y": 0.036
             },
             {
               "x": 1,
-              "y": 0.067
+              "y": 0.074
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.067,
-        "sizeEndY": 0.034,
+        "sizeStartY": 0.074,
+        "sizeEndY": 0.036,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.067,
-          "min": 0.034,
-          "max": 0.067,
+          "value": 0.074,
+          "min": 0.036,
+          "max": 0.074,
           "curve": [
             {
               "x": 0,
-              "y": 0.067
+              "y": 0.074
             },
             {
               "x": 1,
-              "y": 0.034
+              "y": 0.036
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.034
+              "y": 0.036
             },
             {
               "x": 1,
-              "y": 0.067
+              "y": 0.074
             }
           ]
         },
@@ -5352,11 +5352,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.42
+              "alpha": 0.58
             },
             {
               "position": 0.52,
-              "alpha": 0.336
+              "alpha": 0.46399999999999997
             },
             {
               "position": 1,
@@ -6635,30 +6635,30 @@
           }
         ],
         "shape": "circle",
-        "radius": 0.53,
+        "radius": 0.62,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.53,
-          "min": 0.53,
-          "max": 0.53,
+          "value": 0.62,
+          "min": 0.62,
+          "max": 0.62,
           "curve": [
             {
               "x": 0,
-              "y": 0.53
+              "y": 0.62
             },
             {
               "x": 1,
-              "y": 0.53
+              "y": 0.62
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.53
+              "y": 0.62
             },
             {
               "x": 1,
-              "y": 0.53
+              "y": 0.62
             }
           ]
         },
@@ -7325,60 +7325,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.057,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.07,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.057,
-        "sizeEndY": 0.016,
+        "sizeStartY": 0.07,
+        "sizeEndY": 0.018,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
@@ -7396,31 +7396,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.057,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.07,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.057,
-          "min": 0.016,
-          "max": 0.057,
+          "value": 0.07,
+          "min": 0.018,
+          "max": 0.07,
           "curve": [
             {
               "x": 0,
-              "y": 0.057
+              "y": 0.07
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.057
+              "y": 0.07
             }
           ]
         },
@@ -7534,11 +7534,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.9
+              "alpha": 0.94
             },
             {
               "position": 0.52,
-              "alpha": 0.7200000000000001
+              "alpha": 0.752
             },
             {
               "position": 1,

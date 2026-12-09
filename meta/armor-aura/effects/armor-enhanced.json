@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-enhanced.json",
   "sourceEffectId": "armor-enhanced",
-  "sourceHash": "fnv1a32:92180a8a",
+  "sourceHash": "fnv1a32:fa2e035c",
   "emitters": [
     {
       "id": "temper-glints",
       "name": "temper-glints",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 14,
+      "maxParticles": 16,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 17,
+        "rate": 20,
         "rateValue": {
           "mode": "constant",
-          "value": 17,
-          "min": 17,
-          "max": 17,
+          "value": 20,
+          "min": 20,
+          "max": 20,
           "curve": [
             {
               "x": 0,
-              "y": 17
+              "y": 20
             },
             {
               "x": 1,
-              "y": 17
+              "y": 20
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 17
+              "y": 20
             },
             {
               "x": 1,
-              "y": 17
+              "y": 20
             }
           ]
         },
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.42,
+        "radius": 0.54,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.42,
-          "min": 0.42,
-          "max": 0.42,
+          "value": 0.54,
+          "min": 0.54,
+          "max": 0.54,
           "curve": [
             {
               "x": 0,
-              "y": 0.42
+              "y": 0.54
             },
             {
               "x": 1,
-              "y": 0.42
+              "y": 0.54
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.42
+              "y": 0.54
             },
             {
               "x": 1,
-              "y": 0.42
+              "y": 0.54
             }
           ]
         },
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.058,
-        "sizeEnd": 0.018,
+        "sizeStart": 0.068,
+        "sizeEnd": 0.02,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.058,
-          "min": 0.018,
-          "max": 0.058,
+          "value": 0.068,
+          "min": 0.02,
+          "max": 0.068,
           "curve": [
             {
               "x": 0,
-              "y": 0.058
+              "y": 0.068
             },
             {
               "x": 1,
-              "y": 0.018
+              "y": 0.02
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.018
+              "y": 0.02
             },
             {
               "x": 1,
-              "y": 0.058
+              "y": 0.068
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.058,
-        "sizeEndY": 0.018,
+        "sizeStartY": 0.068,
+        "sizeEndY": 0.02,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.058,
-          "min": 0.018,
-          "max": 0.058,
+          "value": 0.068,
+          "min": 0.02,
+          "max": 0.068,
           "curve": [
             {
               "x": 0,
-              "y": 0.058
+              "y": 0.068
             },
             {
               "x": 1,
-              "y": 0.018
+              "y": 0.02
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.018
+              "y": 0.02
             },
             {
               "x": 1,
-              "y": 0.058
+              "y": 0.068
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.058,
-        "sizeEnd": 0.018,
+        "sizeStart": 0.068,
+        "sizeEnd": 0.02,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.058,
-          "min": 0.018,
-          "max": 0.058,
+          "value": 0.068,
+          "min": 0.02,
+          "max": 0.068,
           "curve": [
             {
               "x": 0,
-              "y": 0.058
+              "y": 0.068
             },
             {
               "x": 1,
-              "y": 0.018
+              "y": 0.02
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.018
+              "y": 0.02
             },
             {
               "x": 1,
-              "y": 0.058
+              "y": 0.068
             }
           ]
         },
@@ -1011,11 +1011,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.84
+              "alpha": 0.88
             },
             {
               "position": 0.52,
-              "alpha": 0.672
+              "alpha": 0.7040000000000001
             },
             {
               "position": 1,

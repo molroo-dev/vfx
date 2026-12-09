@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "sword-enhanced.json",
   "sourceEffectId": "sword-enhanced",
-  "sourceHash": "fnv1a32:0ce26cdc",
+  "sourceHash": "fnv1a32:3377c315",
   "emitters": [
     {
       "id": "temper-glints-0",
       "name": "temper-glints-0",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 14,
+      "maxParticles": 15,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 18,
+        "rate": 20,
         "rateValue": {
           "mode": "constant",
-          "value": 18,
-          "min": 18,
-          "max": 18,
+          "value": 20,
+          "min": 20,
+          "max": 20,
           "curve": [
             {
               "x": 0,
-              "y": 18
+              "y": 20
             },
             {
               "x": 1,
-              "y": 18
+              "y": 20
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 18
+              "y": 20
             },
             {
               "x": 1,
-              "y": 18
+              "y": 20
             }
           ]
         },
@@ -802,31 +802,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.068,
-        "sizeEnd": 0.012920000000000001,
+        "sizeStart": 0.072,
+        "sizeEnd": 0.01368,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.068,
-          "min": 0.012920000000000001,
-          "max": 0.068,
+          "value": 0.072,
+          "min": 0.01368,
+          "max": 0.072,
           "curve": [
             {
               "x": 0,
-              "y": 0.068
+              "y": 0.072
             },
             {
               "x": 1,
-              "y": 0.012920000000000001
+              "y": 0.01368
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.012920000000000001
+              "y": 0.01368
             },
             {
               "x": 1,
-              "y": 0.068
+              "y": 0.072
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.068,
-        "sizeEnd": 0.014960000000000001,
+        "sizeStart": 0.072,
+        "sizeEnd": 0.01584,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.068,
-          "min": 0.014960000000000001,
-          "max": 0.068,
+          "value": 0.072,
+          "min": 0.01584,
+          "max": 0.072,
           "curve": [
             {
               "x": 0,
-              "y": 0.068
+              "y": 0.072
             },
             {
               "x": 1,
-              "y": 0.014960000000000001
+              "y": 0.01584
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014960000000000001
+              "y": 0.01584
             },
             {
               "x": 1,
-              "y": 0.068
+              "y": 0.072
             }
           ]
         },
@@ -1011,11 +1011,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.91
+              "alpha": 0.94
             },
             {
               "position": 0.44,
-              "alpha": 0.6916
+              "alpha": 0.7143999999999999
             },
             {
               "position": 1,
