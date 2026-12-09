@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "helmet-epic.json",
   "sourceEffectId": "helmet-epic",
-  "sourceHash": "fnv1a32:cc993967",
+  "sourceHash": "fnv1a32:36d4dfb6",
   "emitters": [
     {
       "id": "crown-wisps",
       "name": "crown-wisps",
       "enabled": true,
       "mode": "billboard",
-      "maxParticles": 10,
+      "maxParticles": 13,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 10,
+        "rate": 14,
         "rateValue": {
           "mode": "constant",
-          "value": 10,
-          "min": 10,
-          "max": 10,
+          "value": 14,
+          "min": 14,
+          "max": 14,
           "curve": [
             {
               "x": 0,
-              "y": 10
+              "y": 14
             },
             {
               "x": 1,
-              "y": 10
+              "y": 14
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 10
+              "y": 14
             },
             {
               "x": 1,
-              "y": 10
+              "y": 14
             }
           ]
         },
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.23,
+        "radius": 0.35,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.23,
-          "min": 0.23,
-          "max": 0.23,
+          "value": 0.35,
+          "min": 0.35,
+          "max": 0.35,
           "curve": [
             {
               "x": 0,
-              "y": 0.23
+              "y": 0.35
             },
             {
               "x": 1,
-              "y": 0.23
+              "y": 0.35
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.23
+              "y": 0.35
             },
             {
               "x": 1,
-              "y": 0.23
+              "y": 0.35
             }
           ]
         },
@@ -181,7 +181,7 @@
         "meshEmitFrom": "surface",
         "position": [
           0,
-          0.51,
+          0.43,
           0
         ],
         "rotation": [
@@ -686,7 +686,7 @@
           ],
           "max": [
             0,
-            0.15,
+            0.16,
             0
           ],
           "speed": {
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.036,
-        "sizeEnd": 0.014,
+        "sizeStart": 0.052,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.036,
-          "min": 0.014,
-          "max": 0.036,
+          "value": 0.052,
+          "min": 0.018,
+          "max": 0.052,
           "curve": [
             {
               "x": 0,
-              "y": 0.036
+              "y": 0.052
             },
             {
               "x": 1,
-              "y": 0.014
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.036
+              "y": 0.052
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.036,
-        "sizeEndY": 0.014,
+        "sizeStartY": 0.052,
+        "sizeEndY": 0.018,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.036,
-          "min": 0.014,
-          "max": 0.036,
+          "value": 0.052,
+          "min": 0.018,
+          "max": 0.052,
           "curve": [
             {
               "x": 0,
-              "y": 0.036
+              "y": 0.052
             },
             {
               "x": 1,
-              "y": 0.014
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.036
+              "y": 0.052
             }
           ]
         },
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.45
+              "alpha": 0.52
             },
             {
               "position": 0.52,
-              "alpha": 0.36000000000000004
+              "alpha": 0.41600000000000004
             },
             {
               "position": 1,
@@ -2187,7 +2187,7 @@
       "name": "crown-sparks",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 9,
+      "maxParticles": 10,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -2219,30 +2219,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 9,
+        "rate": 10,
         "rateValue": {
           "mode": "constant",
-          "value": 9,
-          "min": 9,
-          "max": 9,
+          "value": 10,
+          "min": 10,
+          "max": 10,
           "curve": [
             {
               "x": 0,
-              "y": 9
+              "y": 10
             },
             {
               "x": 1,
-              "y": 9
+              "y": 10
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 9
+              "y": 10
             },
             {
               "x": 1,
-              "y": 9
+              "y": 10
             }
           ]
         },
@@ -2275,30 +2275,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.23,
+        "radius": 0.36,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.23,
-          "min": 0.23,
-          "max": 0.23,
+          "value": 0.36,
+          "min": 0.36,
+          "max": 0.36,
           "curve": [
             {
               "x": 0,
-              "y": 0.23
+              "y": 0.36
             },
             {
               "x": 1,
-              "y": 0.23
+              "y": 0.36
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.23
+              "y": 0.36
             },
             {
               "x": 1,
-              "y": 0.23
+              "y": 0.36
             }
           ]
         },
@@ -2344,7 +2344,7 @@
         "meshEmitFrom": "surface",
         "position": [
           0,
-          0.51,
+          0.43,
           0
         ],
         "rotation": [
@@ -2849,7 +2849,7 @@
           ],
           "max": [
             0,
-            0.16,
+            0.18,
             0
           ],
           "speed": {
@@ -2965,60 +2965,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.038,
-        "sizeEnd": 0.014,
+        "sizeStart": 0.054,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.038,
-          "min": 0.014,
-          "max": 0.038,
+          "value": 0.054,
+          "min": 0.018,
+          "max": 0.054,
           "curve": [
             {
               "x": 0,
-              "y": 0.038
+              "y": 0.054
             },
             {
               "x": 1,
-              "y": 0.014
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.038
+              "y": 0.054
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.038,
-        "sizeEndY": 0.014,
+        "sizeStartY": 0.054,
+        "sizeEndY": 0.018,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.038,
-          "min": 0.014,
-          "max": 0.038,
+          "value": 0.054,
+          "min": 0.018,
+          "max": 0.054,
           "curve": [
             {
               "x": 0,
-              "y": 0.038
+              "y": 0.054
             },
             {
               "x": 1,
-              "y": 0.014
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.038
+              "y": 0.054
             }
           ]
         },
@@ -3036,31 +3036,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.038,
-        "sizeEnd": 0.014,
+        "sizeStart": 0.054,
+        "sizeEnd": 0.018,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.038,
-          "min": 0.014,
-          "max": 0.038,
+          "value": 0.054,
+          "min": 0.018,
+          "max": 0.054,
           "curve": [
             {
               "x": 0,
-              "y": 0.038
+              "y": 0.054
             },
             {
               "x": 1,
-              "y": 0.014
+              "y": 0.018
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.014
+              "y": 0.018
             },
             {
               "x": 1,
-              "y": 0.038
+              "y": 0.054
             }
           ]
         },
@@ -3174,11 +3174,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.9
+              "alpha": 0.92
             },
             {
               "position": 0.52,
-              "alpha": 0.7200000000000001
+              "alpha": 0.7360000000000001
             },
             {
               "position": 1,

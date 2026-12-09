@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "helmet-enhanced.json",
   "sourceEffectId": "helmet-enhanced",
-  "sourceHash": "fnv1a32:aff6cd41",
+  "sourceHash": "fnv1a32:2f1e8b99",
   "emitters": [
     {
       "id": "temper-sparks",
       "name": "temper-sparks",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 7,
+      "maxParticles": 8,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 6,
+        "rate": 8,
         "rateValue": {
           "mode": "constant",
-          "value": 6,
-          "min": 6,
-          "max": 6,
+          "value": 8,
+          "min": 8,
+          "max": 8,
           "curve": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 6
+              "y": 8
             },
             {
               "x": 1,
-              "y": 6
+              "y": 8
             }
           ]
         },
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.22,
+        "radius": 0.35,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.22,
-          "min": 0.22,
-          "max": 0.22,
+          "value": 0.35,
+          "min": 0.35,
+          "max": 0.35,
           "curve": [
             {
               "x": 0,
-              "y": 0.22
+              "y": 0.35
             },
             {
               "x": 1,
-              "y": 0.22
+              "y": 0.35
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.22
+              "y": 0.35
             },
             {
               "x": 1,
-              "y": 0.22
+              "y": 0.35
             }
           ]
         },
@@ -181,7 +181,7 @@
         "meshEmitFrom": "surface",
         "position": [
           0,
-          0.51,
+          0.43,
           0
         ],
         "rotation": [
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.032,
-        "sizeEnd": 0.012,
+        "sizeStart": 0.048,
+        "sizeEnd": 0.016,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.032,
-          "min": 0.012,
-          "max": 0.032,
+          "value": 0.048,
+          "min": 0.016,
+          "max": 0.048,
           "curve": [
             {
               "x": 0,
-              "y": 0.032
+              "y": 0.048
             },
             {
               "x": 1,
-              "y": 0.012
+              "y": 0.016
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.012
+              "y": 0.016
             },
             {
               "x": 1,
-              "y": 0.032
+              "y": 0.048
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.032,
-        "sizeEndY": 0.012,
+        "sizeStartY": 0.048,
+        "sizeEndY": 0.016,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.032,
-          "min": 0.012,
-          "max": 0.032,
+          "value": 0.048,
+          "min": 0.016,
+          "max": 0.048,
           "curve": [
             {
               "x": 0,
-              "y": 0.032
+              "y": 0.048
             },
             {
               "x": 1,
-              "y": 0.012
+              "y": 0.016
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.012
+              "y": 0.016
             },
             {
               "x": 1,
-              "y": 0.032
+              "y": 0.048
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.032,
-        "sizeEnd": 0.012,
+        "sizeStart": 0.048,
+        "sizeEnd": 0.016,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.032,
-          "min": 0.012,
-          "max": 0.032,
+          "value": 0.048,
+          "min": 0.016,
+          "max": 0.048,
           "curve": [
             {
               "x": 0,
-              "y": 0.032
+              "y": 0.048
             },
             {
               "x": 1,
-              "y": 0.012
+              "y": 0.016
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.012
+              "y": 0.016
             },
             {
               "x": 1,
-              "y": 0.032
+              "y": 0.048
             }
           ]
         },
@@ -1011,11 +1011,11 @@
             },
             {
               "position": 0.14,
-              "alpha": 0.85
+              "alpha": 0.88
             },
             {
               "position": 0.52,
-              "alpha": 0.68
+              "alpha": 0.7040000000000001
             },
             {
               "position": 1,
