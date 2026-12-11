@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "effects/loot-epic.json": {
+      "sha256": "0599f8a5a46e17e6e68877cd6b8d8ee346127dd16b4b40bba4897dfebb551d1f",
+      "bytes": 183549,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/loot-beam/v002",
+        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+      }
+    },
+    "effects/loot-legendary.json": {
+      "sha256": "47204fdb83d89218167b459f9544798d323d815cbea06303caea28d7d28bd443",
+      "bytes": 183762,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/loot-beam/v002",
+        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+      }
+    },
+    "effects/loot-rare.json": {
+      "sha256": "c8128ec496395e27721597b40a3afacd886f9ed78d5e245107c4b70a78fc3876",
+      "bytes": 137918,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/loot-beam/v002",
+        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+      }
+    },
+    "manifest.json": {
+      "sha256": "e3af87cc49f88a934926449324ea1057075904e4e943bd148039dc5f900bf9ed",
+      "bytes": 25154,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/loot-beam/v002",
+        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+      }
+    }
+  }
+}

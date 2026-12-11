@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": {
+    "effects/bow-enhanced.json": {
+      "sha256": "ee3d20ad5f99a7336e87ab7179abe3f90803b1abf8f82a1ccf798f4feca6587b",
+      "bytes": 93317,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/bow-epic.json": {
+      "sha256": "3789f351e6108dd45f957517a82afe8d1758ff8f8648c18b448c1431188f1923",
+      "bytes": 184524,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/bow-legendary.json": {
+      "sha256": "c62b40cb92e2b76bb709bee037036aed0bbdde8e1969640abccb420d1d4f5fac",
+      "bytes": 185076,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/spear-enhanced.json": {
+      "sha256": "23680640e5e56368c41cc423c387b04075767cfcb8fcfd19ebb1928baf391e40",
+      "bytes": 47270,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/spear-epic.json": {
+      "sha256": "e6bb3cabc1d6e9f8e058935ce5eec4704c8981f23b71a8fc4c00d89c4f072ee7",
+      "bytes": 92854,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/spear-legendary.json": {
+      "sha256": "10b542df0c88673b1a852950c95f44bb1ef07262faaa98e506969dcbd67e6288",
+      "bytes": 93140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/sword-enhanced.json": {
+      "sha256": "40f65a6f749ae3d2b22de595a9989491a376b7fd96efde5db678e6bfcdf14576",
+      "bytes": 47271,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/sword-epic.json": {
+      "sha256": "87b703577fded556d738431dce425082063ec6e9f6d19917be7046031c1d7f83",
+      "bytes": 92869,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/sword-legendary.json": {
+      "sha256": "5e11da9fb40122dcd496b29a3ef3a10094a373d7d4a97260f7d5efdb51ca6c46",
+      "bytes": 93155,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "manifest.json": {
+      "sha256": "382134d926b796b0cee6a67d5eabff036acaa9a820b365105dfe869495e367b6",
+      "bytes": 53699,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/weapon-aura/v009",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "meshes/faceted-spark.json": {
+      "sha256": "0f58e471db3f98c2b0f3f1a62f2d89edf7fa44d41d5f8af97cb891e67269de8f",
+      "bytes": 2725,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v015",
+        "commit": "da6bf3bd45adee14f3428f309d2e1ab1bc6ab5c7"
+      }
+    }
+  }
+}

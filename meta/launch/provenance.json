@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "effects/launch-exhaust.json": {
+      "sha256": "423b67f50cff5dd037dd29328852b9b9289b7420157b5b68df85c15b4675e80b",
+      "bytes": 228881,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/rocket-launch/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/launch-ignition.json": {
+      "sha256": "d602dbb6cfd4beaab0a39165b9233c5568ed94c9f8b4f5a5dbcb19b9dcc38442",
+      "bytes": 183292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/rocket-launch/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "manifest.json": {
+      "sha256": "e9e7f8d9e81dd5983ac77e35268e3a35aa2ad2114142178c833dbd5b54616bfd",
+      "bytes": 20173,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/rocket-launch/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

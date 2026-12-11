@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": {
+    "casting.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "casting.js": {
+      "sha256": "ce2cb0bb18d8ba3e6cd85f7d46128c9a3586b49bd445ba4148a2bf47888794a3",
+      "bytes": 272863,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    },
+    "ext.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "ext.js": {
+      "sha256": "e3b87693f6941740b23a9d801f22b0f2c8951d9dd0baf65503e5fdb0313dfaf6",
+      "bytes": 319628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    },
+    "extended.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "extended.js": {
+      "sha256": "5671affd67ddc452ca6140bc80239b89c682171573e2170293bf289695cc4790",
+      "bytes": 723221,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    },
+    "handcast.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "handcast.js": {
+      "sha256": "b739f174bb6ef2b0c716c1ea03cbf678b15cec76fd057c3cfef236365191eb20",
+      "bytes": 469486,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    },
+    "linear.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "linear.js": {
+      "sha256": "78d5008bf3c08d5a6c3d7665556f44e5aedf4608d136f134cc500437841523fe",
+      "bytes": 288105,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    },
+    "sources.json": {
+      "sha256": "2f50cb09705ab3248c3c40116905befc48fede566e4dd07cada5a494adfec223",
+      "bytes": 2104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/spell-packs/v001",
+        "commit": "c5b4077decc8f085ab2812605b838abffe397378"
+      }
+    }
+  }
+}

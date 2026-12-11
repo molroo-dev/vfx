@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "effects/swim-bubbles.json": {
+      "sha256": "6076045ab67ff18c1e4b44e8529c49f10b4cf8e8987153393726d1bd0f5dce44",
+      "bytes": 46605,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/swim/v001",
+        "commit": "e93a215bf9c598ca0895219ad4ee07a410793dd2"
+      }
+    },
+    "effects/swim-stroke.json": {
+      "sha256": "8254d04c6236c2e8fa8cdcf14d9e413e0b7f53f1a3e76353be5cdf2d58212bee",
+      "bytes": 92124,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/swim/v001",
+        "commit": "e93a215bf9c598ca0895219ad4ee07a410793dd2"
+      }
+    },
+    "effects/swim-tread.json": {
+      "sha256": "672d70d8123f4e472b714a8ae14b94bebd88087fe84b339272fc3d69401a3202",
+      "bytes": 46603,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/swim/v001",
+        "commit": "e93a215bf9c598ca0895219ad4ee07a410793dd2"
+      }
+    },
+    "manifest.json": {
+      "sha256": "509b5a15e619298a9422732b5b8e62ecea4556f16cd737207af11a56a4e8346b",
+      "bytes": 11418,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/swim/v001",
+        "commit": "e93a215bf9c598ca0895219ad4ee07a410793dd2"
+      }
+    }
+  }
+}

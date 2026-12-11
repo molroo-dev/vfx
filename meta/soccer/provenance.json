@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "effects/goal-blue.json": {
+      "sha256": "20374751acdfcc4e860771d7f5fb683c93eb47af4939261fa8115a15f14a7b6e",
+      "bytes": 137927,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/soccer/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/goal-red.json": {
+      "sha256": "b13e7e2e09f84698457c6057c15bbc6b183b8d0f77ced0a40afdacd0b268d946",
+      "bytes": 137926,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/soccer/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/kick.json": {
+      "sha256": "3628ba5a7b1f1f2124693a912d6d1445a2b15df86413b94e74e0f85229edd7c1",
+      "bytes": 137882,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/soccer/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "manifest.json": {
+      "sha256": "c7f94cf45ba41f1ffe5bb9314f93397afa38c9b3b4e2762ea37b296419a456ad",
+      "bytes": 21173,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/soccer/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    }
+  }
+}

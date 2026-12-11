@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "gear-surface.LICENSE": {
+      "sha256": "fa655f413edefb7d5416d743714e4cdd7899134b2fb4003732b2ef9eecac4fd4",
+      "bytes": 1077,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/frost-lance/v001",
+        "commit": "da6e7dfc386bac3ac63b691f919979d4b533fa21"
+      }
+    },
+    "gear-surface.js": {
+      "sha256": "61a3ca75bc5fdf1a8c427be9aaf967fb13191251b004add32d5c473406e813b1",
+      "bytes": 20246,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/gear-surface/v006",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "effects/armor-enhanced.json": {
+      "sha256": "f3d9ff42f1f04a8e4f3436720b8de8159601b50cdb2022ceec354c967b789982",
+      "bytes": 47240,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v017",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/armor-epic.json": {
+      "sha256": "bd5eed13188fe8444d6a076f53a7fb29cadc18254c83d64601a2e2ca4cdcc3fd",
+      "bytes": 185386,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v017",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/armor-legendary.json": {
+      "sha256": "2e8207c9e52d88cd45a1b3749eb9ff9b93e3bc17726c622fafaeb785579cef3f",
+      "bytes": 139285,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v018",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/helmet-enhanced.json": {
+      "sha256": "5bce7572215bdf81ead76ec6ea230f36144837f2371685959998b72a2ad4a657",
+      "bytes": 47230,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v019",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/helmet-epic.json": {
+      "sha256": "9c22b9e6629eb79dd17d2b6efa62479ce0534b39ccf3c4de48771158108f6772",
+      "bytes": 92857,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v019",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "effects/helmet-legendary.json": {
+      "sha256": "95df421921f0252eb8308ae6512f160f5477467ce1cd9590aa98878bc3874e67",
+      "bytes": 93186,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v019",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "manifest.json": {
+      "sha256": "74debca5afb3f7be997afcede9b6faba98c42690b4cbc57e30a4938eb22807c1",
+      "bytes": 34993,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v019",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "meshes/faceted-spark.json": {
+      "sha256": "0f58e471db3f98c2b0f3f1a62f2d89edf7fa44d41d5f8af97cb891e67269de8f",
+      "bytes": 2725,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/armor-aura/v015",
+        "commit": "da6bf3bd45adee14f3428f309d2e1ab1bc6ab5c7"
+      }
+    }
+  }
+}

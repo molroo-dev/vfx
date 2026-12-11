@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "62616a5f5979694a82411a612c26f0997e4306d41d32fc404b79eb58df6d4cfd",
+      "bytes": 558,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "effects/sand-drift.json": {
+      "sha256": "8301191b9b0389dd034859926ae77237233211362a640ebd02684c07f95c21e4",
+      "bytes": 91994,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/namib-sand-drift/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "manifest.json": {
+      "sha256": "05c31769955654b46d6839ab6ee1bb5638f36dc25d26d541bd36b748a67df878",
+      "bytes": 5297,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/namib-sand-drift/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    }
+  }
+}

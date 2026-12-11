@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "effects/blast.json": {
+      "sha256": "159670b63af81d9687a99dff596687586c6998d0d1d7b4cadefb2a9f6a83fbb3",
+      "bytes": 183785,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/space/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/exhaust.json": {
+      "sha256": "15ac1edc437afc142a642850c4704ca4c4f88fc02ee23680089a17fb10cdb7cf",
+      "bytes": 91908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/space/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/hit.json": {
+      "sha256": "d40f6bcb5c793b0a05180963cf4066bbecf9b63c266e2ccf11053dba89507f44",
+      "bytes": 92260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/space/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/launch.json": {
+      "sha256": "babb1c3f53c87a0eb302efb534b8e28405ac8436bc9826d46df6db117c41ed56",
+      "bytes": 46575,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/space/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "manifest.json": {
+      "sha256": "6208d225a2e8fcc8acc53def45a0e644826a5273ca60f755848bcd340935820d",
+      "bytes": 22213,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/space/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "effects/status-burn.json": {
+      "sha256": "292b5160e3188e8d7c41c937d8da35702c1ceeab5ff307bbe4d9d1df046836f2",
+      "bytes": 182953,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/status-chill.json": {
+      "sha256": "2c71a3a88f89546615cc3dca5aa58652e312ac556103cc9aa30342a688c327bd",
+      "bytes": 91999,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/status-freeze.json": {
+      "sha256": "474d0b1e673c6ad4356add79a0df60a65674431c123dcb0ed36e1f54a7cb909a",
+      "bytes": 137850,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/status-poison.json": {
+      "sha256": "470451a37267be6bdcd231a7d30ed437bfae884043a825b835bc818279dac152",
+      "bytes": 137276,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/status-root.json": {
+      "sha256": "067be47803da8fe03ef9ad551e160f08009279b1bf9926dc87126c31921199c0",
+      "bytes": 92113,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "effects/status-shock.json": {
+      "sha256": "c909afe51998246488a7f68b5f3eec472f0833534d02b4bad2bf9c071c09433e",
+      "bytes": 137582,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    },
+    "manifest.json": {
+      "sha256": "707a6170700dd6c270c20828b237637694b73027848c74601d5b0c4c843e06af",
+      "bytes": 40252,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/monster-status/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    }
+  }
+}

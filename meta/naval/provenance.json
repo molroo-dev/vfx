@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "files": {
+    "effects/cannon-fire-common.json": {
+      "sha256": "b1df80849dfeca045c2abb16936f1e4065c69a44460856270e8a150017852528",
+      "bytes": 183983,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-fire-epic.json": {
+      "sha256": "f3d4de703fb4fc2acead085cb399c3bc97f62a6c9127556281168ec6acd1b2fc",
+      "bytes": 230039,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-fire-legendary.json": {
+      "sha256": "9dcf322fc7838dbe8087f01859bfe1f4b3b2ac2c1f0170c2ab1edecd0b3fcf87",
+      "bytes": 275336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-fire-rare.json": {
+      "sha256": "1acbc94e6101c611fbdffc939d018f38186f985305f08743b2e1a4e2b181be54",
+      "bytes": 184185,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-hit-common.json": {
+      "sha256": "ac3682f89f897fd44deb1f3fc5187f05cae41ed9922e1a90d9b5a2365b1f2e6d",
+      "bytes": 229546,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-hit-epic.json": {
+      "sha256": "5dd92ba47c5f9ca831b67af888c1a3643bf13120ac419c5905a9b9abac21c4cc",
+      "bytes": 275528,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-hit-legendary.json": {
+      "sha256": "53fb480a4ba33b51695feb1e4d84e51c5ee780042ea760c47076ab0f3b309196",
+      "bytes": 321174,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-hit-rare.json": {
+      "sha256": "18be0b1d5d71970d3b5edfa22355dff06510a8bf031475b744f974c73c1c7731",
+      "bytes": 229820,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-splash.json": {
+      "sha256": "0e02e92938a41e717cfc9874437a236da61baa6b3dd3a22cf57a1ccae37ed681",
+      "bytes": 138079,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-trail-common.json": {
+      "sha256": "92150e398ed9372a149e2ad175a4f24cb11f09be29ccb3f207b69e038cf320d1",
+      "bytes": 93046,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-trail-epic.json": {
+      "sha256": "a45ad2b2cc8aa613d180ee83a6162ee03ab84841e0fa2f04413aefe1b4724351",
+      "bytes": 138633,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-trail-legendary.json": {
+      "sha256": "c39296b0f9f325f989f0b111f229249c56d8ee3f88778d865cc7d945f873d92e",
+      "bytes": 184346,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "effects/cannon-trail-rare.json": {
+      "sha256": "65341370467932c1132622237009e8ef7124e7da6b0db963de63bbaa501e4871",
+      "bytes": 93197,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "manifest.json": {
+      "sha256": "0040ddb51ae7f3fbe8762e8aff019e3be35f7df4fc9bbd63723ae114f64160dc",
+      "bytes": 129595,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/naval/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}
