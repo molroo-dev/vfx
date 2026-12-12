@@ -12,13 +12,13 @@
       }
     },
     "gear-surface.js": {
-      "sha256": "61a3ca75bc5fdf1a8c427be9aaf967fb13191251b004add32d5c473406e813b1",
-      "bytes": 20246,
+      "sha256": "9cd47d4729206f052c6e2f775278e756877d7468dd0e1a6b24bbd6ab016d4349",
+      "bytes": 20049,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/gear-surface/v006",
-        "commit": "5191a214474744965383570309dce5adf8b5427d"
+        "record": "assets/vfx/gear-surface/v007",
+        "commit": "c70b531adf843f81212ffa431ef7b1c1a0d9b3da"
       }
     }
   }
