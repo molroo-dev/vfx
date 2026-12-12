@@ -2,143 +2,143 @@
   "version": 1,
   "files": {
     "effects/cannon-fire-common.json": {
-      "sha256": "b1df80849dfeca045c2abb16936f1e4065c69a44460856270e8a150017852528",
+      "sha256": "f0cf3094b1b667759c40d95538693d50b6c170da22fa18564e2c9ed7f8abea90",
       "bytes": 183983,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-fire-epic.json": {
-      "sha256": "f3d4de703fb4fc2acead085cb399c3bc97f62a6c9127556281168ec6acd1b2fc",
+      "sha256": "2b6e6c24b4c6ef2915e076f0d31689b3b306cd39d1fc13f1f336c0544dd50dd7",
       "bytes": 230039,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-fire-legendary.json": {
-      "sha256": "9dcf322fc7838dbe8087f01859bfe1f4b3b2ac2c1f0170c2ab1edecd0b3fcf87",
+      "sha256": "1cd0151af87b934469eb640466f47872eaefd25b1638ebc60d865421e9e0c370",
       "bytes": 275336,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-fire-rare.json": {
-      "sha256": "1acbc94e6101c611fbdffc939d018f38186f985305f08743b2e1a4e2b181be54",
+      "sha256": "9e24fe50594490b4715fc3ff88b160734bc00cdcca6589881f8245da1e8bf740",
       "bytes": 184185,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-hit-common.json": {
-      "sha256": "ac3682f89f897fd44deb1f3fc5187f05cae41ed9922e1a90d9b5a2365b1f2e6d",
+      "sha256": "a20758593d5576180e677360b6411b686e8ed48daccef66017cb7a879927a47a",
       "bytes": 229546,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-hit-epic.json": {
-      "sha256": "5dd92ba47c5f9ca831b67af888c1a3643bf13120ac419c5905a9b9abac21c4cc",
+      "sha256": "f38708c33526f13f9fabf2b50a72aeb7ed0737467dd47a162b76781fc5af2cf7",
       "bytes": 275528,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-hit-legendary.json": {
-      "sha256": "53fb480a4ba33b51695feb1e4d84e51c5ee780042ea760c47076ab0f3b309196",
+      "sha256": "f0c9fde73a18d7fae333ae5e1b7b1919efa12f2cbf7e0b072bbf4c0e0a326fef",
       "bytes": 321174,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-hit-rare.json": {
-      "sha256": "18be0b1d5d71970d3b5edfa22355dff06510a8bf031475b744f974c73c1c7731",
+      "sha256": "9ff31fecb46b4b4df0fcf61959c20b6e55bc3d65f3e624763047d606eba0faad",
       "bytes": 229820,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-splash.json": {
-      "sha256": "0e02e92938a41e717cfc9874437a236da61baa6b3dd3a22cf57a1ccae37ed681",
+      "sha256": "7dc5df64e6b1d354e57343afe4dbb169edd77da79ca6cdd94b3232d67e29fcf4",
       "bytes": 138079,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-trail-common.json": {
-      "sha256": "92150e398ed9372a149e2ad175a4f24cb11f09be29ccb3f207b69e038cf320d1",
-      "bytes": 93046,
+      "sha256": "960bbc5a48dddf01b5b0883f31a141abaff8eac9438462d044ab1966d679009a",
+      "bytes": 230584,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-trail-epic.json": {
-      "sha256": "a45ad2b2cc8aa613d180ee83a6162ee03ab84841e0fa2f04413aefe1b4724351",
-      "bytes": 138633,
+      "sha256": "3a83354b081c20e24081a310b7e1c878f29a1ea3c2c5f05754bb8497176d4302",
+      "bytes": 231016,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-trail-legendary.json": {
-      "sha256": "c39296b0f9f325f989f0b111f229249c56d8ee3f88778d865cc7d945f873d92e",
-      "bytes": 184346,
+      "sha256": "c140e6b52ac2345dab42056b2285e2c8369384e454e9142145c62b8565705459",
+      "bytes": 276613,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "effects/cannon-trail-rare.json": {
-      "sha256": "65341370467932c1132622237009e8ef7124e7da6b0db963de63bbaa501e4871",
-      "bytes": 93197,
+      "sha256": "e9933709166703cab77d11d4e50009c76450bb6f0f999e3aaa932d112f207170",
+      "bytes": 230738,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     },
     "manifest.json": {
-      "sha256": "0040ddb51ae7f3fbe8762e8aff019e3be35f7df4fc9bbd63723ae114f64160dc",
-      "bytes": 129595,
+      "sha256": "88a9474c043335001cdf2a6c6402e594a8b18c5cea7fbb730960ebb9993123c9",
+      "bytes": 153793,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/naval/v001",
-        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+        "record": "assets/vfx/naval/v002",
+        "commit": "1dc6806520be4f7194f2e533f7fb6fb859789166"
       }
     }
   }
