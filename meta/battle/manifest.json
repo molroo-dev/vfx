@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-11-25T10:04:23.346Z",
-  "sourceHash": "fnv1a32:eb207da1",
+  "generatedAt": "2026-12-12T22:38:55.106Z",
+  "sourceHash": "fnv1a32:97b60247",
   "effects": [
     {
       "id": "arrow-common",
@@ -103,7 +103,7 @@
       "path": "effects/arrow-epic.json",
       "sourceEffectFile": "arrow-epic.json",
       "sourceEffectId": "arrow-epic",
-      "sourceHash": "fnv1a32:4baa1d72",
+      "sourceHash": "fnv1a32:72928310",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -118,6 +118,16 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.0.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -152,6 +162,26 @@
                 "code": "unsupported-module",
                 "path": "emitters.2.render.depthInk",
                 "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.3.render.depthTest",
+                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.3.render.depthInk",
+                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.4.render.depthTest",
+                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.4.render.depthInk",
+                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
               }
             ]
           },
@@ -163,6 +193,16 @@
                 "code": "unsupported-module",
                 "path": "emitters.0.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -170,12 +210,20 @@
         },
         "unsupportedModules": [],
         "partialModules": [
-          "emitters.0.modules.trails"
+          "emitters.0.modules.trails",
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
         "notes": [
+          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
@@ -192,6 +240,18 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.0.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -235,6 +295,34 @@
             "severity": "info",
             "code": "unsupported-module",
             "path": "emitters.2.render.depthInk",
+            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.3.render.depthTest",
+            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.3.render.depthInk",
+            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.4.render.depthTest",
+            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.4.render.depthInk",
             "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
             "backend": "pixi2d"
           }
@@ -248,7 +336,7 @@
       "path": "effects/arrow-legendary.json",
       "sourceEffectFile": "arrow-legendary.json",
       "sourceEffectId": "arrow-legendary",
-      "sourceHash": "fnv1a32:c9b7f820",
+      "sourceHash": "fnv1a32:6e1487a8",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -263,6 +351,16 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.0.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -297,6 +395,26 @@
                 "code": "unsupported-module",
                 "path": "emitters.2.render.depthInk",
                 "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.3.render.depthTest",
+                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.3.render.depthInk",
+                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.4.render.depthTest",
+                "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.4.render.depthInk",
+                "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering."
               }
             ]
           },
@@ -308,6 +426,16 @@
                 "code": "unsupported-module",
                 "path": "emitters.0.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -315,12 +443,20 @@
         },
         "unsupportedModules": [],
         "partialModules": [
-          "emitters.0.modules.trails"
+          "emitters.0.modules.trails",
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
         "notes": [
+          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+          "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
           "[pixi2d] depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
@@ -337,6 +473,18 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.0.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -380,6 +528,34 @@
             "severity": "info",
             "code": "unsupported-module",
             "path": "emitters.2.render.depthInk",
+            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.3.render.depthTest",
+            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.3.render.depthInk",
+            "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.4.render.depthTest",
+            "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+            "backend": "pixi2d"
+          },
+          {
+            "severity": "info",
+            "code": "unsupported-module",
+            "path": "emitters.4.render.depthInk",
             "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
             "backend": "pixi2d"
           }
@@ -1537,7 +1713,7 @@
       "path": "effects/slash-epic.json",
       "sourceEffectFile": "slash-epic.json",
       "sourceEffectId": "slash-epic",
-      "sourceHash": "fnv1a32:daee3e1e",
+      "sourceHash": "fnv1a32:2b8b68d0",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -1557,6 +1733,11 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -1627,6 +1808,11 @@
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -1635,9 +1821,11 @@
         "unsupportedModules": [],
         "partialModules": [
           "emitters.0.modules.trails",
-          "emitters.1.modules.trails"
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
@@ -1668,6 +1856,12 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -1752,7 +1946,7 @@
       "path": "effects/slash-legendary.json",
       "sourceEffectFile": "slash-legendary.json",
       "sourceEffectId": "slash-legendary",
-      "sourceHash": "fnv1a32:06f43a18",
+      "sourceHash": "fnv1a32:2677bef0",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -1772,6 +1966,11 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -1842,6 +2041,11 @@
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -1850,9 +2054,11 @@
         "unsupportedModules": [],
         "partialModules": [
           "emitters.0.modules.trails",
-          "emitters.1.modules.trails"
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
@@ -1883,6 +2089,12 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -2205,7 +2417,7 @@
       "path": "effects/thrust-epic.json",
       "sourceEffectFile": "thrust-epic.json",
       "sourceEffectId": "thrust-epic",
-      "sourceHash": "fnv1a32:1206fa38",
+      "sourceHash": "fnv1a32:187420ea",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -2225,6 +2437,11 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -2295,6 +2512,11 @@
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -2303,9 +2525,11 @@
         "unsupportedModules": [],
         "partialModules": [
           "emitters.0.modules.trails",
-          "emitters.1.modules.trails"
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
@@ -2336,6 +2560,12 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -2420,7 +2650,7 @@
       "path": "effects/thrust-legendary.json",
       "sourceEffectFile": "thrust-legendary.json",
       "sourceEffectId": "thrust-legendary",
-      "sourceHash": "fnv1a32:026b9bb8",
+      "sourceHash": "fnv1a32:3654669c",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -2440,6 +2670,11 @@
               {
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
@@ -2510,6 +2745,11 @@
                 "code": "unsupported-module",
                 "path": "emitters.1.modules.trails",
                 "message": "trails has partial runtime export support; validate authored subfields before shipping."
+              },
+              {
+                "code": "unsupported-module",
+                "path": "emitters.2.modules.trails",
+                "message": "trails has partial runtime export support; validate authored subfields before shipping."
               }
             ],
             "blockers": []
@@ -2518,9 +2758,11 @@
         "unsupportedModules": [],
         "partialModules": [
           "emitters.0.modules.trails",
-          "emitters.1.modules.trails"
+          "emitters.1.modules.trails",
+          "emitters.2.modules.trails"
         ],
         "warnings": [
+          "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping.",
           "trails has partial runtime export support; validate authored subfields before shipping."
         ],
@@ -2551,6 +2793,12 @@
             "severity": "warning",
             "code": "unsupported-module",
             "path": "emitters.1.modules.trails",
+            "message": "trails has partial runtime export support; validate authored subfields before shipping."
+          },
+          {
+            "severity": "warning",
+            "code": "unsupported-module",
+            "path": "emitters.2.modules.trails",
             "message": "trails has partial runtime export support; validate authored subfields before shipping."
           }
         ],
@@ -2769,7 +3017,31 @@
       {
         "severity": "warning",
         "code": "unsupported-module",
+        "path": "emitters.1.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.2.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
         "path": "emitters.0.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.1.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.2.modules.trails",
         "message": "trails has partial runtime export support; validate authored subfields before shipping."
       },
       {
@@ -2799,25 +3071,7 @@
       {
         "severity": "warning",
         "code": "unsupported-module",
-        "path": "emitters.0.modules.trails",
-        "message": "trails has partial runtime export support; validate authored subfields before shipping."
-      },
-      {
-        "severity": "warning",
-        "code": "unsupported-module",
-        "path": "emitters.1.modules.trails",
-        "message": "trails has partial runtime export support; validate authored subfields before shipping."
-      },
-      {
-        "severity": "warning",
-        "code": "unsupported-module",
-        "path": "emitters.0.modules.trails",
-        "message": "trails has partial runtime export support; validate authored subfields before shipping."
-      },
-      {
-        "severity": "warning",
-        "code": "unsupported-module",
-        "path": "emitters.0.modules.trails",
+        "path": "emitters.2.modules.trails",
         "message": "trails has partial runtime export support; validate authored subfields before shipping."
       },
       {
@@ -2835,6 +3089,24 @@
       {
         "severity": "warning",
         "code": "unsupported-module",
+        "path": "emitters.2.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.0.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.0.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
         "path": "emitters.0.modules.trails",
         "message": "trails has partial runtime export support; validate authored subfields before shipping."
       },
@@ -2842,6 +3114,30 @@
         "severity": "warning",
         "code": "unsupported-module",
         "path": "emitters.1.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.2.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.0.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.1.modules.trails",
+        "message": "trails has partial runtime export support; validate authored subfields before shipping."
+      },
+      {
+        "severity": "warning",
+        "code": "unsupported-module",
+        "path": "emitters.2.modules.trails",
         "message": "trails has partial runtime export support; validate authored subfields before shipping."
       },
       {
@@ -2911,6 +3207,34 @@
       {
         "severity": "info",
         "code": "unsupported-module",
+        "path": "emitters.3.render.depthTest",
+        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.3.render.depthInk",
+        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.4.render.depthTest",
+        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.4.render.depthInk",
+        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
         "path": "emitters.0.render.depthTest",
         "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
         "backend": "pixi2d"
@@ -2947,6 +3271,34 @@
         "severity": "info",
         "code": "unsupported-module",
         "path": "emitters.2.render.depthInk",
+        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.3.render.depthTest",
+        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.3.render.depthInk",
+        "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.4.render.depthTest",
+        "message": "depthTest exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
+        "backend": "pixi2d"
+      },
+      {
+        "severity": "info",
+        "code": "unsupported-module",
+        "path": "emitters.4.render.depthInk",
         "message": "depthInk exports as deterministic Pixi 2.5D draw-order/ink semantics, not GPU depth-buffer rendering.",
         "backend": "pixi2d"
       },
