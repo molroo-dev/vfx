@@ -3,6 +3,7 @@ varying vec3 ray;
 uniform vec3 sunDir, moonDir, sunlight, lunarDir;
 uniform float day, away, seconds;
 uniform vec2 travel;
+uniform vec4 horizonPlane;
 
 float hash(vec2 p) {
   vec3 a = fract(p.xyx * vec3(.1031,.1030,.0973));
@@ -29,11 +30,13 @@ float crater(vec2 p, vec2 center, float radius) {
 }
 void main(){
   vec3 d = normalize(ray);
-  float h = max(0.,d.y);
+  // Signed height above the camera's tangent cone, in direction space.
+  float elevation = dot(d,horizonPlane.xyz) + horizonPlane.w;
+  float h = max(0.,elevation);
   float dusk = 1.-smoothstep(.01,.24,abs(sunlight.y));
   float ds = length(d-sunDir), dm = length(d-moonDir);
   float warm = dusk*(.18+.82*exp(-ds*ds*1.5));
-  vec3 horizon = mix(vec3(.105,.175,.30),vec3(.81,.93,1.),day);
+  vec3 horizon = mix(vec3(.145,.235,.365),vec3(.81,.93,1.),day);
   horizon = mix(horizon,vec3(1.,.59,.32),warm);
   vec3 mid = mix(vec3(.048,.087,.19),vec3(.23,.64,.90),day);
   mid = mix(mid,vec3(.72,.40,.54),warm*.63);
@@ -69,7 +72,7 @@ void main(){
   }
 
   // Curved cloud deck. The daylight rim samples the same field towards the light.
-  if(d.y>-.018 && away<1.){
+  if(elevation>-.018 && away<1.){
     vec2 q = d.xz/(.19+h);
     vec2 drift = travel + seconds*vec2(.006,.001);
     vec2 p = q*1.34+drift;
@@ -77,7 +80,7 @@ void main(){
     vec2 wisps = q*vec2(.52,2.8)+drift*.42;
     float veil = smoothstep(.56,.82,.65*noise2(wisps)+.35*noise2(wisps*2.3));
     sky = mix(sky,mix(vec3(.29,.37,.54),vec3(1.),day),veil*.31*(1.-away)*smoothstep(.03,.31,h));
-    float coverage = smoothstep(.515,.563,mass)*smoothstep(-.018,.055,d.y)*(1.-away);
+    float coverage = smoothstep(.515,.563,mass)*smoothstep(-.018,.055,elevation)*(1.-away);
     if(coverage>0.){
       float shadow = field(p+.12*sunDir.xz);
       float edge = clamp(.52+(mass-shadow)*3.2+(.61-mass)*2.8,0.,1.);
