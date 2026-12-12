@@ -48,8 +48,11 @@ void main(){
   float rise = smoothstep(-.035,.012,sunlight.y);
   float halo = (.40*exp(-ds*6.)+.55*exp(-ds*32.)+.42*exp(-ds*80.))*rise*(1.-.88*away);
   sky = mix(sky,mix(vec3(1.,.94,.74),vec3(1.,.78,.32),dusk),min(.84,halo));
-  vec3 solar = mix(vec3(1.,1.,.94),mix(vec3(1.,.96,.77),vec3(1.,.58,.16),dusk),smoothstep(.005,.018,ds));
-  sky = mix(sky,solar,rise*(1.-smoothstep(.0175-aa,.0175+aa,ds)));
+  // Let the warm limb fade into the aureole without a darker ring.
+  float feather = .0013 + .00085*dusk + aa;
+  vec3 limb = mix(vec3(1.,.965,.81),vec3(1.,.815,.465),dusk);
+  vec3 solar = mix(vec3(1.,1.,.94),limb,smoothstep(.004,.020,ds));
+  sky = mix(sky,solar,rise*(1.-smoothstep(.0175-feather,.0175+feather,ds)));
 
   float phase = .5-.5*dot(normalize(sunlight),lunarDir);
   float up = smoothstep(-.014,.005,moonDir.y);
