@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-09T12:55:50.040Z",
-  "sourceHash": "fnv1a32:71337286",
+  "generatedAt": "2026-12-12T22:33:14.077Z",
+  "sourceHash": "fnv1a32:b4e8e5b6",
   "effects": [
     {
       "id": "bow-enhanced",
@@ -121,7 +121,7 @@
       "path": "effects/bow-epic.json",
       "sourceEffectFile": "bow-epic.json",
       "sourceEffectId": "bow-epic",
-      "sourceHash": "fnv1a32:d5306e4a",
+      "sourceHash": "fnv1a32:fe4c600e",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -138,14 +138,14 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               },
               {
                 "code": "mode.meshAsset",
                 "path": "emitters.3.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-1",
+                "emitterId": "facets-1",
                 "emitterIndex": 3
               }
             ],
@@ -284,7 +284,7 @@
       "path": "effects/bow-legendary.json",
       "sourceEffectFile": "bow-legendary.json",
       "sourceEffectId": "bow-legendary",
-      "sourceHash": "fnv1a32:b1ffa710",
+      "sourceHash": "fnv1a32:5ee61604",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -301,14 +301,14 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               },
               {
                 "code": "mode.meshAsset",
                 "path": "emitters.3.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-1",
+                "emitterId": "facets-1",
                 "emitterIndex": 3
               }
             ],
@@ -525,7 +525,7 @@
       "path": "effects/spear-epic.json",
       "sourceEffectFile": "spear-epic.json",
       "sourceEffectId": "spear-epic",
-      "sourceHash": "fnv1a32:efac0b10",
+      "sourceHash": "fnv1a32:6bddf2cf",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -542,7 +542,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               }
             ],
@@ -629,7 +629,7 @@
       "path": "effects/spear-legendary.json",
       "sourceEffectFile": "spear-legendary.json",
       "sourceEffectId": "spear-legendary",
-      "sourceHash": "fnv1a32:b41b6d18",
+      "sourceHash": "fnv1a32:f241d4f4",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -646,7 +646,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               }
             ],
@@ -811,7 +811,7 @@
       "path": "effects/sword-epic.json",
       "sourceEffectFile": "sword-epic.json",
       "sourceEffectId": "sword-epic",
-      "sourceHash": "fnv1a32:10c0fcc9",
+      "sourceHash": "fnv1a32:d405305c",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -828,7 +828,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               }
             ],
@@ -915,7 +915,7 @@
       "path": "effects/sword-legendary.json",
       "sourceEffectFile": "sword-legendary.json",
       "sourceEffectId": "sword-legendary",
-      "sourceHash": "fnv1a32:3b4a232f",
+      "sourceHash": "fnv1a32:1b778583",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -932,7 +932,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "embers-0",
+                "emitterId": "facets-0",
                 "emitterIndex": 1
               }
             ],
