@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "manifest.json": {
+      "sha256": "52b50b1172110811424e6e625987599b481bc5758a1649462b5f68ff05485283",
+      "bytes": 1467,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/belt-crossfire/v001",
+        "commit": "db6cb91cf088c3871bc5d41abb0aa5d337b6d4a7"
+      }
+    }
+  }
+}
