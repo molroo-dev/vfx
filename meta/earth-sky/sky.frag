@@ -70,7 +70,8 @@ void main(){
     float rock = .99-.23*maria+.12*relief+.09*(noise2(p*18.)-.5);
     vec3 lit = vec3(1.,.99,.92)*rock*(.82+.22*sqrt(max(light,0.)));
     lit = mix(lit, max(sky,vec3(.99,.98,.96)*(.8+.2*rock)),.9*(1.-night));
-    vec3 dark = mix(sky,vec3(.13,.19,.30)*rock,night*.64);
+    // Earthshine adds faint light on top of the sky so the unlit face never looks darker than the atmosphere in front of it.
+    vec3 dark = sky + vec3(.055,.08,.125)*rock*night*(1.-.7*dusk);
     sky = mix(sky,mix(dark,lit,smoothstep(-.045,.055,light)),up*(1.-smoothstep(.019-aa,.019+aa,dm)));
   }
 
