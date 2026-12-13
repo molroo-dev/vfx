@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "manifest.json": {
+      "sha256": "c4a4cad3bafdea7265de104a0e8a63853545c9c021432dab633cffc35a9035fc",
+      "bytes": 2618,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/orbit-exhaust/v001",
+        "commit": "715dda626a17ca5d242aa9cc9892e5e0f8044960"
+      }
+    }
+  }
+}

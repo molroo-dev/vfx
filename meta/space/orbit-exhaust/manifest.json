@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "layers": 33,
+  "carrier": [
+    [
+      -13.9,
+      -3,
+      -223.484,
+      8.959999999999999
+    ],
+    [
+      -57.8,
+      -1,
+      -219.878,
+      7.069999999999999
+    ],
+    [
+      -36.2,
+      -1,
+      -219.878,
+      7.069999999999999
+    ],
+    [
+      13.9,
+      -3,
+      -223.484,
+      8.959999999999999
+    ],
+    [
+      36.2,
+      -1,
+      -219.878,
+      7.069999999999999
+    ],
+    [
+      57.8,
+      -1,
+      -219.878,
+      7.069999999999999
+    ]
+  ],
+  "escort": [
+    [
+      -11,
+      0,
+      -21.435200000000002,
+      1.288
+    ],
+    [
+      -1.6,
+      0,
+      -21.1466,
+      1.029
+    ],
+    [
+      11,
+      0,
+      -21.435200000000002,
+      1.288
+    ],
+    [
+      1.6,
+      0,
+      -21.1466,
+      1.029
+    ]
+  ],
+  "vertexShader": "\nattribute vec4 nozzle;\nuniform float time, throttle, stretch, motion, power;\nvarying vec2 local;\nvarying vec3 radiance;\nvarying float halo;\n\nvoid main() {\n  int layer = gl_InstanceID % 33;\n  halo = layer == 0 ? 1. : 0.;\n  float t = max(0.,(float(layer)-1.)/31.);\n  float phase = 1.7*nozzle.x + 28.*t - time*12.;\n  float wave = sin(phase) + .44*sin(phase*1.72 + time*2.);\n  float r = nozzle.w;\n  float lengthR = stretch * (0.38 + .62*throttle);\n  float distanceR = t*lengthR;\n  float width = (.8 + .3*smoothstep(0.,.23,t)) * (1.-.52*t) * (1.+.08*motion*wave);\n  vec3 at = nozzle.xyz - vec3(0.,0.,distanceR*r);\n  at.xy += motion * r*t*.105 * vec2(wave,cos(phase*.75));\n  vec4 view = modelViewMatrix * vec4(at,1.);\n  vec3 axis = modelViewMatrix[2].xyz;\n  float scale = max(.00001,length(axis));\n  vec3 ray = view.xyz / max(.0001,length(view.xyz));\n  float side = length(cross(ray,axis / scale));\n\n  float radius = r*scale*mix(2.1*width,4.7,halo);\n  local = position.xy*2.;\n  view.xy += local*radius;\n  gl_Position = projectionMatrix*view;\n  float taper = (1.-smoothstep(.06,1.,t))*(1.-.43*t);\n  float gain = (.105+.029*lengthR*side) * (.77+.38*throttle);\n  vec3 tint = mix(vec3(.8,1.52,2.1),vec3(.04,.43,1.44),smoothstep(.01,.45,t));\n  tint = mix(tint,vec3(.07,.18,.96),smoothstep(.48,1.,t));\n  radiance = power * mix(tint*gain*taper*(1.+motion*.12*wave), vec3(.075,.38,.98)*(.48+.44*throttle),halo);\n}",
+  "fragmentShader": "\nvarying vec2 local;\nvarying vec3 radiance;\nvarying float halo;\nvoid main() {\n  float d = dot(local,local);\n  float edge = 1.-smoothstep(.55,1.,d);\n  vec3 glow = vec3(.035,.31,1.) * .22 * exp(-4.6*d);\n  vec3 light = radiance * (exp(-12.*d) + glow);\n  light = mix(light, radiance*exp(-5.*d),halo);\n  gl_FragColor = vec4(light*edge,1.);\n}"
+}
