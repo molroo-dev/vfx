@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-18T04:06:40.841Z",
-  "sourceHash": "fnv1a32:76cd846d",
+  "generatedAt": "2026-12-18T07:04:05.305Z",
+  "sourceHash": "fnv1a32:ff0d5634",
   "effects": [
     {
       "id": "arrow-common",
@@ -1472,7 +1472,7 @@
       "path": "effects/monster-critical.json",
       "sourceEffectFile": "monster-critical.json",
       "sourceEffectId": "monster-critical",
-      "sourceHash": "fnv1a32:fc83823c",
+      "sourceHash": "fnv1a32:ff0ef86a",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -1698,7 +1698,7 @@
       "path": "effects/monster-hit.json",
       "sourceEffectFile": "monster-hit.json",
       "sourceEffectId": "monster-hit",
-      "sourceHash": "fnv1a32:9201fc91",
+      "sourceHash": "fnv1a32:97150073",
       "support": {
         "status": "supported",
         "overall": "supported",

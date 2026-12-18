@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T04:06:40.841Z",
+  "generatedAt": "2026-12-18T07:04:05.305Z",
   "id": "monster-hit",
   "name": "monster-hit",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "monster-hit.json",
   "sourceEffectId": "monster-hit",
-  "sourceHash": "fnv1a32:9201fc91",
+  "sourceHash": "fnv1a32:97150073",
   "emitters": [
     {
       "id": "contact",
@@ -992,7 +992,7 @@
           1,
           1,
           0.83,
-          0.74
+          0.4588
         ],
         "end": [
           0.84,
@@ -1031,27 +1031,27 @@
           "alphaStops": [
             {
               "position": 0,
-              "alpha": 0.74
+              "alpha": 0.4588
             },
             {
               "position": 0.16667,
-              "alpha": 0.73161
+              "alpha": 0.4535982
             },
             {
               "position": 0.33333,
-              "alpha": 0.69253
+              "alpha": 0.4293686
             },
             {
               "position": 0.5,
-              "alpha": 0.60919
+              "alpha": 0.37769780000000003
             },
             {
               "position": 0.66667,
-              "alpha": 0.47146
+              "alpha": 0.2923052
             },
             {
               "position": 0.83333,
-              "alpha": 0.27089
+              "alpha": 0.1679518
             },
             {
               "position": 1,
@@ -3215,7 +3215,7 @@
           1,
           1,
           0.83,
-          0.81
+          0.5994
         ],
         "end": [
           0.84,
@@ -3254,27 +3254,27 @@
           "alphaStops": [
             {
               "position": 0,
-              "alpha": 0.81
+              "alpha": 0.5994
             },
             {
               "position": 0.16667,
-              "alpha": 0.80081
+              "alpha": 0.5925994
             },
             {
               "position": 0.33333,
-              "alpha": 0.75804
+              "alpha": 0.5609496
             },
             {
               "position": 0.5,
-              "alpha": 0.66681
+              "alpha": 0.49343940000000003
             },
             {
               "position": 0.66667,
-              "alpha": 0.51606
+              "alpha": 0.38188439999999996
             },
             {
               "position": 0.83333,
-              "alpha": 0.29651
+              "alpha": 0.21941739999999998
             },
             {
               "position": 1,
@@ -5461,23 +5461,23 @@
             },
             {
               "position": 0.16667,
-              "alpha": 0.79093
+              "alpha": 0.5852882
             },
             {
               "position": 0.33333,
-              "alpha": 0.74868
+              "alpha": 0.5540232
             },
             {
               "position": 0.5,
-              "alpha": 0.65858
+              "alpha": 0.48734920000000004
             },
             {
               "position": 0.66667,
-              "alpha": 0.50969
+              "alpha": 0.37717059999999997
             },
             {
               "position": 0.83333,
-              "alpha": 0.29285
+              "alpha": 0.21670899999999998
             },
             {
               "position": 1,
@@ -7641,7 +7641,7 @@
           1,
           1,
           0.94,
-          0.87
+          0.56
         ],
         "end": [
           0.86,
@@ -7680,27 +7680,27 @@
           "alphaStops": [
             {
               "position": 0,
-              "alpha": 0.87
+              "alpha": 0.56
             },
             {
               "position": 0.16667,
-              "alpha": 0.84583
+              "alpha": 0.54444
             },
             {
               "position": 0.33333,
-              "alpha": 0.77333
+              "alpha": 0.49778
             },
             {
               "position": 0.5,
-              "alpha": 0.6525
+              "alpha": 0.42
             },
             {
               "position": 0.66667,
-              "alpha": 0.48333
+              "alpha": 0.31111
             },
             {
               "position": 0.83333,
-              "alpha": 0.26583
+              "alpha": 0.17111
             },
             {
               "position": 1,
@@ -9864,7 +9864,7 @@
           1,
           1,
           0.94,
-          0.87
+          0.56
         ],
         "end": [
           0.86,
@@ -9903,27 +9903,27 @@
           "alphaStops": [
             {
               "position": 0,
-              "alpha": 0.87
+              "alpha": 0.56
             },
             {
               "position": 0.16667,
-              "alpha": 0.84583
+              "alpha": 0.54444
             },
             {
               "position": 0.33333,
-              "alpha": 0.77333
+              "alpha": 0.49778
             },
             {
               "position": 0.5,
-              "alpha": 0.6525
+              "alpha": 0.42
             },
             {
               "position": 0.66667,
-              "alpha": 0.48333
+              "alpha": 0.31111
             },
             {
               "position": 0.83333,
-              "alpha": 0.26583
+              "alpha": 0.17111
             },
             {
               "position": 1,
