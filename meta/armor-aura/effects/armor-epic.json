@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-12T22:21:35.150Z",
+  "generatedAt": "2026-12-18T00:57:44.203Z",
   "id": "armor-epic",
   "name": "armor-epic",
   "timeline": {
@@ -17,11 +17,11 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-epic.json",
   "sourceEffectId": "armor-epic",
-  "sourceHash": "fnv1a32:4729cc98",
+  "sourceHash": "fnv1a32:1a4248d1",
   "emitters": [
     {
-      "id": "soft-light",
-      "name": "soft-light",
+      "id": "silk-streaks",
+      "name": "silk-streaks",
       "enabled": true,
       "mode": "billboard",
       "maxParticles": 18,
@@ -802,17 +802,17 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.19,
+        "sizeStart": 0.058,
         "sizeEnd": 0.025,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.19,
+          "value": 0.058,
           "min": 0.025,
-          "max": 0.19,
+          "max": 0.058,
           "curve": [
             {
               "x": 0,
-              "y": 0.19
+              "y": 0.058
             },
             {
               "x": 1,
@@ -826,36 +826,36 @@
             },
             {
               "x": 1,
-              "y": 0.19
+              "y": 0.058
             }
           ]
         },
         "separateAxes": true,
-        "sizeStartY": 0.2508,
-        "sizeEndY": 0.033,
+        "sizeStartY": 0.15660000000000002,
+        "sizeEndY": 0.0675,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.2508,
-          "min": 0.033,
-          "max": 0.2508,
+          "value": 0.15660000000000002,
+          "min": 0.0675,
+          "max": 0.15660000000000002,
           "curve": [
             {
               "x": 0,
-              "y": 0.2508
+              "y": 0.15660000000000002
             },
             {
               "x": 1,
-              "y": 0.033
+              "y": 0.0675
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.033
+              "y": 0.0675
             },
             {
               "x": 1,
-              "y": 0.2508
+              "y": 0.15660000000000002
             }
           ]
         },
@@ -1006,12 +1006,12 @@
               "alpha": 0
             },
             {
-              "position": 0.14,
-              "alpha": 0.29
+              "position": 0.21,
+              "alpha": 0.53
             },
             {
-              "position": 0.52,
-              "alpha": 0.23199999999999998
+              "position": 0.35,
+              "alpha": 0.2862
             },
             {
               "position": 1,
@@ -2183,8 +2183,8 @@
       }
     },
     {
-      "id": "rising-facets",
-      "name": "rising-facets",
+      "id": "star-drift",
+      "name": "star-drift",
       "enabled": true,
       "mode": "mesh",
       "maxParticles": 10,
@@ -2197,7 +2197,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -2219,30 +2219,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 7,
+        "rate": 6,
         "rateValue": {
           "mode": "constant",
-          "value": 7,
-          "min": 7,
-          "max": 7,
+          "value": 6,
+          "min": 6,
+          "max": 6,
           "curve": [
             {
               "x": 0,
-              "y": 7
+              "y": 6
             },
             {
               "x": 1,
-              "y": 7
+              "y": 6
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 7
+              "y": 6
             },
             {
               "x": 1,
-              "y": 7
+              "y": 6
             }
           ]
         },
@@ -2308,7 +2308,7 @@
           0
         ],
         "angle": 25,
-        "radiusThickness": 0.22,
+        "radiusThickness": 0.15,
         "arc": 360,
         "arcMode": "random",
         "arcSpread": 0,
@@ -2366,27 +2366,27 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.865,
-          "min": 0.61,
-          "max": 1.12,
+          "value": 0.98,
+          "min": 0.72,
+          "max": 1.24,
           "curve": [
             {
               "x": 0,
-              "y": 0.865
+              "y": 0.98
             },
             {
               "x": 1,
-              "y": 0.865
+              "y": 0.98
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.61
+              "y": 0.72
             },
             {
               "x": 1,
-              "y": 1.12
+              "y": 1.24
             }
           ]
         },
@@ -2965,17 +2965,17 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.06,
+        "sizeStart": 0.082,
         "sizeEnd": 0.009,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.06,
+          "value": 0.082,
           "min": 0.009,
-          "max": 0.06,
+          "max": 0.082,
           "curve": [
             {
               "x": 0,
-              "y": 0.06
+              "y": 0.082
             },
             {
               "x": 1,
@@ -2989,22 +2989,22 @@
             },
             {
               "x": 1,
-              "y": 0.06
+              "y": 0.082
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.06,
+        "sizeStartY": 0.082,
         "sizeEndY": 0.009,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.06,
+          "value": 0.082,
           "min": 0.009,
-          "max": 0.06,
+          "max": 0.082,
           "curve": [
             {
               "x": 0,
-              "y": 0.06
+              "y": 0.082
             },
             {
               "x": 1,
@@ -3018,7 +3018,7 @@
             },
             {
               "x": 1,
-              "y": 0.06
+              "y": 0.082
             }
           ]
         },
@@ -3036,17 +3036,17 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.06,
+        "sizeStart": 0.082,
         "sizeEnd": 0.009,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.06,
+          "value": 0.082,
           "min": 0.009,
-          "max": 0.06,
+          "max": 0.082,
           "curve": [
             {
               "x": 0,
-              "y": 0.06
+              "y": 0.082
             },
             {
               "x": 1,
@@ -3060,7 +3060,7 @@
             },
             {
               "x": 1,
-              "y": 0.06
+              "y": 0.082
             }
           ]
         },
@@ -3173,12 +3173,12 @@
               "alpha": 0
             },
             {
-              "position": 0.14,
+              "position": 0.21,
               "alpha": 0.92
             },
             {
-              "position": 0.52,
-              "alpha": 0.7360000000000001
+              "position": 0.35,
+              "alpha": 0.4968000000000001
             },
             {
               "position": 1,
@@ -3299,27 +3299,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 0.54,
+              "min": 0.54,
+              "max": 0.54,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 0.54
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 0.54
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 0.54
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 0.54
                 }
               ]
             },
@@ -4373,7 +4373,7 @@
             "code": "mode.meshAsset",
             "path": "emitters.1.mesh.asset",
             "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-            "emitterId": "rising-facets",
+            "emitterId": "star-drift",
             "emitterIndex": 1
           }
         ],

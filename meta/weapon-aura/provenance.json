@@ -2,113 +2,113 @@
   "version": 1,
   "files": {
     "effects/bow-enhanced.json": {
-      "sha256": "78f2c44754e250a52579087621a03c7fcc905c105aad6f9376280b1154fe70a0",
-      "bytes": 93317,
+      "sha256": "bc150983295ffe82325e5dcfaf0a264aef862886a453d18f7cd66912d64780bf",
+      "bytes": 93381,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/bow-epic.json": {
-      "sha256": "00787d2dfa8737bc284f8feaeac8911c0529c5bfb8df48a9e23cca9ceffc8b60",
-      "bytes": 184460,
+      "sha256": "6cdbfdb10693dc61c3b651595f1e68c281d242847ae51ed340f4f4b50591be29",
+      "bytes": 184640,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/bow-legendary.json": {
-      "sha256": "a45efd1f4a2624a2a3a2d4c8704e5b64acf2e9af7a0994e218664c05a94b959b",
-      "bytes": 184702,
+      "sha256": "babde93f68b5723ac2fecc40bcaffc7ac4836cc340819bce85a840dd97914bab",
+      "bytes": 184614,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/spear-enhanced.json": {
-      "sha256": "eb1af6473e9c7a53c09aeb4da740c5fa73ee1e942da06a263afbf906787426ea",
-      "bytes": 47270,
+      "sha256": "0eb4eea3dab6728c2a08c63c7db52a2be445d67b7c6cccae4cd65285ecb5a7ef",
+      "bytes": 47310,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/spear-epic.json": {
-      "sha256": "ebdfb1f3b364ca623f3a0011d96001fdfeca4a69cdc3fe53540a9e5c7bb335fb",
-      "bytes": 92845,
+      "sha256": "d6d525f427a1cc0732cb95e9d62007e4b141f4a74aa89217f58ac1fc7d72e2e1",
+      "bytes": 92874,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/spear-legendary.json": {
-      "sha256": "8af01169481e46de8fe4bad6d8a8da7a80b2e41a67bc58d9f20da812277c35c3",
-      "bytes": 92960,
+      "sha256": "788aecb7bbe0b7fc42541f306451b9cfa8767272453792f0f0bf0638a30efdf2",
+      "bytes": 92856,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/sword-enhanced.json": {
-      "sha256": "1f81ef6afe0e9a29e5271dd6c28d98b87270da629ec41be2804344506b036cfb",
-      "bytes": 47271,
+      "sha256": "33a070e666d2ee6244e3ee7fdd0efd19054f7acde71b579d80940e16669bd9f6",
+      "bytes": 47311,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/sword-epic.json": {
-      "sha256": "66c6ad13840c2f63741d0bc51b57e98f3f727f540cd2f1250014f7370bc5558e",
-      "bytes": 92840,
+      "sha256": "09315b2f25930a73c0c8d702535afe11f0f07c50f0b640f20b711d08a2b1c524",
+      "bytes": 92868,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "effects/sword-legendary.json": {
-      "sha256": "482a151a587514cd740f4244e5c9edc62d28e59dea8fd9d7018daff808b1cb89",
-      "bytes": 92955,
+      "sha256": "8fde2861ce327b046dadd7f992f0d855f65013cdd9a08c0e890699347c53e1cd",
+      "bytes": 92850,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "manifest.json": {
-      "sha256": "9e6cd73cabaeea5aab47bc83264bfbdd1592dff855bb1685452322787f4d0bc0",
-      "bytes": 53699,
+      "sha256": "b8ee65c92b059e9b5a26d19e0783e4656337793e31361a7e4cc33e8cc6c00e0e",
+      "bytes": 53691,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/weapon-aura/v010",
-        "commit": "588f25065edcaaa66437377630cb4513ad44a91e"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     },
     "meshes/faceted-spark.json": {
-      "sha256": "0f58e471db3f98c2b0f3f1a62f2d89edf7fa44d41d5f8af97cb891e67269de8f",
-      "bytes": 2725,
+      "sha256": "5b81dcace33122a2387ef244e88e0d53708febc8b72f8fffffa91a2a3ae06d34",
+      "bytes": 4979,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/armor-aura/v015",
-        "commit": "da6bf3bd45adee14f3428f309d2e1ab1bc6ab5c7"
+        "record": "assets/vfx/weapon-aura/v011",
+        "commit": "5f2cf95d61b1f6e97a84f06e29b00f3cd6014109"
       }
     }
   }

@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-12T22:21:35.150Z",
-  "sourceHash": "fnv1a32:9d972cf6",
+  "generatedAt": "2026-12-18T00:57:44.203Z",
+  "sourceHash": "fnv1a32:dcafb4df",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -10,7 +10,7 @@
       "path": "effects/armor-enhanced.json",
       "sourceEffectFile": "armor-enhanced.json",
       "sourceEffectId": "armor-enhanced",
-      "sourceHash": "fnv1a32:fa2e035c",
+      "sourceHash": "fnv1a32:01ea4983",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -88,7 +88,7 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:4729cc98",
+      "sourceHash": "fnv1a32:1a4248d1",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -105,7 +105,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "rising-facets",
+                "emitterId": "star-drift",
                 "emitterIndex": 1
               }
             ],
@@ -192,7 +192,7 @@
       "path": "effects/armor-legendary.json",
       "sourceEffectFile": "armor-legendary.json",
       "sourceEffectId": "armor-legendary",
-      "sourceHash": "fnv1a32:1700d644",
+      "sourceHash": "fnv1a32:13a5d6d1",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -209,7 +209,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "rising-facets",
+                "emitterId": "star-drift",
                 "emitterIndex": 1
               }
             ],
@@ -296,7 +296,7 @@
       "path": "effects/helmet-enhanced.json",
       "sourceEffectFile": "helmet-enhanced.json",
       "sourceEffectId": "helmet-enhanced",
-      "sourceHash": "fnv1a32:2f1e8b99",
+      "sourceHash": "fnv1a32:2d028cf4",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -374,7 +374,7 @@
       "path": "effects/helmet-epic.json",
       "sourceEffectFile": "helmet-epic.json",
       "sourceEffectId": "helmet-epic",
-      "sourceHash": "fnv1a32:9eed6c24",
+      "sourceHash": "fnv1a32:18f329d9",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -391,7 +391,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "rising-facets",
+                "emitterId": "star-drift",
                 "emitterIndex": 1
               }
             ],
@@ -478,7 +478,7 @@
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:7d357032",
+      "sourceHash": "fnv1a32:70e57444",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -495,7 +495,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "rising-facets",
+                "emitterId": "star-drift",
                 "emitterIndex": 1
               }
             ],

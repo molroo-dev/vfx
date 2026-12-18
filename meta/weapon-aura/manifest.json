@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-12T22:33:14.077Z",
-  "sourceHash": "fnv1a32:b4e8e5b6",
+  "generatedAt": "2026-12-18T00:57:44.635Z",
+  "sourceHash": "fnv1a32:9566e977",
   "effects": [
     {
       "id": "bow-enhanced",
@@ -10,7 +10,7 @@
       "path": "effects/bow-enhanced.json",
       "sourceEffectFile": "bow-enhanced.json",
       "sourceEffectId": "bow-enhanced",
-      "sourceHash": "fnv1a32:608c2e5b",
+      "sourceHash": "fnv1a32:fef108f7",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -121,7 +121,7 @@
       "path": "effects/bow-epic.json",
       "sourceEffectFile": "bow-epic.json",
       "sourceEffectId": "bow-epic",
-      "sourceHash": "fnv1a32:fe4c600e",
+      "sourceHash": "fnv1a32:1660f184",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -138,14 +138,14 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               },
               {
                 "code": "mode.meshAsset",
                 "path": "emitters.3.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-1",
+                "emitterId": "lance-1",
                 "emitterIndex": 3
               }
             ],
@@ -284,7 +284,7 @@
       "path": "effects/bow-legendary.json",
       "sourceEffectFile": "bow-legendary.json",
       "sourceEffectId": "bow-legendary",
-      "sourceHash": "fnv1a32:5ee61604",
+      "sourceHash": "fnv1a32:065d4ba4",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -301,14 +301,14 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               },
               {
                 "code": "mode.meshAsset",
                 "path": "emitters.3.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-1",
+                "emitterId": "lance-1",
                 "emitterIndex": 3
               }
             ],
@@ -447,7 +447,7 @@
       "path": "effects/spear-enhanced.json",
       "sourceEffectFile": "spear-enhanced.json",
       "sourceEffectId": "spear-enhanced",
-      "sourceHash": "fnv1a32:fb400a95",
+      "sourceHash": "fnv1a32:f54ac7df",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -525,7 +525,7 @@
       "path": "effects/spear-epic.json",
       "sourceEffectFile": "spear-epic.json",
       "sourceEffectId": "spear-epic",
-      "sourceHash": "fnv1a32:6bddf2cf",
+      "sourceHash": "fnv1a32:4c7949c7",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -542,7 +542,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               }
             ],
@@ -629,7 +629,7 @@
       "path": "effects/spear-legendary.json",
       "sourceEffectFile": "spear-legendary.json",
       "sourceEffectId": "spear-legendary",
-      "sourceHash": "fnv1a32:f241d4f4",
+      "sourceHash": "fnv1a32:05b2d029",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -646,7 +646,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               }
             ],
@@ -733,7 +733,7 @@
       "path": "effects/sword-enhanced.json",
       "sourceEffectFile": "sword-enhanced.json",
       "sourceEffectId": "sword-enhanced",
-      "sourceHash": "fnv1a32:43c57ed3",
+      "sourceHash": "fnv1a32:f62bb3ad",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -811,7 +811,7 @@
       "path": "effects/sword-epic.json",
       "sourceEffectFile": "sword-epic.json",
       "sourceEffectId": "sword-epic",
-      "sourceHash": "fnv1a32:d405305c",
+      "sourceHash": "fnv1a32:af90ef16",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -828,7 +828,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               }
             ],
@@ -915,7 +915,7 @@
       "path": "effects/sword-legendary.json",
       "sourceEffectFile": "sword-legendary.json",
       "sourceEffectId": "sword-legendary",
-      "sourceHash": "fnv1a32:1b778583",
+      "sourceHash": "fnv1a32:59b494a2",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -932,7 +932,7 @@
                 "code": "mode.meshAsset",
                 "path": "emitters.1.mesh.asset",
                 "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-                "emitterId": "facets-0",
+                "emitterId": "lance-0",
                 "emitterIndex": 1
               }
             ],

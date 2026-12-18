@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-12T22:33:14.077Z",
+  "generatedAt": "2026-12-18T00:57:44.635Z",
   "id": "sword-enhanced",
   "name": "sword-enhanced",
   "timeline": {
@@ -17,14 +17,14 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "sword-enhanced.json",
   "sourceEffectId": "sword-enhanced",
-  "sourceHash": "fnv1a32:43c57ed3",
+  "sourceHash": "fnv1a32:f62bb3ad",
   "emitters": [
     {
       "id": "temper-glints-0",
       "name": "temper-glints-0",
       "enabled": true,
       "mode": "mesh",
-      "maxParticles": 15,
+      "maxParticles": 13,
       "duration": 4,
       "loop": true,
       "timeline": {
@@ -56,30 +56,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 20,
+        "rate": 14,
         "rateValue": {
           "mode": "constant",
-          "value": 20,
-          "min": 20,
-          "max": 20,
+          "value": 14,
+          "min": 14,
+          "max": 14,
           "curve": [
             {
               "x": 0,
-              "y": 20
+              "y": 14
             },
             {
               "x": 1,
-              "y": 20
+              "y": 14
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 20
+              "y": 14
             },
             {
               "x": 1,
-              "y": 20
+              "y": 14
             }
           ]
         },
@@ -203,27 +203,27 @@
       "initializeParticle": {
         "lifetime": {
           "mode": "random",
-          "value": 0.48,
-          "min": 0.32,
-          "max": 0.64,
+          "value": 0.55,
+          "min": 0.38,
+          "max": 0.72,
           "curve": [
             {
               "x": 0,
-              "y": 0.48
+              "y": 0.55
             },
             {
               "x": 1,
-              "y": 0.48
+              "y": 0.55
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.32
+              "y": 0.38
             },
             {
               "x": 1,
-              "y": 0.64
+              "y": 0.72
             }
           ]
         },
@@ -802,31 +802,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.058,
-        "sizeEnd": 0.01102,
+        "sizeStart": 0.052,
+        "sizeEnd": 0.00988,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.058,
-          "min": 0.01102,
-          "max": 0.058,
+          "value": 0.052,
+          "min": 0.00988,
+          "max": 0.052,
           "curve": [
             {
               "x": 0,
-              "y": 0.058
+              "y": 0.052
             },
             {
               "x": 1,
-              "y": 0.01102
+              "y": 0.00988
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.01102
+              "y": 0.00988
             },
             {
               "x": 1,
-              "y": 0.058
+              "y": 0.052
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.058,
-        "sizeEnd": 0.01276,
+        "sizeStart": 0.052,
+        "sizeEnd": 0.011439999999999999,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.058,
-          "min": 0.01276,
-          "max": 0.058,
+          "value": 0.052,
+          "min": 0.011439999999999999,
+          "max": 0.052,
           "curve": [
             {
               "x": 0,
-              "y": 0.058
+              "y": 0.052
             },
             {
               "x": 1,
-              "y": 0.01276
+              "y": 0.011439999999999999
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.01276
+              "y": 0.011439999999999999
             },
             {
               "x": 1,
-              "y": 0.058
+              "y": 0.052
             }
           ]
         },
@@ -1014,8 +1014,8 @@
               "alpha": 0.94
             },
             {
-              "position": 0.44,
-              "alpha": 0.7143999999999999
+              "position": 0.36,
+              "alpha": 0.5546
             },
             {
               "position": 1,
