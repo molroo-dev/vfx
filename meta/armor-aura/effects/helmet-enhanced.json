@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T00:57:44.203Z",
+  "generatedAt": "2026-12-18T01:06:39.911Z",
   "id": "helmet-enhanced",
   "name": "helmet-enhanced",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "helmet-enhanced.json",
   "sourceEffectId": "helmet-enhanced",
-  "sourceHash": "fnv1a32:2d028cf4",
+  "sourceHash": "fnv1a32:71b1ede6",
   "emitters": [
     {
       "id": "temper-sparks",
@@ -112,30 +112,30 @@
         },
         "bursts": [],
         "shape": "circle",
-        "radius": 0.35,
+        "radius": 0.43,
         "radiusValue": {
           "mode": "constant",
-          "value": 0.35,
-          "min": 0.35,
-          "max": 0.35,
+          "value": 0.43,
+          "min": 0.43,
+          "max": 0.43,
           "curve": [
             {
               "x": 0,
-              "y": 0.35
+              "y": 0.43
             },
             {
               "x": 1,
-              "y": 0.35
+              "y": 0.43
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.35
+              "y": 0.43
             },
             {
               "x": 1,
-              "y": 0.35
+              "y": 0.43
             }
           ]
         },
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.052,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.154,
+        "sizeEnd": 0.04,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.052,
-          "min": 0.016,
-          "max": 0.052,
+          "value": 0.154,
+          "min": 0.04,
+          "max": 0.154,
           "curve": [
             {
               "x": 0,
-              "y": 0.052
+              "y": 0.154
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.04
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.04
             },
             {
               "x": 1,
-              "y": 0.052
+              "y": 0.154
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.052,
-        "sizeEndY": 0.016,
+        "sizeStartY": 0.154,
+        "sizeEndY": 0.04,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.052,
-          "min": 0.016,
-          "max": 0.052,
+          "value": 0.154,
+          "min": 0.04,
+          "max": 0.154,
           "curve": [
             {
               "x": 0,
-              "y": 0.052
+              "y": 0.154
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.04
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.04
             },
             {
               "x": 1,
-              "y": 0.052
+              "y": 0.154
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.052,
-        "sizeEnd": 0.016,
+        "sizeStart": 0.154,
+        "sizeEnd": 0.04,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.052,
-          "min": 0.016,
-          "max": 0.052,
+          "value": 0.154,
+          "min": 0.04,
+          "max": 0.154,
           "curve": [
             {
               "x": 0,
-              "y": 0.052
+              "y": 0.154
             },
             {
               "x": 1,
-              "y": 0.016
+              "y": 0.04
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.016
+              "y": 0.04
             },
             {
               "x": 1,
-              "y": 0.052
+              "y": 0.154
             }
           ]
         },
@@ -1010,12 +1010,12 @@
               "alpha": 0
             },
             {
-              "position": 0.21,
+              "position": 0.09,
               "alpha": 0.88
             },
             {
-              "position": 0.35,
-              "alpha": 0.4752
+              "position": 0.6,
+              "alpha": 0.8008000000000001
             },
             {
               "position": 1,

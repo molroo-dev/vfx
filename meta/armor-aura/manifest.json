@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-18T00:57:44.203Z",
-  "sourceHash": "fnv1a32:dcafb4df",
+  "generatedAt": "2026-12-18T01:06:39.911Z",
+  "sourceHash": "fnv1a32:2c94fad1",
   "effects": [
     {
       "id": "armor-enhanced",
@@ -10,7 +10,7 @@
       "path": "effects/armor-enhanced.json",
       "sourceEffectFile": "armor-enhanced.json",
       "sourceEffectId": "armor-enhanced",
-      "sourceHash": "fnv1a32:01ea4983",
+      "sourceHash": "fnv1a32:9a1a6800",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -88,7 +88,7 @@
       "path": "effects/armor-epic.json",
       "sourceEffectFile": "armor-epic.json",
       "sourceEffectId": "armor-epic",
-      "sourceHash": "fnv1a32:1a4248d1",
+      "sourceHash": "fnv1a32:658e6cff",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -192,7 +192,7 @@
       "path": "effects/armor-legendary.json",
       "sourceEffectFile": "armor-legendary.json",
       "sourceEffectId": "armor-legendary",
-      "sourceHash": "fnv1a32:13a5d6d1",
+      "sourceHash": "fnv1a32:87fcc066",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -296,7 +296,7 @@
       "path": "effects/helmet-enhanced.json",
       "sourceEffectFile": "helmet-enhanced.json",
       "sourceEffectId": "helmet-enhanced",
-      "sourceHash": "fnv1a32:2d028cf4",
+      "sourceHash": "fnv1a32:71b1ede6",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -374,7 +374,7 @@
       "path": "effects/helmet-epic.json",
       "sourceEffectFile": "helmet-epic.json",
       "sourceEffectId": "helmet-epic",
-      "sourceHash": "fnv1a32:18f329d9",
+      "sourceHash": "fnv1a32:8c1d5ce9",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -478,7 +478,7 @@
       "path": "effects/helmet-legendary.json",
       "sourceEffectFile": "helmet-legendary.json",
       "sourceEffectId": "helmet-legendary",
-      "sourceHash": "fnv1a32:70e57444",
+      "sourceHash": "fnv1a32:e6cbc011",
       "support": {
         "status": "supported",
         "overall": "supported",
