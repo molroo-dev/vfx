@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-12T22:38:55.106Z",
-  "sourceHash": "fnv1a32:97b60247",
+  "generatedAt": "2026-12-18T03:36:03.867Z",
+  "sourceHash": "fnv1a32:30eadbc5",
   "effects": [
     {
       "id": "arrow-common",
@@ -103,7 +103,7 @@
       "path": "effects/arrow-epic.json",
       "sourceEffectFile": "arrow-epic.json",
       "sourceEffectId": "arrow-epic",
-      "sourceHash": "fnv1a32:72928310",
+      "sourceHash": "fnv1a32:743301d7",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -336,7 +336,7 @@
       "path": "effects/arrow-legendary.json",
       "sourceEffectFile": "arrow-legendary.json",
       "sourceEffectId": "arrow-legendary",
-      "sourceHash": "fnv1a32:6e1487a8",
+      "sourceHash": "fnv1a32:25f8a78e",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -1713,7 +1713,7 @@
       "path": "effects/slash-epic.json",
       "sourceEffectFile": "slash-epic.json",
       "sourceEffectId": "slash-epic",
-      "sourceHash": "fnv1a32:2b8b68d0",
+      "sourceHash": "fnv1a32:7a09d861",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -1946,7 +1946,7 @@
       "path": "effects/slash-legendary.json",
       "sourceEffectFile": "slash-legendary.json",
       "sourceEffectId": "slash-legendary",
-      "sourceHash": "fnv1a32:2677bef0",
+      "sourceHash": "fnv1a32:718b3b81",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -2417,7 +2417,7 @@
       "path": "effects/thrust-epic.json",
       "sourceEffectFile": "thrust-epic.json",
       "sourceEffectId": "thrust-epic",
-      "sourceHash": "fnv1a32:187420ea",
+      "sourceHash": "fnv1a32:a61bb1d5",
       "support": {
         "status": "partial",
         "overall": "partial",
@@ -2650,7 +2650,7 @@
       "path": "effects/thrust-legendary.json",
       "sourceEffectFile": "thrust-legendary.json",
       "sourceEffectId": "thrust-legendary",
-      "sourceHash": "fnv1a32:3654669c",
+      "sourceHash": "fnv1a32:9bbf849f",
       "support": {
         "status": "partial",
         "overall": "partial",
