@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-18T03:36:03.867Z",
-  "sourceHash": "fnv1a32:30eadbc5",
+  "generatedAt": "2026-12-18T03:52:02.826Z",
+  "sourceHash": "fnv1a32:179394d6",
   "effects": [
     {
       "id": "arrow-common",
@@ -662,7 +662,7 @@
       "path": "effects/bow-release.json",
       "sourceEffectFile": "bow-release.json",
       "sourceEffectId": "bow-release",
-      "sourceHash": "fnv1a32:3ae92f48",
+      "sourceHash": "fnv1a32:a8acdd25",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -732,7 +732,7 @@
       "path": "effects/hit-heavy.json",
       "sourceEffectFile": "hit-heavy.json",
       "sourceEffectId": "hit-heavy",
-      "sourceHash": "fnv1a32:607dc02e",
+      "sourceHash": "fnv1a32:7666477f",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -854,7 +854,7 @@
       "path": "effects/hit.json",
       "sourceEffectFile": "hit.json",
       "sourceEffectId": "hit",
-      "sourceHash": "fnv1a32:cab212a6",
+      "sourceHash": "fnv1a32:cdce365d",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -1472,7 +1472,7 @@
       "path": "effects/punch.json",
       "sourceEffectFile": "punch.json",
       "sourceEffectId": "punch",
-      "sourceHash": "fnv1a32:015be6ae",
+      "sourceHash": "fnv1a32:43bce8f0",
       "support": {
         "status": "supported",
         "overall": "supported",

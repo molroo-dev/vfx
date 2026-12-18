@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "files": {
+    "effects/cast-attack.json": {
+      "sha256": "c78a3d6a18bed1d9494b2b12a867b5f33b3339ad6a7be8f30d03d50ecb633f90",
+      "bytes": 48217,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/cast-blink.json": {
+      "sha256": "82b988c8361763f46bc28b56e151e7025d073d9155427b595c0c609cfe16eff5",
+      "bytes": 47762,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/cast-heal.json": {
+      "sha256": "f0d09bffef63f0e72fac88f32911dd48183227fb29a7cc2abdacc3e68f1fc293",
+      "bytes": 48088,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/cast-ward.json": {
+      "sha256": "27e06e4ffa09c8a31208294e459d38e6231093e8ad57ddf6dfbdf028a956c6a4",
+      "bytes": 47694,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/drop-epic.json": {
+      "sha256": "644e6e1d46393360893a83b34ab9dd307d59b8ec7d1194be3564bb759f275d1c",
+      "bytes": 141422,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/drop-rare.json": {
+      "sha256": "1e15f2363a3e94eff6f55acee85e04ae621526cabeec85bce6d90fb0770a8dda",
+      "bytes": 94732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/level-up.json": {
+      "sha256": "4d3b3c5208be9061fdb9e174db1a0286d949d463609b4001f328414fcf83582b",
+      "bytes": 141202,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "effects/monster-dispersal.json": {
+      "sha256": "b97d144fa5e1cb1dc0dfff7990bd478919df2cb8ce372c2a5f7b474c24e9ac9c",
+      "bytes": 234952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    },
+    "manifest.json": {
+      "sha256": "4124b7e11de5596fae2ab906429a3d43f0f14af88aa91ffa3915c251d181d007",
+      "bytes": 42382,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/mojito/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
+      }
+    }
+  }
+}

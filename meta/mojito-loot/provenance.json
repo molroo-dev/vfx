@@ -2,43 +2,43 @@
   "version": 1,
   "files": {
     "effects/loot-epic.json": {
-      "sha256": "0599f8a5a46e17e6e68877cd6b8d8ee346127dd16b4b40bba4897dfebb551d1f",
-      "bytes": 183549,
+      "sha256": "64d327cc7adbb93c633e61b382d79096999fb1b7cbb7432d10188a6cd771ef10",
+      "bytes": 187686,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/loot-beam/v002",
-        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+        "record": "assets/vfx/loot-beam/v003",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/loot-legendary.json": {
-      "sha256": "47204fdb83d89218167b459f9544798d323d815cbea06303caea28d7d28bd443",
-      "bytes": 183762,
+      "sha256": "2b7a245954ff5188badc7e43247a8fdfb698da515c98302b6455eb593c116a35",
+      "bytes": 188170,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/loot-beam/v002",
-        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+        "record": "assets/vfx/loot-beam/v003",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/loot-rare.json": {
-      "sha256": "c8128ec496395e27721597b40a3afacd886f9ed78d5e245107c4b70a78fc3876",
-      "bytes": 137918,
+      "sha256": "9c4a17ca93f02a9a13f98bfac20eb62b8f2641b611b9f53c8d8673ba59c1fed1",
+      "bytes": 141281,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/loot-beam/v002",
-        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+        "record": "assets/vfx/loot-beam/v003",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "manifest.json": {
-      "sha256": "e3af87cc49f88a934926449324ea1057075904e4e943bd148039dc5f900bf9ed",
+      "sha256": "6e2205e1327eddfff674c2e835ce29756ec37c391bebb306a2319bb6997d6263",
       "bytes": 25154,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/loot-beam/v002",
-        "commit": "c484e95e5d405a0cf57d1e5448fc0de11e438b90"
+        "record": "assets/vfx/loot-beam/v003",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     }
   }

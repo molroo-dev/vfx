@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-07T15:11:34.273Z",
-  "sourceHash": "fnv1a32:42adfeb4",
+  "generatedAt": "2026-12-18T03:52:03.405Z",
+  "sourceHash": "fnv1a32:0ac5b721",
   "effects": [
     {
       "id": "loot-epic",
@@ -10,7 +10,7 @@
       "path": "effects/loot-epic.json",
       "sourceEffectFile": "loot-epic.json",
       "sourceEffectId": "loot-epic",
-      "sourceHash": "fnv1a32:6976155b",
+      "sourceHash": "fnv1a32:ffd54f4b",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -158,7 +158,7 @@
       "path": "effects/loot-legendary.json",
       "sourceEffectFile": "loot-legendary.json",
       "sourceEffectId": "loot-legendary",
-      "sourceHash": "fnv1a32:11eb8225",
+      "sourceHash": "fnv1a32:5e2a132e",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -306,7 +306,7 @@
       "path": "effects/loot-rare.json",
       "sourceEffectFile": "loot-rare.json",
       "sourceEffectId": "loot-rare",
-      "sourceHash": "fnv1a32:4448573d",
+      "sourceHash": "fnv1a32:ef6d0a13",
       "support": {
         "status": "supported",
         "overall": "supported",

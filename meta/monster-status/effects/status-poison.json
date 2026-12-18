@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-06T04:03:52.785Z",
+  "generatedAt": "2026-12-18T03:52:03.813Z",
   "id": "status-poison",
   "name": "status-poison",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "status-poison.json",
   "sourceEffectId": "status-poison",
-  "sourceHash": "fnv1a32:044ae059",
+  "sourceHash": "fnv1a32:13e9ec09",
   "emitters": [
     {
       "id": "bubbles",
@@ -34,7 +34,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -802,31 +802,51 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.13,
-        "sizeEnd": 0.182,
+        "sizeStart": 0.10400000000000001,
+        "sizeEnd": 0.10400000000000001,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.13,
-          "min": 0.13,
-          "max": 0.182,
+          "value": 0.10400000000000001,
+          "min": 0.10400000000000001,
+          "max": 0.10400000000000001,
           "curve": [
             {
               "x": 0,
-              "y": 0.13
+              "y": 0.10400000000000001
+            },
+            {
+              "x": 0.16667,
+              "y": 0.1454375
+            },
+            {
+              "x": 0.33333,
+              "y": 0.1454375
+            },
+            {
+              "x": 0.5,
+              "y": 0.10400000000000001
+            },
+            {
+              "x": 0.66667,
+              "y": 0.1454375
+            },
+            {
+              "x": 0.83333,
+              "y": 0.1454375
             },
             {
               "x": 1,
-              "y": 0.182
+              "y": 0.10400000000000001
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.13
+              "y": 0.10400000000000001
             },
             {
               "x": 1,
-              "y": 0.182
+              "y": 0.10400000000000001
             }
           ]
         },
@@ -998,12 +1018,24 @@
               "alpha": 0
             },
             {
-              "position": 0.2,
-              "alpha": 0.9
+              "position": 0.16667,
+              "alpha": 0.587268
             },
             {
-              "position": 0.85,
-              "alpha": 0.7
+              "position": 0.33333,
+              "alpha": 0.555894
+            },
+            {
+              "position": 0.5,
+              "alpha": 0.488997
+            },
+            {
+              "position": 0.66667,
+              "alpha": 0.37844099999999997
+            },
+            {
+              "position": 0.83333,
+              "alpha": 0.21744000000000002
             },
             {
               "position": 1,
@@ -1124,27 +1156,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": -1.2,
+              "min": -1.2,
+              "max": -1.2,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -1.2
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -1.2
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -1.2
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -1.2
                 }
               ]
             },
@@ -2189,7 +2221,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -2957,31 +2989,51 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.08,
-        "sizeEnd": 0.048,
+        "sizeStart": 0.064,
+        "sizeEnd": 0.064,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.08,
-          "min": 0.048,
-          "max": 0.08,
+          "value": 0.064,
+          "min": 0.064,
+          "max": 0.064,
           "curve": [
             {
               "x": 0,
-              "y": 0.08
+              "y": 0.064
+            },
+            {
+              "x": 0.16667,
+              "y": 0.0895
+            },
+            {
+              "x": 0.33333,
+              "y": 0.0895
+            },
+            {
+              "x": 0.5,
+              "y": 0.064
+            },
+            {
+              "x": 0.66667,
+              "y": 0.0895
+            },
+            {
+              "x": 0.83333,
+              "y": 0.0895
             },
             {
               "x": 1,
-              "y": 0.048
+              "y": 0.064
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.048
+              "y": 0.064
             },
             {
               "x": 1,
-              "y": 0.08
+              "y": 0.064
             }
           ]
         },
@@ -3153,12 +3205,24 @@
               "alpha": 0
             },
             {
-              "position": 0.15,
-              "alpha": 0.9
+              "position": 0.16667,
+              "alpha": 0.587268
             },
             {
-              "position": 0.6,
-              "alpha": 0.7
+              "position": 0.33333,
+              "alpha": 0.555894
+            },
+            {
+              "position": 0.5,
+              "alpha": 0.488997
+            },
+            {
+              "position": 0.66667,
+              "alpha": 0.37844099999999997
+            },
+            {
+              "position": 0.83333,
+              "alpha": 0.21744000000000002
             },
             {
               "position": 1,
@@ -3279,27 +3343,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": -1.2,
+              "min": -1.2,
+              "max": -1.2,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -1.2
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -1.2
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -1.2
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -1.2
                 }
               ]
             },
@@ -4344,7 +4408,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -5112,31 +5176,51 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.55,
-        "sizeEnd": 0.8800000000000001,
+        "sizeStart": 0.33,
+        "sizeEnd": 0.8250000000000001,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.55,
-          "min": 0.55,
-          "max": 0.8800000000000001,
+          "value": 0.33,
+          "min": 0.33,
+          "max": 0.8250000000000001,
           "curve": [
             {
               "x": 0,
-              "y": 0.55
+              "y": 0.33
+            },
+            {
+              "x": 0.16667,
+              "y": 0.532081
+            },
+            {
+              "x": 0.33333,
+              "y": 0.6157910000000001
+            },
+            {
+              "x": 0.5,
+              "y": 0.6800200000000001
+            },
+            {
+              "x": 0.66667,
+              "y": 0.7341675000000001
+            },
+            {
+              "x": 0.83333,
+              "y": 0.7818690000000001
             },
             {
               "x": 1,
-              "y": 0.8800000000000001
+              "y": 0.8250000000000001
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.55
+              "y": 0.33
             },
             {
               "x": 1,
-              "y": 0.8800000000000001
+              "y": 0.8250000000000001
             }
           ]
         },
@@ -5308,8 +5392,24 @@
               "alpha": 0
             },
             {
-              "position": 0.3,
-              "alpha": 0.4
+              "position": 0.16667,
+              "alpha": 0.13228
+            },
+            {
+              "position": 0.33333,
+              "alpha": 0.113068
+            },
+            {
+              "position": 0.5,
+              "alpha": 0.08943600000000002
+            },
+            {
+              "position": 0.66667,
+              "alpha": 0.06237200000000001
+            },
+            {
+              "position": 0.83333,
+              "alpha": 0.032440000000000004
             },
             {
               "position": 1,
@@ -5430,27 +5530,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 0.32,
+              "min": 0.32,
+              "max": 0.32,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 0.32
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 0.32
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 0.32
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 0.32
                 }
               ]
             },

@@ -1,8 +1,8 @@
 {
   "kind": "vfx-manifest",
   "version": 1,
-  "generatedAt": "2026-12-06T04:03:52.785Z",
-  "sourceHash": "fnv1a32:cea036de",
+  "generatedAt": "2026-12-18T03:52:03.813Z",
+  "sourceHash": "fnv1a32:27b39970",
   "effects": [
     {
       "id": "status-burn",
@@ -10,7 +10,7 @@
       "path": "effects/status-burn.json",
       "sourceEffectFile": "status-burn.json",
       "sourceEffectId": "status-burn",
-      "sourceHash": "fnv1a32:e2805f17",
+      "sourceHash": "fnv1a32:8ccac6e7",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -158,7 +158,7 @@
       "path": "effects/status-chill.json",
       "sourceEffectFile": "status-chill.json",
       "sourceEffectId": "status-chill",
-      "sourceHash": "fnv1a32:786e5655",
+      "sourceHash": "fnv1a32:849708a1",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -254,7 +254,7 @@
       "path": "effects/status-freeze.json",
       "sourceEffectFile": "status-freeze.json",
       "sourceEffectId": "status-freeze",
-      "sourceHash": "fnv1a32:d7d52e18",
+      "sourceHash": "fnv1a32:433342c1",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -376,7 +376,7 @@
       "path": "effects/status-poison.json",
       "sourceEffectFile": "status-poison.json",
       "sourceEffectId": "status-poison",
-      "sourceHash": "fnv1a32:044ae059",
+      "sourceHash": "fnv1a32:13e9ec09",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -498,7 +498,7 @@
       "path": "effects/status-root.json",
       "sourceEffectFile": "status-root.json",
       "sourceEffectId": "status-root",
-      "sourceHash": "fnv1a32:d0789254",
+      "sourceHash": "fnv1a32:23645205",
       "support": {
         "status": "supported",
         "overall": "supported",
@@ -594,7 +594,7 @@
       "path": "effects/status-shock.json",
       "sourceEffectFile": "status-shock.json",
       "sourceEffectId": "status-shock",
-      "sourceHash": "fnv1a32:e9a8fd40",
+      "sourceHash": "fnv1a32:96ea85d8",
       "support": {
         "status": "supported",
         "overall": "supported",

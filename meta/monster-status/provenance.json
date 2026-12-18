@@ -2,73 +2,73 @@
   "version": 1,
   "files": {
     "effects/status-burn.json": {
-      "sha256": "292b5160e3188e8d7c41c937d8da35702c1ceeab5ff307bbe4d9d1df046836f2",
-      "bytes": 182953,
+      "sha256": "7abc4a35b638a0abcd5e8b9c8970e4e7b196810353aab71c66d2f9a364c9912c",
+      "bytes": 187301,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/status-chill.json": {
-      "sha256": "2c71a3a88f89546615cc3dca5aa58652e312ac556103cc9aa30342a688c327bd",
-      "bytes": 91999,
+      "sha256": "986cfcf3332c0b0ce1c77ecfd098f14a8aacfebddbd3030dc6c675b3dbc2f43f",
+      "bytes": 94261,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/status-freeze.json": {
-      "sha256": "474d0b1e673c6ad4356add79a0df60a65674431c123dcb0ed36e1f54a7cb909a",
-      "bytes": 137850,
+      "sha256": "88573b634cca650819c4d5208515beb21ae1dc059ea481dd3351e4b8d887a3d0",
+      "bytes": 141335,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/status-poison.json": {
-      "sha256": "470451a37267be6bdcd231a7d30ed437bfae884043a825b835bc818279dac152",
-      "bytes": 137276,
+      "sha256": "650d4efda3d0a1314f46caf2e22d1e90f6cb6e841b964999c0f04ef924291cb2",
+      "bytes": 139847,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/status-root.json": {
-      "sha256": "067be47803da8fe03ef9ad551e160f08009279b1bf9926dc87126c31921199c0",
-      "bytes": 92113,
+      "sha256": "122536182110ea27aabf4281732d413489d031cd7333c2af6b4f9552b7b746e1",
+      "bytes": 94087,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "effects/status-shock.json": {
-      "sha256": "c909afe51998246488a7f68b5f3eec472f0833534d02b4bad2bf9c071c09433e",
-      "bytes": 137582,
+      "sha256": "cd3d9937389be17919d72abab3c6c236c2b3399b639abaa1a8406abff1015504",
+      "bytes": 140928,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     },
     "manifest.json": {
-      "sha256": "707a6170700dd6c270c20828b237637694b73027848c74601d5b0c4c843e06af",
+      "sha256": "b4a1eea007f7b3df83c7605e55a98af3fcb5019174be78e84a4d3954a3f5981d",
       "bytes": 40252,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/monster-status/v001",
-        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+        "record": "assets/vfx/monster-status/v002",
+        "commit": "db792f98328645ffb03fe19781423ca90119df04"
       }
     }
   }
