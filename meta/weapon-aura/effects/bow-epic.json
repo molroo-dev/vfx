@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T02:28:10.836Z",
+  "generatedAt": "2026-12-18T02:35:24.040Z",
   "id": "bow-epic",
   "name": "bow-epic",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "bow-epic.json",
   "sourceEffectId": "bow-epic",
-  "sourceHash": "fnv1a32:b69c6178",
+  "sourceHash": "fnv1a32:8f6b1c44",
   "emitters": [
     {
       "id": "diamond-0",
@@ -34,7 +34,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -140,9 +140,9 @@
           ]
         },
         "box": [
-          0.14,
-          0.21,
-          0.16
+          0.06,
+          0.12,
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -180,7 +180,7 @@
         "meshAsset": null,
         "meshEmitFrom": "surface",
         "position": [
-          0,
+          0.15,
           -0.5,
           0.08
         ],
@@ -802,60 +802,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.12359999999999999,
-        "sizeEnd": 0.023483999999999998,
+        "sizeStart": 0.15656,
+        "sizeEnd": 0.029746400000000003,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.12359999999999999,
-          "min": 0.023483999999999998,
-          "max": 0.12359999999999999,
+          "value": 0.15656,
+          "min": 0.029746400000000003,
+          "max": 0.15656,
           "curve": [
             {
               "x": 0,
-              "y": 0.12359999999999999
+              "y": 0.15656
             },
             {
               "x": 1,
-              "y": 0.023483999999999998
+              "y": 0.029746400000000003
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.023483999999999998
+              "y": 0.029746400000000003
             },
             {
               "x": 1,
-              "y": 0.12359999999999999
+              "y": 0.15656
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.34607999999999994,
-        "sizeEndY": 0.029663999999999996,
+        "sizeStartY": 0.438368,
+        "sizeEndY": 0.0375744,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.34607999999999994,
-          "min": 0.029663999999999996,
-          "max": 0.34607999999999994,
+          "value": 0.438368,
+          "min": 0.0375744,
+          "max": 0.438368,
           "curve": [
             {
               "x": 0,
-              "y": 0.34607999999999994
+              "y": 0.438368
             },
             {
               "x": 1,
-              "y": 0.029663999999999996
+              "y": 0.0375744
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.029663999999999996
+              "y": 0.0375744
             },
             {
               "x": 1,
-              "y": 0.34607999999999994
+              "y": 0.438368
             }
           ]
         },
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 1
+              "alpha": 0.73
             },
             {
               "position": 0.56,
-              "alpha": 0.89
+              "alpha": 0.6496999999999999
             },
             {
               "position": 1,
@@ -1132,27 +1132,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": -7,
+              "min": -7,
+              "max": -7,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -7
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -7
                 }
               ]
             },
@@ -2197,7 +2197,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -2303,9 +2303,9 @@
           ]
         },
         "box": [
-          0.14,
-          0.21,
-          0.16
+          0.06,
+          0.12,
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -2343,7 +2343,7 @@
         "meshAsset": null,
         "meshEmitFrom": "surface",
         "position": [
-          0,
+          -0.15,
           -0.5,
           0.08
         ],
@@ -2965,60 +2965,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.0721,
-        "sizeEnd": 0.013699,
+        "sizeStart": 0.10093999999999999,
+        "sizeEnd": 0.019178599999999997,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.0721,
-          "min": 0.013699,
-          "max": 0.0721,
+          "value": 0.10093999999999999,
+          "min": 0.019178599999999997,
+          "max": 0.10093999999999999,
           "curve": [
             {
               "x": 0,
-              "y": 0.0721
+              "y": 0.10093999999999999
             },
             {
               "x": 1,
-              "y": 0.013699
+              "y": 0.019178599999999997
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.013699
+              "y": 0.019178599999999997
             },
             {
               "x": 1,
-              "y": 0.0721
+              "y": 0.10093999999999999
             }
           ]
         },
         "separateAxes": true,
-        "sizeStartY": 0.20187999999999998,
-        "sizeEndY": 0.017304,
+        "sizeStartY": 0.28263199999999994,
+        "sizeEndY": 0.024225599999999996,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.20187999999999998,
-          "min": 0.017304,
-          "max": 0.20187999999999998,
+          "value": 0.28263199999999994,
+          "min": 0.024225599999999996,
+          "max": 0.28263199999999994,
           "curve": [
             {
               "x": 0,
-              "y": 0.20187999999999998
+              "y": 0.28263199999999994
             },
             {
               "x": 1,
-              "y": 0.017304
+              "y": 0.024225599999999996
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.017304
+              "y": 0.024225599999999996
             },
             {
               "x": 1,
-              "y": 0.20187999999999998
+              "y": 0.28263199999999994
             }
           ]
         },
@@ -3170,11 +3170,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.83
+              "alpha": 0.64
             },
             {
               "position": 0.56,
-              "alpha": 0.7387
+              "alpha": 0.5696
             },
             {
               "position": 1,
@@ -3295,27 +3295,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 7,
+              "min": 7,
+              "max": 7,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 7
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 7
                 }
               ]
             },
@@ -4360,7 +4360,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -4466,9 +4466,9 @@
           ]
         },
         "box": [
-          0.14,
-          0.21,
-          0.16
+          0.06,
+          0.12,
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -4506,7 +4506,7 @@
         "meshAsset": null,
         "meshEmitFrom": "surface",
         "position": [
-          0,
+          0.15,
           0.5,
           0.08
         ],
@@ -5128,60 +5128,60 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.12359999999999999,
-        "sizeEnd": 0.023483999999999998,
+        "sizeStart": 0.15656,
+        "sizeEnd": 0.029746400000000003,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.12359999999999999,
-          "min": 0.023483999999999998,
-          "max": 0.12359999999999999,
+          "value": 0.15656,
+          "min": 0.029746400000000003,
+          "max": 0.15656,
           "curve": [
             {
               "x": 0,
-              "y": 0.12359999999999999
+              "y": 0.15656
             },
             {
               "x": 1,
-              "y": 0.023483999999999998
+              "y": 0.029746400000000003
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.023483999999999998
+              "y": 0.029746400000000003
             },
             {
               "x": 1,
-              "y": 0.12359999999999999
+              "y": 0.15656
             }
           ]
         },
         "separateAxes": false,
-        "sizeStartY": 0.34607999999999994,
-        "sizeEndY": 0.029663999999999996,
+        "sizeStartY": 0.438368,
+        "sizeEndY": 0.0375744,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.34607999999999994,
-          "min": 0.029663999999999996,
-          "max": 0.34607999999999994,
+          "value": 0.438368,
+          "min": 0.0375744,
+          "max": 0.438368,
           "curve": [
             {
               "x": 0,
-              "y": 0.34607999999999994
+              "y": 0.438368
             },
             {
               "x": 1,
-              "y": 0.029663999999999996
+              "y": 0.0375744
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.029663999999999996
+              "y": 0.0375744
             },
             {
               "x": 1,
-              "y": 0.34607999999999994
+              "y": 0.438368
             }
           ]
         },
@@ -5333,11 +5333,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 1
+              "alpha": 0.73
             },
             {
               "position": 0.56,
-              "alpha": 0.89
+              "alpha": 0.6496999999999999
             },
             {
               "position": 1,
@@ -5458,27 +5458,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 7,
+              "min": 7,
+              "max": 7,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 7
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 7
                 }
               ]
             },
@@ -6523,7 +6523,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -6629,9 +6629,9 @@
           ]
         },
         "box": [
-          0.14,
-          0.21,
-          0.16
+          0.06,
+          0.12,
+          0.05
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -6669,7 +6669,7 @@
         "meshAsset": null,
         "meshEmitFrom": "surface",
         "position": [
-          0,
+          -0.15,
           0.5,
           0.08
         ],
@@ -7291,60 +7291,60 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.0721,
-        "sizeEnd": 0.013699,
+        "sizeStart": 0.10093999999999999,
+        "sizeEnd": 0.019178599999999997,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.0721,
-          "min": 0.013699,
-          "max": 0.0721,
+          "value": 0.10093999999999999,
+          "min": 0.019178599999999997,
+          "max": 0.10093999999999999,
           "curve": [
             {
               "x": 0,
-              "y": 0.0721
+              "y": 0.10093999999999999
             },
             {
               "x": 1,
-              "y": 0.013699
+              "y": 0.019178599999999997
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.013699
+              "y": 0.019178599999999997
             },
             {
               "x": 1,
-              "y": 0.0721
+              "y": 0.10093999999999999
             }
           ]
         },
         "separateAxes": true,
-        "sizeStartY": 0.20187999999999998,
-        "sizeEndY": 0.017304,
+        "sizeStartY": 0.28263199999999994,
+        "sizeEndY": 0.024225599999999996,
         "sizeValueY": {
           "mode": "curve",
-          "value": 0.20187999999999998,
-          "min": 0.017304,
-          "max": 0.20187999999999998,
+          "value": 0.28263199999999994,
+          "min": 0.024225599999999996,
+          "max": 0.28263199999999994,
           "curve": [
             {
               "x": 0,
-              "y": 0.20187999999999998
+              "y": 0.28263199999999994
             },
             {
               "x": 1,
-              "y": 0.017304
+              "y": 0.024225599999999996
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.017304
+              "y": 0.024225599999999996
             },
             {
               "x": 1,
-              "y": 0.20187999999999998
+              "y": 0.28263199999999994
             }
           ]
         },
@@ -7496,11 +7496,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.83
+              "alpha": 0.64
             },
             {
               "position": 0.56,
-              "alpha": 0.7387
+              "alpha": 0.5696
             },
             {
               "position": 1,
@@ -7621,27 +7621,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": -7,
+              "min": -7,
+              "max": -7,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -7
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": -7
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": -7
                 }
               ]
             },

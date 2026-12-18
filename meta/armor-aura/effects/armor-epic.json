@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T02:28:10.362Z",
+  "generatedAt": "2026-12-18T02:35:23.573Z",
   "id": "armor-epic",
   "name": "armor-epic",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "armor-epic.json",
   "sourceEffectId": "armor-epic",
-  "sourceHash": "fnv1a32:d8873b06",
+  "sourceHash": "fnv1a32:c48c5186",
   "emitters": [
     {
       "id": "inward-diamonds",
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.09,
-              "alpha": 0.98
+              "alpha": 0.73
             },
             {
               "position": 0.6,
-              "alpha": 0.8918
+              "alpha": 0.6643
             },
             {
               "position": 1,
@@ -3170,11 +3170,11 @@
             },
             {
               "position": 0.09,
-              "alpha": 0.88
+              "alpha": 0.64
             },
             {
               "position": 0.6,
-              "alpha": 0.8008000000000001
+              "alpha": 0.5824
             },
             {
               "position": 1,

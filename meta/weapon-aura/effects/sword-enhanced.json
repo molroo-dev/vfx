@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T02:28:10.836Z",
+  "generatedAt": "2026-12-18T02:35:24.040Z",
   "id": "sword-enhanced",
   "name": "sword-enhanced",
   "timeline": {
@@ -17,11 +17,11 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "sword-enhanced.json",
   "sourceEffectId": "sword-enhanced",
-  "sourceHash": "fnv1a32:714ec3b6",
+  "sourceHash": "fnv1a32:966c0121",
   "emitters": [
     {
-      "id": "temper-glints-0",
-      "name": "temper-glints-0",
+      "id": "temper-wave-0",
+      "name": "temper-wave-0",
       "enabled": true,
       "mode": "mesh",
       "maxParticles": 13,
@@ -34,7 +34,7 @@
       },
       "modules": {
         "velocity": false,
-        "velocityOverLifetime": false,
+        "velocityOverLifetime": true,
         "limitVelocityOverLifetime": false,
         "inheritVelocity": false,
         "color": true,
@@ -140,9 +140,9 @@
           ]
         },
         "box": [
-          0.17850000000000002,
+          0.068,
           0.4,
-          0.1155
+          0.0572
         ],
         "angle": 25,
         "radiusThickness": 1,
@@ -180,7 +180,7 @@
         "meshAsset": null,
         "meshEmitFrom": "surface",
         "position": [
-          0,
+          0.119,
           0.14,
           0
         ],
@@ -680,14 +680,14 @@
         "velocity": {
           "mode": "vector",
           "min": [
-            -0.09,
-            0.24,
-            -0.04
+            -0.2,
+            0.2205,
+            -0.08
           ],
           "max": [
-            0.09,
-            0.38,
-            0.04
+            0.2,
+            0.6125,
+            0.08
           ],
           "speed": {
             "mode": "constant",
@@ -802,31 +802,31 @@
       },
       "billboard": {
         "shape": "square",
-        "sizeStart": 0.128,
-        "sizeEnd": 0.02432,
+        "sizeStart": 0.155,
+        "sizeEnd": 0.02945,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.128,
-          "min": 0.02432,
-          "max": 0.128,
+          "value": 0.155,
+          "min": 0.02945,
+          "max": 0.155,
           "curve": [
             {
               "x": 0,
-              "y": 0.128
+              "y": 0.155
             },
             {
               "x": 1,
-              "y": 0.02432
+              "y": 0.02945
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.02432
+              "y": 0.02945
             },
             {
               "x": 1,
-              "y": 0.128
+              "y": 0.155
             }
           ]
         },
@@ -873,31 +873,31 @@
           "id": "faceted-spark",
           "path": "meshes/faceted-spark.json"
         },
-        "sizeStart": 0.128,
-        "sizeEnd": 0.02816,
+        "sizeStart": 0.155,
+        "sizeEnd": 0.0341,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.128,
-          "min": 0.02816,
-          "max": 0.128,
+          "value": 0.155,
+          "min": 0.0341,
+          "max": 0.155,
           "curve": [
             {
               "x": 0,
-              "y": 0.128
+              "y": 0.155
             },
             {
               "x": 1,
-              "y": 0.02816
+              "y": 0.0341
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.02816
+              "y": 0.0341
             },
             {
               "x": 1,
-              "y": 0.128
+              "y": 0.155
             }
           ]
         },
@@ -1011,11 +1011,11 @@
             },
             {
               "position": 0.12,
-              "alpha": 0.94
+              "alpha": 0.64
             },
             {
               "position": 0.56,
-              "alpha": 0.8366
+              "alpha": 0.5696
             },
             {
               "position": 1,
@@ -1136,27 +1136,27 @@
             },
             "y": {
               "mode": "constant",
-              "value": 0,
-              "min": 0,
-              "max": 0,
+              "value": 6,
+              "min": 6,
+              "max": 6,
               "curve": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 6
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 6
                 }
               ],
               "curveB": [
                 {
                   "x": 0,
-                  "y": 0
+                  "y": 6
                 },
                 {
                   "x": 1,
-                  "y": 0
+                  "y": 6
                 }
               ]
             },
@@ -2210,7 +2210,7 @@
             "code": "mode.meshAsset",
             "path": "emitters.0.mesh.asset",
             "message": "Mesh particle assets require the Three 3D/world backend; Pixi does not render prepared 3D mesh geometry.",
-            "emitterId": "temper-glints-0",
+            "emitterId": "temper-wave-0",
             "emitterIndex": 0
           }
         ],

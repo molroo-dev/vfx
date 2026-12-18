@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-18T02:28:10.362Z",
+  "generatedAt": "2026-12-18T02:35:23.573Z",
   "id": "helmet-legendary",
   "name": "helmet-legendary",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "helmet-legendary.json",
   "sourceEffectId": "helmet-legendary",
-  "sourceHash": "fnv1a32:f2633a08",
+  "sourceHash": "fnv1a32:fdbffeb0",
   "emitters": [
     {
       "id": "solar-plumes",
@@ -1007,11 +1007,11 @@
             },
             {
               "position": 0.09,
-              "alpha": 0.94
+              "alpha": 0.58
             },
             {
               "position": 0.6,
-              "alpha": 0.8553999999999999
+              "alpha": 0.5277999999999999
             },
             {
               "position": 1,
@@ -3174,11 +3174,11 @@
             },
             {
               "position": 0.09,
-              "alpha": 1
+              "alpha": 0.68
             },
             {
               "position": 0.6,
-              "alpha": 0.91
+              "alpha": 0.6188
             },
             {
               "position": 1,
@@ -5337,11 +5337,11 @@
             },
             {
               "position": 0.09,
-              "alpha": 1
+              "alpha": 0.76
             },
             {
               "position": 0.6,
-              "alpha": 0.91
+              "alpha": 0.6916
             },
             {
               "position": 1,
