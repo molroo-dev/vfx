@@ -2,223 +2,223 @@
   "version": 1,
   "files": {
     "effects/arrow-common.json": {
-      "sha256": "98cb3690456e88265491e2a627f38b83a17e856c5ff0d522545a1986934d6f7e",
+      "sha256": "5da3849360fff696993de9426a6453df091c8ccccd3520a5bbe561e2d3224225",
       "bytes": 47739,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/arrow-epic.json": {
-      "sha256": "fdaf3c498cf62a5284270cf85af4262d3f8d84d381e6887e0158a2a6e4969939",
+      "sha256": "48b1b3a16ba60d1356ab5f44e5a0cb573ea7c14e79c4534ca16540a6260d8833",
       "bytes": 237832,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/arrow-legendary.json": {
-      "sha256": "30b200f584914730837bb6cb8578a728bd2ccab2d8d41ec020ba5f0ca7efb52e",
+      "sha256": "b1d7b8bc67fb24a3f5213e6f96637ca1420dd632de78a957b3581a29c91238a1",
       "bytes": 237654,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/arrow-rare.json": {
-      "sha256": "2adbc34f87301e171a17ed1c7334044c1898251dd182afc6ae9428ab42a33818",
+      "sha256": "398c64529c43341b2ad16d93da8b31b59ca83dedf8351a97eeb3e428328a514d",
       "bytes": 47708,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/bow-release.json": {
-      "sha256": "e95839687650f3a55fe25d0a8883af449a28492a9002ff2b6917d452c174e08a",
+      "sha256": "ce31d667309790b7d857c7aa41ad0080e504d4da3e8c6a3bdf9b4a5da92bcd6f",
       "bytes": 47991,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/hit-heavy.json": {
-      "sha256": "431c1deaa63a115973d786303a1f3a1fc652bf77da0d5fe3dc8f118252aebcd7",
+      "sha256": "faaf095843cf913adaeb7d592fb1a0b41f407de828e35b8b5887c96802b5b854",
       "bytes": 141457,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/hit.json": {
-      "sha256": "f7929604e7dad2391fe6d76196823ca634ba379f596d29ead1b4f43d745b7ac6",
+      "sha256": "ab5b93959da0f9299ea312a68321d6024052e27ca9a7918d49d303accba192f0",
       "bytes": 141051,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/hp-advanced.json": {
-      "sha256": "aa96fb7e7c6f0f5ba731ce7aa2ba39de40b47bf8d8f655995a713c6b3611f780",
+      "sha256": "0a4dbd4841dcc94899d58e7d182b3148fa7c0886e8cb5393f6408a4bb6fa6b96",
       "bytes": 229872,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/hp-basic.json": {
-      "sha256": "0fb72deca8f76341b1c5c53f35f8cafd4ffb19db576c03f464807b77af529685",
+      "sha256": "f0f519d95624d67c6a9f052feb68705ff03b1b23c42d24d17a2219ba31e21f4d",
       "bytes": 183790,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/hp-intermediate.json": {
-      "sha256": "f8be2f6c3b71587b46eeb0a9bc3c1460b47085d7e906a312ce2f0015e7883799",
+      "sha256": "208fb527534ff13c3942c7ec6b0e26072a7fe403e7bc361e483541b317f1f9d7",
       "bytes": 229552,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/monster-critical.json": {
-      "sha256": "dc430261babefc87bdd2d2734c6700cc5e96c9e066dfc2418b70f1d0c9627bbb",
-      "bytes": 329403,
+      "sha256": "664feedb73ebe9cfecd911b060ebe803f80e086a5c22e4d475861ce8ea349ab3",
+      "bytes": 517310,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/monster-hit.json": {
-      "sha256": "1ac186f70c241d1474514b399630bc16cb033b8cdceb17f5eef5b31f580631a0",
-      "bytes": 235172,
+      "sha256": "1a83bf5a5eec79749c0596b2b5f36fc7b14006428356b21e7bac3b1f3cb17868",
+      "bytes": 329407,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/punch.json": {
-      "sha256": "69b70f90dca69466c73c479f3ebf245800318ba8e499fc4a3ae863ad821de7b3",
+      "sha256": "d81babd281dc1a7d0f1c4e9349a7bbe66702452a7e24dbff8594629852dfecad",
       "bytes": 141500,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/slash-common.json": {
-      "sha256": "d6efeee252089ee06f9bed722531a10a086400f7ac5f80d0c542c33efc91f541",
+      "sha256": "032f087ba0dbc6797273f13e246f9b569cc7df9fcac964433a33c2427849fc6d",
       "bytes": 93263,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/slash-epic.json": {
-      "sha256": "f802e9b70a2e6f81bff5f5b3da78a3b31d8afb602f7a6d111bf0bec715f57c6c",
+      "sha256": "e749039eff380ed3e36ef62c08e89254b9959f92657beca91df1909f9a7e3089",
       "bytes": 237724,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/slash-legendary.json": {
-      "sha256": "ed78d1508a93f117fbf7e6660a0dd815cb4e693ac6b44bfd7418c62d9532dd27",
+      "sha256": "7df83dd7d3587620625775002f0d49a1506c356dd027d29acdb9fab34a1ce487",
       "bytes": 237557,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/slash-rare.json": {
-      "sha256": "6e3c0969e89051188e682b5b71069ede06db4a387f24a4d255a053a5b4883a78",
+      "sha256": "aa7fd85287edaceb299d25bd97b92533e01b19f572ef4fbf3d35a844c3467572",
       "bytes": 93232,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/thrust-common.json": {
-      "sha256": "6c539fa6927620c1347f217e049f78a1228604bacdf001c743891078210ad670",
+      "sha256": "7faf54ec49146b5c07778053ef054ac6e42350be4eccb1a12928679add6570ab",
       "bytes": 93283,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/thrust-epic.json": {
-      "sha256": "af0d40a6c36b18b257d0bfb547cffa2da97211372916ec2df12f019701f2001b",
+      "sha256": "42ae6d3e1fffa5d178169b3110c040cc0f1fc953b2c5052eb6677c8889e4ff3d",
       "bytes": 237464,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/thrust-legendary.json": {
-      "sha256": "f3f33e7f3e21a65cd328683199cbdae68c9a3ed4cba54023815b55d114b964e5",
+      "sha256": "aecbfd9c9862661cf3f72eb0fef9fe5184fc4feb444fd7a8d7393f0978df6e5a",
       "bytes": 237345,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "effects/thrust-rare.json": {
-      "sha256": "d8c92a5dffada34abeff2d963044010534e2fae7d56b1888cf655825b400c8d8",
+      "sha256": "e8ee2956a5d0fcf399d7765a0b7530c8b750175ac22e49c8ab75eac6c65bbb6d",
       "bytes": 93252,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     },
     "manifest.json": {
-      "sha256": "24e0aa3bd32739bf83c606bab8d8f6353d2e9a7a0299b5f4707f5593dbf1f55f",
-      "bytes": 200383,
+      "sha256": "9b47445a22029ff25856020b5808a9f8fad995ef79fd8bb305ab10eca1ba2daf",
+      "bytes": 212167,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/vfx/battle/v009",
-        "commit": "2e2d60eddf898183c4caf37d67468ec092f27c63"
+        "record": "assets/vfx/battle/v010",
+        "commit": "1937a42540ace8f50712f2b9f18c4ac572e32c64"
       }
     }
   }
