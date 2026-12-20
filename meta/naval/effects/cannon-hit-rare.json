@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-12T23:26:12.092Z",
+  "generatedAt": "2026-12-20T10:39:41.462Z",
   "id": "cannon-hit-rare",
   "name": "cannon-hit-rare",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "cannon-hit-rare.json",
   "sourceEffectId": "cannon-hit-rare",
-  "sourceHash": "fnv1a32:c3fec194",
+  "sourceHash": "fnv1a32:2ef55585",
   "emitters": [
     {
       "id": "flash",
@@ -810,13 +810,13 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 2.53,
-        "sizeEnd": 1.012,
+        "sizeStart": 2.1275,
+        "sizeEnd": 0.851,
         "sizeValue": {
           "mode": "curve",
-          "value": 2.53,
-          "min": 1.012,
-          "max": 2.53,
+          "value": 2.1275,
+          "min": 0.851,
+          "max": 2.1275,
           "curve": [
             {
               "x": 0,
@@ -824,20 +824,20 @@
             },
             {
               "x": 1,
-              "y": 0.4000000000000001
+              "y": 0.39999999999999997
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 1.012
+              "y": 0.851
             },
             {
               "x": 1,
-              "y": 2.53
+              "y": 2.1275
             }
           ],
-          "multiplier": 2.53
+          "multiplier": 2.1275
         },
         "separateAxes": false,
         "sizeStartY": 0.28,
@@ -2970,34 +2970,33 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 1.035,
-        "sizeEnd": 0.207,
+        "sizeStart": 0.8969999999999999,
+        "sizeEnd": 0.1794,
         "sizeValue": {
           "mode": "curve",
-          "value": 1.035,
-          "min": 0.207,
-          "max": 1.035,
+          "value": 0.8969999999999999,
+          "min": 0.1794,
+          "max": 0.8969999999999999,
           "curve": [
             {
               "x": 0,
-              "y": 1
+              "y": 0.8969999999999999
             },
             {
               "x": 1,
-              "y": 0.2
+              "y": 0.1794
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.207
+              "y": 0.1794
             },
             {
               "x": 1,
-              "y": 1.035
+              "y": 0.8969999999999999
             }
-          ],
-          "multiplier": 1.035
+          ]
         },
         "separateAxes": false,
         "sizeStartY": 0.28,

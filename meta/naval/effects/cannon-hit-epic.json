@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-12T23:26:12.092Z",
+  "generatedAt": "2026-12-20T10:39:41.462Z",
   "id": "cannon-hit-epic",
   "name": "cannon-hit-epic",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "cannon-hit-epic.json",
   "sourceEffectId": "cannon-hit-epic",
-  "sourceHash": "fnv1a32:ddeef068",
+  "sourceHash": "fnv1a32:1e1bdec8",
   "emitters": [
     {
       "id": "flash",
@@ -810,13 +810,13 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 2.8600000000000003,
-        "sizeEnd": 1.1440000000000001,
+        "sizeStart": 2.4050000000000002,
+        "sizeEnd": 0.9620000000000002,
         "sizeValue": {
           "mode": "curve",
-          "value": 2.8600000000000003,
-          "min": 1.1440000000000001,
-          "max": 2.8600000000000003,
+          "value": 2.4050000000000002,
+          "min": 0.9620000000000002,
+          "max": 2.4050000000000002,
           "curve": [
             {
               "x": 0,
@@ -830,14 +830,14 @@
           "curveB": [
             {
               "x": 0,
-              "y": 1.1440000000000001
+              "y": 0.9620000000000002
             },
             {
               "x": 1,
-              "y": 2.8600000000000003
+              "y": 2.4050000000000002
             }
           ],
-          "multiplier": 2.8600000000000003
+          "multiplier": 2.4050000000000002
         },
         "separateAxes": false,
         "sizeStartY": 0.28,
@@ -2970,13 +2970,13 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 1.1700000000000002,
-        "sizeEnd": 0.23400000000000004,
+        "sizeStart": 1.014,
+        "sizeEnd": 0.2028,
         "sizeValue": {
           "mode": "curve",
-          "value": 1.1700000000000002,
-          "min": 0.23400000000000004,
-          "max": 1.1700000000000002,
+          "value": 1.014,
+          "min": 0.2028,
+          "max": 1.014,
           "curve": [
             {
               "x": 0,
@@ -2990,14 +2990,14 @@
           "curveB": [
             {
               "x": 0,
-              "y": 0.23400000000000004
+              "y": 0.2028
             },
             {
               "x": 1,
-              "y": 1.1700000000000002
+              "y": 1.014
             }
           ],
-          "multiplier": 1.1700000000000002
+          "multiplier": 1.014
         },
         "separateAxes": false,
         "sizeStartY": 0.28,

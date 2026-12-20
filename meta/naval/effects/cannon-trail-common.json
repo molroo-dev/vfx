@@ -1,7 +1,7 @@
 {
   "kind": "vfx-effect",
   "version": 1,
-  "generatedAt": "2026-12-12T23:26:12.092Z",
+  "generatedAt": "2026-12-20T10:39:41.462Z",
   "id": "cannon-trail-common",
   "name": "cannon-trail-common",
   "timeline": {
@@ -17,7 +17,7 @@
   "targetProfile": "three-world-3d",
   "sourceEffectFile": "cannon-trail-common.json",
   "sourceEffectId": "cannon-trail-common",
-  "sourceHash": "fnv1a32:4aa81f14",
+  "sourceHash": "fnv1a32:6cffbed3",
   "emitters": [
     {
       "id": "wake",
@@ -810,31 +810,31 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.34,
-        "sizeEnd": 0.34,
+        "sizeStart": 0.28,
+        "sizeEnd": 0.28,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.34,
-          "min": 0.34,
-          "max": 0.34,
+          "value": 0.28,
+          "min": 0.28,
+          "max": 0.28,
           "curve": [
             {
               "x": 0,
-              "y": 0.34
+              "y": 0.28
             },
             {
               "x": 1,
-              "y": 0.34
+              "y": 0.28
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.34
+              "y": 0.28
             },
             {
               "x": 1,
-              "y": 0.34
+              "y": 0.28
             }
           ]
         },
@@ -1901,27 +1901,27 @@
           "ratio": 1,
           "lifetime": {
             "mode": "constant",
-            "value": 0.38,
-            "min": 0.38,
-            "max": 0.38,
+            "value": 0.28,
+            "min": 0.28,
+            "max": 0.28,
             "curve": [
               {
                 "x": 0,
-                "y": 0.38
+                "y": 0.28
               },
               {
                 "x": 1,
-                "y": 0.38
+                "y": 0.28
               }
             ],
             "curveB": [
               {
                 "x": 0,
-                "y": 0.38
+                "y": 0.28
               },
               {
                 "x": 1,
-                "y": 0.38
+                "y": 0.28
               }
             ]
           },
@@ -1953,27 +1953,27 @@
           },
           "width": {
             "mode": "constant",
-            "value": 0.34,
-            "min": 0.34,
-            "max": 0.34,
+            "value": 0.28,
+            "min": 0.28,
+            "max": 0.28,
             "curve": [
               {
                 "x": 0,
-                "y": 0.34
+                "y": 0.28
               },
               {
                 "x": 1,
-                "y": 0.34
+                "y": 0.28
               }
             ],
             "curveB": [
               {
                 "x": 0,
-                "y": 0.34
+                "y": 0.28
               },
               {
                 "x": 1,
-                "y": 0.34
+                "y": 0.28
               }
             ]
           },
@@ -4084,27 +4084,27 @@
           "ratio": 1,
           "lifetime": {
             "mode": "constant",
-            "value": 0.33,
-            "min": 0.33,
-            "max": 0.33,
+            "value": 0.23,
+            "min": 0.23,
+            "max": 0.23,
             "curve": [
               {
                 "x": 0,
-                "y": 0.33
+                "y": 0.23
               },
               {
                 "x": 1,
-                "y": 0.33
+                "y": 0.23
               }
             ],
             "curveB": [
               {
                 "x": 0,
-                "y": 0.33
+                "y": 0.23
               },
               {
                 "x": 1,
-                "y": 0.33
+                "y": 0.23
               }
             ]
           },
@@ -6581,30 +6581,30 @@
         "customData": false
       },
       "spawn": {
-        "rate": 19,
+        "rate": 24,
         "rateValue": {
           "mode": "constant",
-          "value": 19,
-          "min": 19,
-          "max": 19,
+          "value": 24,
+          "min": 24,
+          "max": 24,
           "curve": [
             {
               "x": 0,
-              "y": 19
+              "y": 24
             },
             {
               "x": 1,
-              "y": 19
+              "y": 24
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 19
+              "y": 24
             },
             {
               "x": 1,
-              "y": 19
+              "y": 24
             }
           ]
         },
@@ -7327,31 +7327,31 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.35,
-        "sizeEnd": 0.7,
+        "sizeStart": 0.43,
+        "sizeEnd": 0.7525,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.35,
-          "min": 0.35,
-          "max": 0.7,
+          "value": 0.43,
+          "min": 0.43,
+          "max": 0.7525,
           "curve": [
             {
               "x": 0,
-              "y": 0.35
+              "y": 0.43
             },
             {
               "x": 1,
-              "y": 0.7
+              "y": 0.7525
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.35
+              "y": 0.43
             },
             {
               "x": 1,
-              "y": 0.7
+              "y": 0.7525
             }
           ]
         },
@@ -7486,9 +7486,9 @@
       },
       "color": {
         "start": [
-          0.55,
-          0.53,
-          0.5,
+          1,
+          1,
+          1,
           0
         ],
         "end": [
@@ -7503,9 +7503,9 @@
             {
               "position": 0,
               "color": [
-                0.55,
-                0.53,
-                0.5
+                1,
+                1,
+                1
               ]
             },
             {
@@ -7524,7 +7524,7 @@
             },
             {
               "position": 0.23,
-              "alpha": 0.21
+              "alpha": 0.34
             },
             {
               "position": 1,
@@ -9478,31 +9478,31 @@
       },
       "billboard": {
         "shape": "circle",
-        "sizeStart": 0.54,
-        "sizeEnd": 0.21600000000000003,
+        "sizeStart": 0.7,
+        "sizeEnd": 0.27999999999999997,
         "sizeValue": {
           "mode": "curve",
-          "value": 0.54,
-          "min": 0.21600000000000003,
-          "max": 0.54,
+          "value": 0.7,
+          "min": 0.27999999999999997,
+          "max": 0.7,
           "curve": [
             {
               "x": 0,
-              "y": 0.54
+              "y": 0.7
             },
             {
               "x": 1,
-              "y": 0.21600000000000003
+              "y": 0.27999999999999997
             }
           ],
           "curveB": [
             {
               "x": 0,
-              "y": 0.21600000000000003
+              "y": 0.27999999999999997
             },
             {
               "x": 1,
-              "y": 0.54
+              "y": 0.7
             }
           ]
         },
