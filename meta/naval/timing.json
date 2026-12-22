@@ -106,5 +106,65 @@
         "amp": 0
       }
     ]
+  },
+  "ship-smoke": {
+    "windup": 0,
+    "recovery": 0,
+    "hits": [
+      {
+        "t": 0,
+        "stop": 0,
+        "shake": 0,
+        "amp": 0
+      }
+    ]
+  },
+  "ship-fire": {
+    "windup": 0,
+    "recovery": 0,
+    "hits": [
+      {
+        "t": 0,
+        "stop": 0,
+        "shake": 0,
+        "amp": 0
+      }
+    ]
+  },
+  "ship-sink": {
+    "windup": 0,
+    "recovery": 0,
+    "hits": [
+      {
+        "t": 0,
+        "stop": 0,
+        "shake": 0,
+        "amp": 0
+      }
+    ]
+  },
+  "ship-surge": {
+    "windup": 0,
+    "recovery": 0,
+    "hits": [
+      {
+        "t": 0,
+        "stop": 0,
+        "shake": 0,
+        "amp": 0
+      }
+    ]
+  },
+  "ship-evade": {
+    "windup": 0,
+    "recovery": 0,
+    "hits": [
+      {
+        "t": 0,
+        "stop": 0,
+        "shake": 0,
+        "amp": 0
+      }
+    ]
   }
 }
