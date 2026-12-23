@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "manifest.json": {
+      "sha256": "a98db1f723044c8db15881c4415e7f21b51d600c02f4aa096d1858ef47d05a1a",
+      "bytes": 6640,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/sea-skim/v001/README.md",
+        "commit": "03c9749ccb86b430edc2aa8c66a700eb27b548e2"
+      }
+    }
+  }
+}

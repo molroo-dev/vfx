@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "manifest.json": {
+      "sha256": "99d3f104b6016d007f4df25e7d4ef59bf2b95a51f0b29662494e6ecf7101a30a",
+      "bytes": 6680,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/fighter-flight/v001/README.md",
+        "commit": "03c9749ccb86b430edc2aa8c66a700eb27b548e2"
+      }
+    }
+  }
+}
