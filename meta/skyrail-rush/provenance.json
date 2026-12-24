@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "rush.js": {
+      "sha256": "f1ff3a8651360dae55db02a1ac93d555aa3c16c62abf098f555100e76eee631c",
+      "bytes": 24207,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/vfx/skyrail-rush/v002",
+        "commit": "1a1848d5171fd488ce110a7f976439d008f64e7c"
+      }
+    }
+  }
+}
